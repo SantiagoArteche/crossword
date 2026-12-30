@@ -14,16 +14,18 @@ interface SheetProps {
   cols: number;
   words: readonly WordShape[];
   printed: readonly PrintedWord[];
+  /** Paints the cells without letters, as in a newspaper. */
+  blocked?: boolean;
   /** Laid over the paper and the inks, on the same grid. */
   children: ReactNode;
 }
 
 /** The paper of a crossword with the inks of its printed words, which mix where they cross. */
-export function Sheet({ rows, cols, words, printed, children }: SheetProps) {
+export function Sheet({ rows, cols, words, printed, blocked = false, children }: SheetProps) {
   const cells = [...new Set(words.flatMap((word) => cellsOf(word, cols)))];
   return (
     <div className={styles.frame} style={{ '--cols': cols, '--rows': rows } as CSSProperties}>
-      <div className={styles.sheet}>
+      <div className={styles.sheet} data-blocked={blocked}>
         {cells.map((cell) => (
           <span key={cell} className={styles.paper} style={placeCell(cell, cols)} />
         ))}

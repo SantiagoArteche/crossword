@@ -13,6 +13,11 @@
   font-size: calc(var(--cell) * 0.56);
 }
 
+.sheet[data-blocked='true'] {
+  background: var(--key);
+  box-shadow: 0 0 0 2px var(--key);
+}
+
 .paper {
   margin: -0.5px;
   border: 1px solid var(--key);

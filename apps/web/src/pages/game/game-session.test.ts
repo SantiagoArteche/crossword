@@ -50,6 +50,12 @@ const api = {
 let session: GameSession;
 const lettersNow = () => session.getState().letters.join('');
 const typeAll = (letters: string) => [...letters].forEach((letter) => session.type(letter));
+/** Fills in the gaps of each word in turn. */
+const fillWords = (...gaps: string[]) =>
+  gaps.forEach((letters, word) => {
+    session.goToWord(word);
+    typeAll(letters);
+  });
 
 beforeEach(() => {
   vi.useFakeTimers();
@@ -70,12 +76,31 @@ afterEach(() => {
 });
 
 describe('the cursor', () => {
-  it('starts on the first word and turns when its cell is selected again', () => {
+  it('turns when a cell is selected twice in a row', () => {
     expect(session.getState()).toMatchObject({ cell: 0, direction: 'across' });
+    session.select(0);
+    expect(session.getState().direction).toBe('across');
     session.select(0);
     expect(session.getState().direction).toBe('down');
     session.select(1); // Only an across word goes through this cell.
     expect(session.getState()).toMatchObject({ cell: 1, direction: 'across' });
+  });
+
+  it('stays on the chosen word when its cell is selected on the board', () => {
+    session.goToWord(2);
+    session.select(0);
+    typeAll('SAL');
+    expect(lettersNow()).toBe('S...A...L...');
+  });
+
+  it('takes the word that starts on a cell, or else the one left to finish', () => {
+    session.goToWord(1);
+    session.select(2); // The last letter of SOL and the first of LUA.
+    expect(session.activeWord).toBe(3);
+    typeAll('LUA');
+    session.goToWord(0);
+    session.select(10); // LINA is empty and LUA is full, and neither starts here.
+    expect(session.activeWord).toBe(1);
   });
 
   it('turns before moving with the arrows and jumps over gaps', () => {
@@ -89,12 +114,20 @@ describe('the cursor', () => {
     expect(session.getState().cell).toBe(6);
   });
 
-  it('goes to the next word when one is full, skipping the ones that already are', () => {
+  it('stays on a word once it is full, and lets it be corrected', () => {
     typeAll('SOL');
+    expect(session.getState()).toMatchObject({ cell: 2, direction: 'across' });
+    session.select(0);
+    typeAll('MI');
+    expect(lettersNow()).toBe('MIL.........');
+    expect(session.getState()).toMatchObject({ cell: 2, direction: 'across' });
+  });
+
+  it('steps to the next word that is not full', () => {
+    typeAll('SOL');
+    session.goToWord(3);
+    session.stepWord(1);
     expect(session.activeWord).toBe(1);
-    typeAll('LINA');
-    expect(session.activeWord).toBe(2);
-    expect(session.getState().cell).toBe(4);
   });
 
   it('erases the letter under it, or steps back to the previous one', () => {
@@ -124,6 +157,7 @@ describe('saving', () => {
     api.saveGame.mockReturnValueOnce(promise);
     typeAll('SOL');
     await vi.advanceTimersByTimeAsync(0);
+    session.goToWord(1);
     session.type('L');
     resolve({ ...GAME, letters: 'SOL.........', locked: [0, 1, 2] });
     await vi.advanceTimersByTimeAsync(0);
@@ -146,7 +180,7 @@ describe('saving', () => {
 
   it('finishes the game when the server says so and stops the clock', async () => {
     session.resume();
-    typeAll('SOLLINAAU');
+    fillWords('SOL', 'LINA', 'A', 'U');
     await vi.advanceTimersByTimeAsync(0);
     expect(session.isOver).toBe(true);
     const { elapsedSeconds } = session.getState();
@@ -155,7 +189,7 @@ describe('saving', () => {
   });
 
   it('warns when the grid is full but not solved', async () => {
-    typeAll('SOLLINAAX');
+    fillWords('SOL', 'LINA', 'A', 'X');
     await vi.advanceTimersByTimeAsync(0);
     expect(session.isOver).toBe(false);
     expect(session.getState().notice).toEqual({ kind: 'full-but-wrong' });
