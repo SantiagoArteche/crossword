@@ -1,0 +1,155 @@
+.page {
+  display: grid;
+  gap: 2.25rem;
+}
+
+.page h1 {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+}
+
+.page h2 {
+  margin-bottom: 0.75rem;
+  font-size: 1.0625rem;
+}
+
+.streak {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 1.5rem 5rem;
+}
+
+.streak > div {
+  flex: 0 1 25rem;
+}
+
+.current {
+  display: grid;
+  font-size: 1.25rem;
+  font-weight: 650;
+}
+
+.current b {
+  font-size: clamp(6rem, 18vw, 11rem);
+  font-stretch: 125%;
+  font-weight: 850;
+  letter-spacing: -0.05em;
+  line-height: 0.85;
+}
+
+.current span {
+  margin-top: 0.5rem;
+}
+
+.figures {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  border: 2px solid var(--key);
+  background: var(--paper);
+}
+
+.figures > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  padding: 0.875rem 1rem;
+}
+
+.figures > div + div {
+  border-left: 1px solid var(--key);
+}
+
+.figures dt {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.figures dd {
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 2.25rem 4rem;
+}
+
+.bars {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.bars li {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr 3ch;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.bars b {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.bar {
+  width: calc(100% * var(--share));
+  height: 1.25rem;
+}
+
+.empty {
+  max-width: 45ch;
+}
+
+.levels {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.levels th,
+.levels td {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.levels thead th {
+  border-bottom: 2px solid var(--key);
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.levels th:first-child {
+  text-align: left;
+}
+
+@media (max-width: 52rem) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .figures {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .figures > div {
+    grid-column: span 2;
+  }
+
+  .figures > div:nth-child(-n + 2) {
+    grid-column: span 3;
+    border-bottom: 1px solid var(--key);
+  }
+
+  .figures > div:nth-child(3) {
+    border-left: 0;
+  }
+
+  .figures > div:nth-child(n + 3) dd {
+    font-size: 1.375rem;
+  }
+}
