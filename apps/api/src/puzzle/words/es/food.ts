@@ -1,9 +1,9 @@
 /** ANSWER | tier (1-3) | direct clue | harder clue */
 export default `
-PIZZA|1|Masa redonda con salsa y queso|La napolitana es patrimonio de la Unesco
+PIZZA|1|Masa redonda con salsa y queso|El arte napolitano de hacerla es patrimonio de la Unesco
 PASTA|1|Fideos, ravioles o ñoquis|Se sirve al dente
 ASADO|1|Carne a la parrilla argentina|Ritual de domingo con fuego y achuras
-EMPANADA|1|Masa rellena con repulgue|La tucumana va cortada a cuchillo
+EMPANADA|1|Masa rellena con repulgue|La tucumana lleva carne cortada a cuchillo
 MATE|1|Infusión que se comparte con bombilla|Pava, yerba y ronda
 PAN|1|Se hace con harina y levadura|Baguette, pita o focaccia
 QUESO|1|Se hace con leche cuajada|Brie, gouda o provolone
@@ -19,7 +19,7 @@ CAFE|1|Bebida que se toma para despertarse|Arábica o robusta
 VINO|1|Bebida que se hace con uvas|El de Mendoza suele ser malbec
 CERVEZA|1|Bebida de cebada y lúpulo|IPA, stout o lager
 HELADO|1|Postre frío en cucurucho|Se pide de a cuarto kilo
-TORTA|1|Se sopla con velitas|Selva Negra o Rogel
+TORTA|1|La de cumpleaños lleva velitas|Selva Negra o Rogel
 FLAN|1|Postre de huevo con caramelo|Mixto, si lleva crema y dulce de leche
 TACO|1|Tortilla mexicana rellena|Al pastor o de canasta
 SUSHI|1|Arroz japonés con pescado|Nigiri o maki
@@ -39,11 +39,11 @@ RISOTTO|2|Arroz cremoso italiano|El milanés lleva azafrán
 TIRAMISU|2|Postre italiano de café y mascarpone|Levantame el ánimo, en italiano
 PESTO|2|Salsa verde de albahaca|Genovés, con piñones
 CURRY|2|Mezcla de especias de la India|En Tailandia es rojo, verde o amarillo
-HUMUS|2|Pasta de garbanzos|Garbanzo, tahini y limón
+HUMUS|2|Pasta de garbanzos|También, la capa fértil del suelo
 FALAFEL|2|Bolita frita de garbanzos|Croqueta árabe que va en pita
 LOCRO|2|Guiso patrio argentino de maíz|Se come el 25 de mayo
 MILANESA|2|Carne empanada y frita|Napolitana, aunque no sea de Nápoles
-CHORIZO|2|Embutido del choripán|También es un bife
+CHORIZO|2|Embutido de cerdo que va en un pan con chimichurri|También es un bife
 CANELA|2|Especia del arroz con leche|Corteza traída de Ceilán
 OREGANO|2|Hierba clásica de la pizza|Primo aromático de la mejorana
 ALFAJOR|2|Dos tapas con dulce de leche|De origen árabe, orgullo de Mar del Plata
@@ -54,7 +54,7 @@ LIMON|2|Cítrico amarillo y ácido|Tucumán es gran productora
 PALTA|2|Fruto del guacamole|Aguacate, al sur
 CHEF|2|Jefe de cocina|Usa toque blanche
 TAPAS|2|Porciones pequeñas de los bares españoles|También se compran para hacer empanadas
-BROCHETA|2|Trozos de carne en un palito|Pincho a la parrilla
+BROCHETA|2|Trozos de carne en un palito|Prima del shish kebab, con morrón y cebolla
 KIMCHI|3|Repollo fermentado coreano|Acompaña casi todas las comidas en Seúl
 RAMEN|3|Sopa japonesa de fideos|Tonkotsu, shoyu o miso
 WASABI|3|Pasta verde picante del sushi|Casi siempre es rábano picante teñido
