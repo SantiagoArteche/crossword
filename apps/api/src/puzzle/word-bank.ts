@@ -2,6 +2,7 @@ import type { Locale, ThemeId } from '@tintas/contracts';
 import enArt from './words/en/art.js';
 import enFilm from './words/en/film.js';
 import enFood from './words/en/food.js';
+import enFootball from './words/en/football.js';
 import enGeography from './words/en/geography.js';
 import enHarryPotter from './words/en/harry-potter.js';
 import enHistory from './words/en/history.js';
@@ -15,6 +16,7 @@ import enVampireDiaries from './words/en/vampire-diaries.js';
 import esArt from './words/es/art.js';
 import esFilm from './words/es/film.js';
 import esFood from './words/es/food.js';
+import esFootball from './words/es/football.js';
 import esGeography from './words/es/geography.js';
 import esHarryPotter from './words/es/harry-potter.js';
 import esHistory from './words/es/history.js';
@@ -63,6 +65,7 @@ export const WORD_BANK: Record<Locale, readonly BankWord[]> = {
     'martin-cirio': esMartinCirio,
     'vampire-diaries': esVampireDiaries,
     'harry-potter': esHarryPotter,
+    football: esFootball,
   }),
   en: parse({
     music: enMusic,
@@ -78,6 +81,7 @@ export const WORD_BANK: Record<Locale, readonly BankWord[]> = {
     'martin-cirio': enMartinCirio,
     'vampire-diaries': enVampireDiaries,
     'harry-potter': enHarryPotter,
+    football: enFootball,
   }),
 };
 
