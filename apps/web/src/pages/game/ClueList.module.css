@@ -1,0 +1,60 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.section h2 {
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--key);
+  font-size: 1.0625rem;
+}
+
+.list {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.clue {
+  display: grid;
+  grid-template-columns: 2ch 1fr;
+  gap: 0.625rem;
+  width: 100%;
+  padding: 0.5rem 0.5rem 0.5rem 0.75rem;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(var(--ink), var(--ink)) no-repeat left / 5px 100%;
+  font-size: 0.9375rem;
+  line-height: 1.35;
+  text-align: left;
+  cursor: pointer;
+}
+
+.clue b {
+  text-align: right;
+}
+
+.clue small {
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.clue:hover {
+  background-color: rgb(255 255 255 / 0.6);
+}
+
+.clue[aria-current='true'] {
+  background-color: color-mix(in srgb, var(--ink) 38%, var(--paper));
+}
+
+.clue[data-solved='true'] > span {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+.clue:focus-visible {
+  outline-offset: -3px;
+}
