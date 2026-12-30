@@ -61,7 +61,7 @@ export function contrast(a: string, b: string): number {
   return (light + 0.05) / (dark + 0.05);
 }
 
-/** The most readable letter colour over the inks printed on a cell. */
+/** The most readable letter color over the inks printed on a cell. */
 export function letterColor(inks: readonly string[]): string {
   const background = inks.reduce(overprint, PAPER);
   return contrast(background, KEY) >= contrast(background, PAPER) ? KEY : PAPER;

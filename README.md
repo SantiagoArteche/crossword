@@ -1,6 +1,6 @@
 # Tintas Cruzadas
 
-Themed crosswords in Spanish and English. Every theme is an ink: solve a word and it gets printed, and where two words cross, their colours mix.
+Themed crosswords in Argentine Spanish and American English. Every theme is an ink: solve a word and it gets printed, and where two words cross, their colors mix.
 
 - **Ten themes** (music, history, geography, sports, science, art, film, literature, food and technology) that can be mixed in any of their 1023 combinations. The main mode mixes them all.
 - **Special themes** for fans (Martín Cirio, The Vampire Diaries with The Originals, Harry Potter, and football), to play on their own or on top of any mix.
