@@ -21,7 +21,7 @@ export const LEVEL_IDS = [
 export const LEVELS: Record<LevelId, LevelConfig> = {
   easy: {
     id: 'easy',
-    size: 10,
+    size: 9,
     tiers: [1, 2],
     clue: 'easy',
     prefilled: 0.15,
@@ -32,7 +32,7 @@ export const LEVELS: Record<LevelId, LevelConfig> = {
   },
   normal: {
     id: 'normal',
-    size: 12,
+    size: 11,
     tiers: [1, 2, 3],
     clue: 'easy',
     prefilled: 0,

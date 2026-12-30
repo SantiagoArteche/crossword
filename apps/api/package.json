@@ -9,6 +9,7 @@
     "start": "node dist/main.js",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
+    "test:full": "TEST_FULL=1 vitest run",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "node dist/database/migrate.js"
   },

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { generatePuzzle } from './generator.js';
+import { generatePuzzle, wordCells } from './generator.js';
 import { LEVEL_IDS } from './levels.js';
 import { THEME_IDS } from './themes.js';
 
@@ -18,7 +18,16 @@ describe('generatePuzzle', () => {
         level: 'easy',
         seed: `${i}`,
       });
-      expect(new Set(puzzle.words.map((word) => word.theme)).size).toBe(THEME_IDS.length);
+      const themes = new Set(puzzle.words.flatMap((word) => word.theme ?? []));
+      expect(themes.size).toBe(THEME_IDS.length);
+    }
+  });
+
+  it('fills most of the grid with letters', () => {
+    for (const level of LEVEL_IDS) {
+      const puzzle = generatePuzzle({ locale: 'es', themes: ['food'], level, seed: 'a' });
+      const cells = new Set(puzzle.words.flatMap((word) => wordCells(word, puzzle.cols)));
+      expect(cells.size / (puzzle.rows * puzzle.cols)).toBeGreaterThan(0.72);
     }
   });
 

@@ -93,7 +93,7 @@ export interface GameWord {
   col: number;
   length: number;
   clue: string;
-  /** `null` while the level keeps it hidden. */
+  /** `null` for everyday words, and while the level keeps it hidden. */
   theme: ThemeId | null;
   /** Confirmed as right, as far as the level lets the player know. */
   solved: boolean;
