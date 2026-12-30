@@ -58,6 +58,20 @@ export const THEME_CROSSWORD: Record<Locale, ThemeCrossword> = {
 
 /** The special themes have a crossword apart, since they stay out of the main mix. */
 export const SPECIAL_CROSSWORD: Record<Locale, ThemeCrossword> = {
-  es: { rows: 1, cols: 5, words: [word('martin-cirio', 'CIRIO', 0, 0, 'across')] },
-  en: { rows: 1, cols: 5, words: [word('martin-cirio', 'CIRIO', 0, 0, 'across')] },
+  es: {
+    rows: 5,
+    cols: 8,
+    words: [
+      word('martin-cirio', 'CIRIO', 0, 4, 'down'),
+      word('vampire-diaries', 'VAMPIROS', 1, 0, 'across'),
+    ],
+  },
+  en: {
+    rows: 5,
+    cols: 8,
+    words: [
+      word('martin-cirio', 'CIRIO', 0, 4, 'down'),
+      word('vampire-diaries', 'VAMPIRES', 1, 0, 'across'),
+    ],
+  },
 };

@@ -30,6 +30,7 @@ export const en: Messages = {
     food: 'Food',
     technology: 'Technology',
     'martin-cirio': 'Martín Cirio',
+    'vampire-diaries': 'Vampire Diaries & Originals',
   },
   levels: {
     easy: { name: 'Easy', rules: 'Some letters are given and hints are unlimited.' },

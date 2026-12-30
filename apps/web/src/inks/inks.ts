@@ -15,6 +15,7 @@ const MAIN_INKS: Record<MainThemeId, string> = {
 
 const SPECIAL_INKS: Record<SpecialThemeId, string> = {
   'martin-cirio': '#7af0e0',
+  'vampire-diaries': '#f0525a',
 };
 
 export const INKS: Record<ThemeId, string> = { ...MAIN_INKS, ...SPECIAL_INKS };
