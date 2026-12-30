@@ -4,7 +4,7 @@ ASIA|1|Continente más grande|Contiene a la mayor parte de Turquía
 AFRICA|1|Continente del Sahara|Tiene 54 países reconocidos por la ONU
 EUROPA|1|Continente de Francia e Italia|Termina, por convención, en los Urales
 PERU|1|País de Machu Picchu|Limita con cinco países y tiene capital en la costa
-CHILE|1|País largo y angosto junto a los Andes|Isla de Pascua le pertenece
+CHILE|1|País largo y angosto junto a los Andes|La Isla de Pascua le pertenece
 BRASIL|1|País más grande de Sudamérica|No limita con Chile ni con Ecuador
 MEXICO|1|País de Cancún y Guadalajara|Tiene 32 entidades federativas
 CUBA|1|Isla con capital en La Habana|La mayor de las Antillas
@@ -34,7 +34,7 @@ VIENA|2|Capital de Austria|El Danubio la cruza y Schönbrunn la adorna
 LISBOA|2|Capital de Portugal|Junto al Tajo, sobre siete colinas
 DUBLIN|2|Capital de Irlanda|La cruza el Liffey
 PRAGA|2|Capital de República Checa|El puente de Carlos cruza allí el Moldava
-CAIRO|2|El, capital de Egipto|La victoriosa, en árabe
+CAIRO|2|Capital de Egipto, sin el artículo|La victoriosa, en árabe
 TOKIO|2|Capital de Japón|Antes se llamaba Edo
 SEUL|2|Capital de Corea del Sur|A orillas del río Han
 DELTA|2|Desembocadura en varios brazos|El del Paraná empieza cerca de Diamante
@@ -48,16 +48,16 @@ CARIBE|2|Mar de Jamaica y Aruba|Baña a las Antillas por el sur y el oeste
 KENIA|2|País africano con capital en Nairobi|La cruza el ecuador y tiene al Masái Mara
 NEPAL|2|País de Katmandú|Su bandera no es rectangular
 SUIZA|2|País alpino con capital en Berna|Tiene cuatro idiomas oficiales y 26 cantones
-GRECIA|2|País de Creta y Santorini|Helena, oficialmente
-ISLANDIA|2|Isla con capital en Reikiavik|Se asienta sobre la dorsal mesoatlántica
+GRECIA|2|País de Creta y Santorini|Oficialmente, República Helénica
+ISLANDIA|2|País con capital en Reikiavik|Se asienta sobre la dorsal mesoatlántica
 SALTA|2|La Linda, provincia argentina|Limita con seis provincias y tres países
 USHUAIA|2|Ciudad del fin del mundo|A orillas del canal Beagle
-PAMPA|2|Llanura del centro de Argentina|Llanura, en quechua
+PAMPA|2|Llanura del centro de Argentina|Tiene una parte húmeda y otra seca
 MALTA|2|Isla mediterránea con capital en La Valeta|Archipiélago al sur de Sicilia
-ISTMO|3|Franja de tierra que une dos masas|El de Panamá, por ejemplo
+ISTMO|3|Franja de tierra que une dos masas|El de Corinto une el Peloponeso con el resto de Grecia
 FIORDO|3|Valle glaciar inundado por el mar|El de Geiranger es Patrimonio de la Humanidad
 ATOLON|3|Isla coralina en forma de anillo|Bikini, por ejemplo
-TUNDRA|3|Bioma frío sin árboles|Tiene permafrost
+TUNDRA|3|Bioma frío sin árboles|Bajo sus musgos y líquenes hay permafrost
 TAIGA|3|Bosque boreal de coníferas|El bioma terrestre más extenso
 ESTEPA|3|Llanura seca de pastos|Paisaje de Mongolia y Kazajistán
 MONZON|3|Viento estacional que trae lluvias a la India|Cambia de dirección dos veces al año
@@ -65,10 +65,10 @@ BUTAN|3|Reino del Himalaya que mide la felicidad|Su capital es Timbu
 OMAN|3|País árabe con capital en Mascate|Sultanato vecino de Yemen
 LAOS|3|País asiático con capital en Vientián|El único sin mar del sudeste asiático
 TOGO|3|País africano con capital en Lomé|Franja entre Ghana y Benín
-CHAD|3|País africano con capital en Yamena|Comparte nombre con un lago que se achica
+CHAD|3|País africano con capital en Yamena|Comparte nombre con un lago que se achicó mucho en el siglo XX
 GABON|3|País africano con capital en Libreville|Francófono, petrolero y sobre el ecuador
-ACCRA|3|Capital de Ghana|Capital sobre el golfo de Guinea
-RABAT|3|Capital de Marruecos|Ni Casablanca ni Marrakech
+ACCRA|3|Capital de Ghana|Capital africana al oeste de Lomé, sobre el golfo de Guinea
+RABAT|3|Capital de Marruecos|Ni Casablanca ni Marrakech: allí está la torre Hasán
 CANBERRA|3|Capital de Australia|Elegida para zanjar la disputa entre Sídney y Melbourne
 OTTAWA|3|Capital de Canadá|Está en Ontario y no es Toronto
 HANOI|3|Capital de Vietnam|A orillas del río Rojo
