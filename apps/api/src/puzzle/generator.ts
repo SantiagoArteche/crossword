@@ -59,9 +59,14 @@ const ATTEMPTS = 12;
 const LAST_ATTEMPT = 2000;
 const SAMPLE_SIZE = 10;
 
+/** Rows and columns of the grid. More than a dozen themes need extra room on the easy level. */
+export function gridSize(level: LevelId, themes: number): number {
+  return Math.max(LEVELS[level].size, themes - 2);
+}
+
 export function generatePuzzle(options: GenerateOptions): Puzzle {
   const { locale, themes, level, seed, avoid, attempts = ATTEMPTS } = options;
-  const config = LEVELS[level];
+  const config = { ...LEVELS[level], size: gridSize(level, themes.length) };
   const rng = createRng(seed);
   const candidates = candidatesFor(locale, themes, config);
 
