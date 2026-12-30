@@ -1,6 +1,6 @@
-import type { ThemeId } from '@tintas/contracts';
+import type { MainThemeId, SpecialThemeId, ThemeId } from '@tintas/contracts';
 
-export const INKS: Record<ThemeId, string> = {
+const MAIN_INKS: Record<MainThemeId, string> = {
   music: '#ff6fae',
   history: '#e5a93c',
   geography: '#45bdf5',
@@ -13,7 +13,15 @@ export const INKS: Record<ThemeId, string> = {
   technology: '#a3b4cc',
 };
 
-export const THEME_IDS = Object.keys(INKS) as ThemeId[];
+const SPECIAL_INKS: Record<SpecialThemeId, string> = {
+  'martin-cirio': '#7af0e0',
+};
+
+export const INKS: Record<ThemeId, string> = { ...MAIN_INKS, ...SPECIAL_INKS };
+
+export const MAIN_THEME_IDS = Object.keys(MAIN_INKS) as MainThemeId[];
+export const SPECIAL_THEME_IDS = Object.keys(SPECIAL_INKS) as SpecialThemeId[];
+export const THEME_IDS: ThemeId[] = [...MAIN_THEME_IDS, ...SPECIAL_THEME_IDS];
 
 export const KEY = '#14143a';
 export const PAPER = '#ffffff';
