@@ -1,4 +1,4 @@
-import { NavLink, Outlet, Link } from 'react-router';
+import { Link, NavLink, Outlet, useMatch } from 'react-router';
 import { useLocale } from '../i18n/locale';
 import { useLogout } from '../session/session';
 import styles from './Layout.module.css';
@@ -8,9 +8,10 @@ import { Wordmark } from './Wordmark';
 export function Layout() {
   const { t } = useLocale();
   const logout = useLogout();
+  const isPlaying = useMatch('/games/:id') !== null;
   return (
     <>
-      <header className={styles.header}>
+      <header className={styles.header} data-playing={isPlaying}>
         <Link to="/" className={styles.home}>
           <Wordmark />
         </Link>

@@ -1,0 +1,44 @@
+.title {
+  margin-bottom: 0.5rem;
+  font-size: 1.0625rem;
+}
+
+.list {
+  display: grid;
+  border-top: 2px solid var(--key);
+}
+
+.game {
+  display: grid;
+  grid-template: 'name detail' 'bar bar' / 1fr auto;
+  align-items: baseline;
+  gap: 0.375rem 1rem;
+  padding: 0.625rem 0;
+  border-bottom: 1px solid var(--line);
+  text-decoration: none;
+}
+
+.game:hover .name {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.name {
+  font-weight: 650;
+}
+
+.detail {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.bar {
+  grid-area: bar;
+  height: 0.5rem;
+  background: var(--paper);
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+}
