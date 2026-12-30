@@ -3,6 +3,7 @@ import enArt from './words/en/art.js';
 import enFilm from './words/en/film.js';
 import enFood from './words/en/food.js';
 import enGeography from './words/en/geography.js';
+import enHarryPotter from './words/en/harry-potter.js';
 import enHistory from './words/en/history.js';
 import enLiterature from './words/en/literature.js';
 import enMartinCirio from './words/en/martin-cirio.js';
@@ -15,6 +16,7 @@ import esArt from './words/es/art.js';
 import esFilm from './words/es/film.js';
 import esFood from './words/es/food.js';
 import esGeography from './words/es/geography.js';
+import esHarryPotter from './words/es/harry-potter.js';
 import esHistory from './words/es/history.js';
 import esLiterature from './words/es/literature.js';
 import esMartinCirio from './words/es/martin-cirio.js';
@@ -60,6 +62,7 @@ export const WORD_BANK: Record<Locale, readonly BankWord[]> = {
     technology: esTechnology,
     'martin-cirio': esMartinCirio,
     'vampire-diaries': esVampireDiaries,
+    'harry-potter': esHarryPotter,
   }),
   en: parse({
     music: enMusic,
@@ -74,6 +77,7 @@ export const WORD_BANK: Record<Locale, readonly BankWord[]> = {
     technology: enTechnology,
     'martin-cirio': enMartinCirio,
     'vampire-diaries': enVampireDiaries,
+    'harry-potter': enHarryPotter,
   }),
 };
 
