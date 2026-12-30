@@ -46,14 +46,14 @@ packages/contracts/  HTTP types shared by both
 Some decisions worth knowing:
 
 - **Answers never reach the browser.** The API checks the letters and says only what the level allows: word by word on easy and normal, by spending a check on hard, and nothing until the end on hardcore.
-- **Grids are square** and get words until no more fit. Of several layouts, the fullest one wins.
-- **The generator is deterministic.** The same seed gives the same crossword, which is how everyone gets the same daily one. Tests lay out all 1023 combinations of the main themes, plus the special ones, on every level and in both languages.
+- **Grids are dense**, like the ones in a newspaper: square, about three quarters letters, and with blocks that look the same upside down. The generator draws the blocks first, then places as many theme words as it can, and fills the gaps with everyday ones. Of several attempts, the one with the most theme words wins.
+- **The generator is deterministic.** The same seed gives the same crossword, which is how everyone gets the same daily one. Tests lay out all 1023 combinations of the main themes, plus the special ones, in both languages: every one on the smallest grid and a sample on the others (`npm run test:full -w @tintas/api` lays out all of them).
 - **Sessions are random tokens** in an HttpOnly cookie, stored hashed. Logging out really ends them, and there is no signing secret to manage.
 - **A day counts as played with the first move**, in the player's own timezone.
 
 ### Adding words
 
-Each file in `apps/api/src/puzzle/words/<locale>/` has one word per line:
+Each file in `apps/api/src/puzzle/words/<locale>/` has a theme, and `common.ts` the everyday words that fill the gaps. They have one word per line:
 
 ```
 ANSWER|tier|direct clue|harder clue
