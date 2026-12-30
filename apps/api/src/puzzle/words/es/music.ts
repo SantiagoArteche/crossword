@@ -76,4 +76,204 @@ MILONGA|3|Prima campera y bailable del tango|Género y también salón de baile 
 BEMOL|3|Signo que baja medio tono|Lo contrario del sostenido
 RIFF|3|Frase corta de guitarra que se repite|El de Smoke on the Water tiene cuatro notas
 DIVA|3|Gran cantante de ópera|Del latín, diosa
+CANCION|1|Tema con letra y melodía|La de cuna busca que alguien se duerma
+MUSICA|1|El arte de los sonidos|Sin ella la vida sería un error, según Nietzsche
+BANDA|1|Grupo de rock|La presidencial cruza el pecho
+RECITAL|1|Show en vivo de un músico|También los hay de poesía
+GARDEL|1|El Zorzal Criollo|Cada día canta mejor, dicen los tangueros
+CUARTETO|1|Ritmo cordobés de la Mona Jiménez|Dos violines, una viola y un chelo
+RODRIGO|1|El Potro cordobés de Lo mejor del amor|Cantó La mano de Dios, sobre Maradona
+MICROFONO|1|Amplifica la voz del que canta|Convierte el sonido en señal eléctrica
+PARLANTE|1|Por ahí sale el sonido del equipo|Woofer y tweeter son dos tipos
+TAMBOR|1|Percusión con parche que se golpea|También es la parte que gira en el lavarropas
+PLATILLO|1|Disco de metal de la batería|Si es volador, trae marcianos
+PANDERETA|1|Aro con sonajas que se golpea con la mano|Sus chapitas suenan cuando se sacude
+MARACAS|1|Sonajas que se sacuden, una en cada mano|Llevan semillas adentro y van de a dos
+TECLADO|1|Se parece al piano, pero es eléctrico y portátil|La computadora también tiene uno, sin música
+CUERDA|1|Cada una de las seis de la guitarra|También sirve para saltar
+ACORDEON|1|Fuelle con teclas que se cuelga del pecho|El instrumento del Chango Spasiuk
+ARMONICA|1|Instrumento chiquito que se toca con la boca|Bob Dylan la llevaba sujeta al cuello
+VILLANCICO|1|Canción de Navidad|Noche de paz es el más famoso
+ORQUESTA|1|Muchos músicos con un director|Reúne cuerdas, maderas, metales y percusión
+LETRA|1|Lo que dice una canción|La de los médicos no se entiende
+ESTRIBILLO|1|Parte de la canción que se repite|Lo canta hasta el que no sabe el resto del tema
+VOZ|1|Instrumento del que canta|Con el artículo La, apodo de Sinatra
+BEATLES|1|Cuarteto de Liverpool|Cruzaron Abbey Road por la senda peatonal
+ELVIS|1|El Rey del rock|Su mansión se llama Graceland
+MADONNA|1|La Reina del Pop|Hizo de Evita en el cine
+ROSALIA|1|Catalana de Motomami|Malamente la lanzó a la fama en 2018
+BADBUNNY|1|Puertorriqueño de Tití me preguntó|El Conejo Malo
+DUKI|1|Trapero argentino de Goteo|Integró Modo Diablo con Ysy A y Neo Pistea
+BIZARRAP|1|Productor argentino de las Music Sessions|Su sesión 53 fue con Shakira
+TINI|1|Martina Stoessel, para sus fans|Fue Violetta en la tele
+LALI|1|Espósito, la de Disciplina|A bailar, Soy y Brava son discos suyos
+TRUENO|1|Rapero de La Boca|Se oye después del relámpago
+LUISMIGUEL|1|El Sol de México|Grabó boleros en su disco Romance
+SANDRO|1|El Gitano de Rosa, Rosa|Tenía sus nenas y su casa en Banfield
+WALSH|1|María Elena, la de Manuelita|Escribió Como la cigarra
+MANUELITA|1|Tortuga que vivía en Pehuajó|Se fue a París a hacerse planchar
+PALITO|1|Ortega, el de La felicidad|También sostiene el helado de agua
+MERCEDESSOSA|1|La Negra del folklore, tucumana|Voz argentina de Gracias a la vida
+FITOPAEZ|1|Rosarino de El amor después del amor|Le cantó a la Mariposa tecknicolor
+SODASTEREO|1|El trío que tocaba De música ligera|Se despidió con un Gracias totales
+CHACARERA|1|Danza folklórica típica de Santiago del Estero|Puede ser simple o doble, y va con bombo
+ZAMBA|1|Danza folklórica que se baila con pañuelo|Balderrama y Luna tucumana lo son
+CHAMAME|1|Música típica de Corrientes|La UNESCO lo declaró patrimonio en 2020
+SILBAR|1|Hacer música soplando entre los labios|También lo hace la pava cuando hierve
+CANTAR|1|Lo que muchos hacen en la ducha|En la jerga policial, confesar
+BAILAR|1|Moverse al ritmo de la música|El tango se hace para esto, y de a dos
+PISTA|1|Donde se baila en el boliche|Ahí aterrizan los aviones
+CASETE|1|Cinta que se rebobinaba con una birome|Tenía lado A y lado B y entraba en el walkman
+VINILO|1|Disco grande y negro de los de antes|Material de los long plays
+GIRA|1|Serie de shows por distintas ciudades|Lo que hace el trompo
+KARAOKE|1|Cantar siguiendo la letra en una pantalla|En japonés, orquesta vacía
+REGGAETON|1|Género de Daddy Yankee|Gasolina lo hizo sonar en todo el mundo
+TRAP|1|Género urbano de Duki|Trampa, en inglés
+POP|1|Género de Madonna y Michael Jackson|El arte de Andy Warhol
+COLDPLAY|1|Banda de Chris Martin|Llenó River diez veces en 2022
+JACKSON|1|Michael, el de Thriller|Apellido de cinco hermanos de Indiana
+DESPACITO|1|Éxito de Luis Fonsi con Daddy Yankee|Sin apuro, en diminutivo
+MACARENA|1|Baile de Los del Río|También es una virgen de Sevilla
+TRIANGULO|1|Percusión de metal con tres lados|Tintinea en la orquesta y se estudia en geometría
+CHAYANNE|1|Puertorriqueño de Torero|Cantó Provócame y Salomé
+GILDA|1|Cantante de No me arrepiento de este amor|También, un personaje de Rita Hayworth
+APLAUSO|1|Premio del público al final del show|Se hace con las dos manos
+MARIACHI|1|Conjunto mexicano con trompetas y sombreros|Toca en la plaza Garibaldi
+HIT|1|Éxito musical|Golpe, en inglés
+LESLUTHIERS|1|Humoristas de los instrumentos insólitos|Contaban la vida de Johann Sebastian Mastropiero
+PIÑONFIJO|1|Payaso cordobés que canta para chicos|Su nombre es el de una bicicleta sin cambios
+MERENGUE|2|Ritmo dominicano muy movido|También se hace con claras y azúcar
+CADILLACS|2|Los Fabulosos de Matador|La banda de Vicentico y Flavio Cianciarulo
+DECADENTES|2|Los Auténticos de La guitarra|Cantan Loco (tu forma de ser)
+REDONDOS|2|La banda del Indio Solari|Con Jijiji armaban un pogo gigantesco
+SUMO|2|Banda de Luca Prodan|También es una lucha japonesa
+DIVIDIDOS|2|Trío de Mollo y Arnedo|La Aplanadora del Rock
+LOSPIOJOS|2|Banda de Andrés Ciro|Cantaron Tan solo; en la escuela pican
+LARENGA|2|Banda de Chizzo|Rockeros de Mataderos con nombre de coja
+BABASONICOS|2|Banda de Adrián Dárgelos|Grabó Jessico e Infame
+VIRUS|2|Banda platense de Federico Moura|Cantó Wadu wadu; en la computadora es un problema
+ABUELOS|2|Los de la Nada, autores de Mil horas|También son los padres de tus padres
+CALAMARO|2|Andrés, el de Flaca|Argentino que integró Los Rodríguez
+GIECO|2|León que compuso Solo le pido a Dios|Recorrió el país con De Ushuaia a La Quiaca
+SUIGENERIS|2|Dúo de Charly García y Nito Mestre|Cantó Rasguña las piedras; en latín, único
+SERUGIRAN|2|Banda de Charly, Lebón, Aznar y Moro|Grabó La grasa de las capitales
+ALMENDRA|2|Banda de Muchacha ojos de papel|También es un fruto seco
+PAPPO|2|El Carpo, guitarrista argentino de blues|En el documento, Norberto Napolitano
+LABALSA|2|Tema de Los Gatos que abrió el rock nacional|Tanguito y Litto Nebbia la escribieron en La Perla
+MIRANDA|2|Banda de Ale Sergi y Juliana Gattas|Cantan Don y Perfecta
+MANA|2|Banda mexicana de Oye mi amor|Alimento que cayó del cielo en el desierto
+SABINA|2|Joaquín, el de 19 días y 500 noches|Andaluz de Pongamos que hablo de Madrid
+SERRAT|2|Catalán de Mediterráneo|El Nano que musicalizó a Antonio Machado
+PIAF|2|Édith, la de La vie en rose|El Gorrión de París
+DYLAN|2|Bob, el de Like a Rolling Stone|Cantautor que ganó el Nobel de Literatura
+MARLEY|2|Bob, la gran figura del reggae|Jamaiquino de No Woman, No Cry
+LENNON|2|El autor de Imagine|Compartía la firma con McCartney
+PINKFLOYD|2|Banda de The Wall|Un disco suyo tiene un prisma en la tapa
+RAMONES|2|Punks neoyorquinos de Blitzkrieg Bop|Sus músicos usaban todos el mismo apellido
+ACDC|2|Australianos de Highway to Hell|Corriente alterna y continua, en inglés
+OASIS|2|La banda de los hermanos Gallagher|Agua en medio del desierto
+STING|2|Cantante de The Police|Aguijón, en inglés
+BEETHOVEN|2|Compositor sordo de la Novena sinfonía|Su Quinta arranca con cuatro notas famosas
+CARMEN|2|Ópera de Bizet|Gitana que trabaja en una fábrica de Sevilla
+COLON|2|Gran teatro lírico de Buenos Aires|Almirante que zarpó de Palos en 1492
+SINFONIA|2|Gran obra orquestal en varios movimientos|Beethoven terminó nueve
+CALLAS|2|Maria, la gran soprano griega|La Divina, nacida en Nueva York
+GAITA|2|Viento con bolsa, escocés o gallego|Suena entre polleras a cuadros
+CLARINETE|2|Viento de madera de una sola caña|Abre la Rapsodia en azul de Gershwin
+TROMBON|2|Metal con una vara que se desliza|Willie Colón lo llevó a la salsa
+VIOLA|2|En un cuarteto de cuerdas, más aguda que el chelo|En la calle, una guitarra
+ORGANO|2|Instrumento de tubos de las iglesias|El hígado o el corazón
+CAJON|2|Percusión peruana sobre la que uno se sienta|Paco de Lucía lo sumó al flamenco
+BANJO|2|Cuerda de caja redonda, típica del country|La rana René lo toca en el pantano
+CANDOMBE|2|Ritmo afrouruguayo de tambores|Suena con chico, repique y piano
+MURGA|2|Agrupación de carnaval con bombo y levitas|Falta y Resto es una muy conocida, de Montevideo
+MALAMBO|2|Zapateo gaucho|Tiene su festival nacional en Laborde
+GATO|2|Danza folklórica con nombre de felino|Baile criollo de siete vidas
+COSQUIN|2|Ciudad cordobesa del gran festival de folklore|Su plaza es la Próspero Molina
+YUPANQUI|2|Atahualpa, el de Los ejes de mi carreta|Autor de Luna tucumana
+SOLEDAD|2|Cantante que revolea el poncho|La de Arequito; en Macondo duró cien años
+CHAQUEÑO|2|Apodo de Oscar Palavecino|El que nació en Resistencia
+PAYADA|2|Duelo de versos improvisados con guitarra|Santos Vega perdió una contra el diablo
+VOLVER|2|Tango de la frente marchita|Título de Gardel y también de Almodóvar
+CAMINITO|2|Tango y calle de colores de La Boca|El tiempo lo ha borrado, dice su letra
+CAMBALACHE|2|Tango de Discépolo sobre el siglo veinte|En su letra llora la Biblia contra un calefón
+SUR|2|Tango de Manzi y Troilo|Paredón y después
+LUNFARDO|2|Jerga porteña de los tangos|De ahí salen mina, bulín y laburo
+BACHATA|2|Ritmo dominicano que canta Romeo Santos|El género de Obsesión, de Aventura
+DREXLER|2|Uruguayo de Al otro lado del río|Médico y cantautor montevideano con un Oscar
+NEGRA|2|Figura musical que vale media blanca|Tecla del sostenido y del bemol
+ESCALA|2|Do, re, mi, fa, sol, la, si|Parada en medio de un vuelo largo
+COMPAS|2|Porción de música entre dos barras|También dibuja círculos
+PUA|2|Con ella se rasguea la guitarra|La del tocadiscos recorre el surco
+SOUL|2|Género de Aretha Franklin|Alma, en inglés
+PUNK|2|Género de los Sex Pistols|Tres acordes, crestas y alfileres de gancho
+COUNTRY|2|Género de Johnny Cash|También es un barrio cerrado
+POGO|2|Baile a los saltos y empujones en un recital|También es un palo saltarín con resorte
+WOODSTOCK|2|Festival hippie de 1969|El pajarito amigo de Snoopy
+ARMSTRONG|2|Louis, el de What a Wonderful World|Apellido de Satchmo y de un astronauta
+CHARLYGARCIA|2|Cantó Los dinosaurios y Demoliendo hoteles|El del bigote bicolor
+MANAL|3|Trío argentino de Jugo de tomate|El blues de Martínez, Medina y Gabis
+AZNAR|3|Pedro, el bajista de Serú Girán|Argentino que tocó con Pat Metheny
+NEBBIA|3|Litto, rosarino de Los Gatos|Compuso Solo se trata de vivir
+ARTAUD|3|Disco de Spinetta con tapa verde irregular|Poeta francés del teatro de la crueldad
+SANTAOLALLA|3|Gustavo, argentino con dos Oscar por su música|Fundó Arco Iris y musicalizó The Last of Us
+BAGLIETTO|3|Juan Carlos, el de Era en abril|Encabezó la trova rosarina
+TROILO|3|Pichuco, el del bandoneón|Compuso La última curda y Garúa
+GOYENECHE|3|El Polaco del tango|Roberto, de Saavedra, que decía los tangos más que cantarlos
+DISCEPOLO|3|Enrique Santos, letrista de Uno|Autor de Yira, yira
+LEPERA|3|Alfredo, letrista de Gardel|Escribió la letra de El día que me quieras
+MALENA|3|Tango sobre una que canta como ninguna|Tiene pena de bandoneón
+PUGLIESE|3|Osvaldo, autor de La yumba|Los músicos lo nombran para atraer la suerte
+CANARO|3|Francisco, Pirincho, director de tango|Compuso Sentimiento gaucho
+DARIENZO|3|Juan, el Rey del Compás|Director de tango preferido para bailar ligero
+RIVERO|3|Edmundo, voz grave del tango|Abrió El Viejo Almacén en San Telmo
+MORES|3|Mariano, autor de Taquito militar|Puso música a Cafetín de Buenos Aires
+LAMARQUE|3|Libertad, la Novia de América|Rosarina que triunfó en el cine de México
+FIRULETE|3|Adorno que hacen los pies en el tango|Dibujito de más, también en el fileteado
+OCHO|3|Figura del tango que se dibuja con los pies|Acostado, es el infinito
+CAFRUNE|3|Jorge, jujeño de Zamba de mi esperanza|Hizo subir a Mercedes Sosa en Cosquín
+VIDALA|3|Canto norteño y triste, con caja|Julio Espinosa hizo una para su sombra
+BAGUALA|3|Canto del noroeste que usa solo tres notas|Parece grito de cerro y va con caja
+COPLA|3|Cuatro versos cantados con caja en el norte|Cada una de las que Manrique le escribió a su padre
+GUARANIA|3|Género paraguayo de Recuerdos de Ypacaraí|Lo creó José Asunción Flores
+VALLENATO|3|Ritmo colombiano de acordeón|Carlos Vives lo llevó al pop
+ZITARROSA|3|Alfredo, uruguayo de Doña Soledad|Compuso Guitarra negra y Stefanie
+RADA|3|Rubén, figura uruguaya del candombe|Integró El Kinto y Totem
+SOSTENIDO|3|Signo que sube medio tono|Se parece al numeral
+BECUADRO|3|Signo que anula un bemol|Devuelve la nota a su estado natural
+TONICA|3|Primera nota de una escala|Agua para el gin
+FORTE|3|Indicación de tocar con volumen|Se anota con una f
+CRESCENDO|3|Aumento gradual del volumen|El Bolero de Ravel es uno larguísimo
+STACCATO|3|Notas cortas y separadas|Se marca con un puntito sobre la nota
+TRASTE|3|División del mango de la guitarra|El violín no tiene ninguno
+CEJILLA|3|Aprieta varias cuerdas con un solo dedo|El fa es la pesadilla del principiante por ella
+DIAPASON|3|Horquilla de metal que da el la|En la guitarra, la tabla donde se pisan las cuerdas
+LUTHIER|3|Fabricante de guitarras o violines|El oficio de Stradivari
+THEREMIN|3|Electrónico que se toca sin tocarlo|Invento ruso que suena a película de marcianos
+CELESTA|3|Teclado que suena a campanitas|Chaikovski la usó para el Hada de Azúcar
+CLAVECIN|3|Teclado barroco anterior al piano|Pulsa las cuerdas en vez de golpearlas
+LAUD|3|Cuerda antigua con caja de media pera|Lo tocaban los trovadores
+ERKE|3|Viento larguísimo del norte argentino|Corneta de caña de varios metros
+ZAMPOÑA|3|Hilera de tubos de caña que se sopla en los Andes|Siku, en aimara
+QUENA|3|Flauta andina de caña|Suena en El cóndor pasa, junto al charango
+OCARINA|3|Viento de barro con forma de huevo|Link la toca en un juego de Zelda
+HAYDN|3|Le decían el padre de la sinfonía|Austríaco que le dio clases a Beethoven
+BRAHMS|3|Alemán de las Danzas húngaras|Su Canción de cuna duerme a medio mundo
+DEBUSSY|3|Francés de Claro de luna|Autor de La mer
+HANDEL|3|Autor del Aleluya de El Mesías|Escribió la Música acuática para un rey
+PUCCINI|3|Autor de Tosca y La bohème|Murió sin terminar Turandot
+ROSSINI|3|Autor de El barbero de Sevilla|Un tournedó y unos canelones llevan su apellido
+BIZET|3|Francés que compuso Carmen|También es suya Los pescadores de perlas
+PAGANINI|3|Virtuoso genovés del violín|Autor de 24 caprichos y, según decían, socio del diablo
+GINASTERA|3|Argentino que compuso el ballet Estancia|Autor de la ópera Bomarzo
+CARUSO|3|Enrico, tenor napolitano|Lucio Dalla le dedicó una canción
+ZARZUELA|3|Teatro musical español|También es un guiso de pescados y mariscos
+REQUIEM|3|Misa para los muertos|El de Mozart quedó sin terminar
+COLTRANE|3|Saxofonista de A Love Supreme|Acompañó a Miles Davis en Kind of Blue
+SWING|3|Jazz bailable de las big bands|Movimiento del golfista
+GRUNGE|3|Estilo de Seattle de los noventa|Camisas a cuadros y Pearl Jam
+BJORK|3|Islandesa de It’s Oh So Quiet|Fue al Oscar vestida de cisne
+ENYA|3|Irlandesa de Orinoco Flow|Puso la voz en El Señor de los Anillos
+JOPLIN|3|Janis, la voz de Piece of My Heart|Igual apellido que Scott, el rey del ragtime
+CLAPTON|3|Eric, el guitarrista de Layla|Le dicen Mano Lenta
 `;
