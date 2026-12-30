@@ -1,12 +1,12 @@
 import type { LevelId, Locale, ThemeId } from '@tintas/contracts';
 import { describe, expect, it } from 'vitest';
-import { generatePuzzle, gridSize, wordCells, type Puzzle } from '../src/puzzle/generator.js';
-import { LEVEL_IDS } from '../src/puzzle/levels.js';
+import { generatePuzzle, wordCells, type Puzzle } from '../src/puzzle/generator.js';
+import { LEVEL_IDS, LEVELS } from '../src/puzzle/levels.js';
 import { MAIN_THEME_IDS, SPECIAL_THEME_IDS } from '../src/puzzle/themes.js';
 import { normalizedWords } from '../src/puzzle/word-bank.js';
 
 /** Fewest words that make a decent crossword. */
-const MIN_WORDS: Record<LevelId, number> = { easy: 7, normal: 11, hard: 13, hardcore: 15 };
+const MIN_WORDS: Record<LevelId, number> = { easy: 22, normal: 30, hard: 44, hardcore: 60 };
 
 /** Every non-empty subset of the themes. */
 const combinationsOf = (themes: readonly ThemeId[]): ThemeId[][] =>
@@ -30,7 +30,7 @@ function failuresIn(combinations: ThemeId[][], locale: Locale, level: LevelId): 
       themes,
       level,
       seed: themes.join(),
-      attempts: 4, // Fewer than in a real game, to be strict and quick.
+      attempts: 1, // Fewer than in a real game, to be strict and quick.
     });
     return problemsOf(puzzle, themes, level).map((p) => `${themes.join('+')}: ${p}`);
   });
@@ -65,7 +65,7 @@ function problemsOf(puzzle: Puzzle, themes: readonly ThemeId[], level: LevelId):
   if (!puzzle.words.every((word) => wordCells(word, puzzle.cols).some((c) => uses.get(c) === 2))) {
     problems.push('a word crosses nothing');
   }
-  if (new Set(puzzle.words.map((word) => word.theme)).size !== themes.length) {
+  if (new Set(puzzle.words.flatMap((word) => word.theme ?? [])).size !== themes.length) {
     problems.push('a theme is missing');
   }
   if (puzzle.words.some((word) => normalizedWords(word.clue).some((w) => answers.includes(w)))) {
@@ -75,24 +75,38 @@ function problemsOf(puzzle: Puzzle, themes: readonly ThemeId[], level: LevelId):
     problems.push(`only ${puzzle.words.length} words`);
   }
   if (puzzle.rows !== puzzle.cols) problems.push('the grid is not square');
-  if (puzzle.rows > gridSize(level, themes.length)) problems.push('the grid is too big');
+  if (puzzle.rows > LEVELS[level].size) problems.push('the grid is too big');
   return problems;
 }
+
+/**
+ * The smallest grid is the hardest to fit the themes in, so it gets every combination. The bigger
+ * ones take longer and get one in seven, unless `npm run test:full` asks for them all.
+ */
+const SHARE = process.env.TEST_FULL ? 1 : 7;
+const sampleFor = (level: LevelId, combinations: ThemeId[][]) =>
+  level === 'easy'
+    ? combinations
+    : combinations.filter((_, i) => i % SHARE === LEVEL_IDS.indexOf(level) % SHARE);
 
 /** One spec file per locale calls this, so that vitest runs them in parallel. */
 export function describeEveryCombination(locale: Locale): void {
   describe(`every theme combination (${locale})`, () => {
     it.each(LEVEL_IDS)(
-      'lays out a valid %s crossword for each of the 1023 combinations',
+      'lays out valid %s crosswords with the main themes',
       (level) => {
         expect(MAIN_COMBINATIONS).toHaveLength(1023);
-        expect(failuresIn(MAIN_COMBINATIONS, locale, level)).toEqual([]);
+        expect(failuresIn(sampleFor(level, MAIN_COMBINATIONS), locale, level)).toEqual([]);
       },
-      120_000,
+      600_000,
     );
 
-    it.each(LEVEL_IDS)('lays out valid %s crosswords with the special themes', (level) => {
-      expect(failuresIn(SPECIAL_COMBINATIONS, locale, level)).toEqual([]);
-    });
+    it.each(LEVEL_IDS)(
+      'lays out valid %s crosswords with the special themes',
+      (level) => {
+        expect(failuresIn(sampleFor(level, SPECIAL_COMBINATIONS), locale, level)).toEqual([]);
+      },
+      600_000,
+    );
   });
 }

@@ -1,7 +1,7 @@
 import type { Direction } from '@tintas/contracts';
 import { useEffect, useRef, type CSSProperties } from 'react';
 import { useLocale } from '../../i18n/locale';
-import { INKS } from '../../inks/inks';
+import { inkOf } from '../../inks/inks';
 import styles from './ClueList.module.css';
 import type { GameSession, GameState } from './game-session';
 
@@ -41,7 +41,7 @@ export function ClueList({ session, state, direction }: ClueListProps) {
                 className={styles.clue}
                 data-solved={word.solved && !game.completedAt}
                 aria-current={index === active}
-                style={{ '--ink': word.theme ? INKS[word.theme] : 'var(--line)' } as CSSProperties}
+                style={{ '--ink': inkOf(word.theme) } as CSSProperties}
                 onClick={() => session.goToWord(index)}
               >
                 <b>{word.number}</b>
