@@ -8,7 +8,7 @@ import { InjectDatabase } from '../database/database.module.js';
 import type { Database } from '../database/database.js';
 import { games, playDays } from '../database/schema.js';
 import { generatePuzzle } from '../puzzle/generator.js';
-import { THEME_IDS } from '../puzzle/themes.js';
+import { MAIN_THEME_IDS } from '../puzzle/themes.js';
 import {
   checksLeft,
   correctWords,
@@ -47,7 +47,7 @@ export class GamesService {
     return toGame(row!);
   }
 
-  /** The crossword of the day mixes every theme and is the same for everyone. */
+  /** The crossword of the day mixes every main theme and is the same for everyone. */
   async openDaily(user: User, { locale, level }: DailyGameDto): Promise<Game> {
     const dailyDate = localDate(user.timezone);
     const isToday = and(
@@ -59,7 +59,7 @@ export class GamesService {
     const [existing] = await this.db.select().from(games).where(isToday);
     if (existing) return toGame(existing);
 
-    const themes = [...THEME_IDS];
+    const themes = [...MAIN_THEME_IDS];
     const seed = `daily:${dailyDate}:${locale}:${level}`;
     const puzzle = generatePuzzle({ locale, themes, level, seed });
     await this.db
