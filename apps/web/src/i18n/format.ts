@@ -12,7 +12,7 @@ export function formatClock(seconds: number): string {
 
 /** A calendar date (`YYYY-MM-DD`) written out, without shifting it to another timezone. */
 export function formatDay(day: string, locale: Locale): string {
-  return new Intl.DateTimeFormat(locale === 'es' ? 'es-AR' : 'en-GB', {
+  return new Intl.DateTimeFormat(locale === 'es' ? 'es-AR' : 'en-US', {
     weekday: 'long',
     day: 'numeric',
     month: 'long',

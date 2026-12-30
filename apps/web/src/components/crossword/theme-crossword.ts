@@ -74,7 +74,7 @@ export const SPECIAL_CROSSWORD: Record<Locale, ThemeCrossword> = {
     words: [
       word('vampire-diaries', 'VAMPIRES', 0, 0, 'across'),
       word('harry-potter', 'POTTER', 0, 3, 'down'),
-      word('football', 'FOOTBALL', 2, 0, 'across'),
+      word('football', 'SOCCER', 0, 7, 'down'),
       word('martin-cirio', 'CIRIO', 5, 1, 'across'),
     ],
   },

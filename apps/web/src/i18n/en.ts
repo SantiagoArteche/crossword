@@ -6,7 +6,7 @@ export const en: Messages = {
   auth: {
     pitch: 'Crosswords on ten themes that you can mix any way you like.',
     pitchDetail:
-      'Every theme is an ink. Solve a word and it gets printed; where two of them cross, the colours mix.',
+      'Every theme is an ink. Solve a word and it gets printed; where two of them cross, the colors mix.',
     login: 'Log in',
     register: 'Create account',
     loginTitle: 'Keep your streak going',
@@ -32,7 +32,7 @@ export const en: Messages = {
     'martin-cirio': 'Martín Cirio',
     'vampire-diaries': 'Vampire Diaries & Originals',
     'harry-potter': 'Harry Potter',
-    football: 'Football',
+    football: 'Soccer',
   },
   levels: {
     easy: { name: 'Easy', rules: 'Some letters are given and hints are unlimited.' },
