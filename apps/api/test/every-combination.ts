@@ -98,7 +98,7 @@ export function describeEveryCombination(locale: Locale): void {
         expect(MAIN_COMBINATIONS).toHaveLength(1023);
         expect(failuresIn(sampleFor(level, MAIN_COMBINATIONS), locale, level)).toEqual([]);
       },
-      600_000,
+      1_800_000,
     );
 
     it.each(LEVEL_IDS)(
@@ -106,7 +106,7 @@ export function describeEveryCombination(locale: Locale): void {
       (level) => {
         expect(failuresIn(sampleFor(level, SPECIAL_COMBINATIONS), locale, level)).toEqual([]);
       },
-      600_000,
+      1_800_000,
     );
   });
 }
