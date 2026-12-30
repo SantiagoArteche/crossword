@@ -1,0 +1,38 @@
+.switch {
+  display: flex;
+  gap: 0.125rem;
+}
+
+.switch button {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  min-height: 2.5rem;
+  padding: 0 0.5rem;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: none;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  opacity: 0.6;
+  cursor: pointer;
+}
+
+.switch button:hover {
+  opacity: 1;
+}
+
+.switch button[aria-pressed='true'] {
+  border-bottom-color: var(--key);
+  opacity: 1;
+}
+
+.switch svg {
+  outline: 1px solid rgb(20 20 58 / 0.2);
+}
+
+@media (max-width: 30rem) {
+  .switch span {
+    display: none;
+  }
+}
