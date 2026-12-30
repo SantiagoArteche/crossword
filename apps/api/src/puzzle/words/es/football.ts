@@ -3,7 +3,7 @@ export default `
 MESSI|1|El 10 rosarino|Debutó en Primera con la 30 del Barça
 MARADONA|1|El Diez que surgió de Argentinos Juniors|Barrilete cósmico
 GOL|1|Lo que grita toda la tribuna|Con la mano también valió uno en el 86
-PELOTA|1|Redonda y nunca se mancha|La que no se mancha, según Diego
+PELOTA|1|Redonda, y todos corren atrás de ella|La que no se mancha, según Diego
 ARCO|1|Tiene dos palos y un travesaño|Mide 7,32 de ancho
 ARQUERO|1|El único que puede usar las manos|Suele llevar la 1
 PENAL|1|Tiro desde los doce pasos|Se patea a once metros
@@ -13,7 +13,7 @@ BOCA|1|El club azul y oro|El xeneize
 RIVER|1|El club de la banda roja|El millonario
 RACING|1|La Academia de Avellaneda|Salió campeón en 2001 después de 35 años
 HINCHA|1|El que alienta en la tribuna|Sigue al equipo a todos lados
-CANCHA|1|Donde se juega el partido|River la tiene en Núñez
+CANCHA|1|Donde se juega el partido|Las hay de once, de siete y de cinco
 MUNDIAL|1|Se juega cada cuatro años|El primero fue en 1930
 SCALONETA|1|Apodo de la Selección campeona en Qatar|Un micro imaginario con chofer de Pujato
 ARBITRO|1|El que dirige el partido|Lleva silbato y dos tarjetas
@@ -40,7 +40,7 @@ DIBU|2|Martínez, el arquero campeón|Le tapó una a Kolo Muani en el último mi
 DIMARIA|2|Ángel, el Fideo|Hizo el gol del Maracaná en 2021
 RIQUELME|2|Juan Román, el último diez|El Topo Gigio de la Bombonera
 BATISTUTA|2|El Batigol|Goleador de la Fiorentina
-KEMPES|2|El Matador del 78|Goleador del primer mundial ganado en casa
+KEMPES|2|El Matador del 78|Metió dos goles en la final contra Holanda
 LIBERTADORES|2|La copa de clubes de Sudamérica|Independiente ganó siete
 CLASICO|2|Partido entre rivales de siempre|El de Rosario lo juegan Central y Newell’s
 CAÑO|2|Pasar la pelota entre las piernas|Riquelme le hizo uno a Yepes
@@ -61,7 +61,7 @@ JUVENTUS|2|La Vecchia Signora de Turín|Blanca y negra, como una cebra
 NAPOLI|2|El club italiano de Diego|Su estadio lleva el nombre de Maradona
 MODRIC|2|Luka, el croata|Ganó el Balón de Oro de 2018
 ZIDANE|2|El francés del cabezazo a Materazzi|Hizo dos goles en la final del 98
-HAALAND|2|Erling, el goleador noruego|El androide del Manchester City
+HAALAND|2|Erling, el goleador noruego|Nació en Leeds y brilló en el Manchester City
 PALERMO|2|Martín, el Titán|Erró tres penales en un partido
 GALLARDO|2|El Muñeco|El técnico que ganó la final de Madrid
 FRANCESCOLI|2|El Príncipe uruguayo de River|Enzo, y por él se llama así un hijo de Zidane
@@ -95,7 +95,7 @@ MALDINI|3|Paolo, el eterno defensor italiano|Hijo de Cesare
 BUFFON|3|Gianluigi, el arquero italiano|Campeón en Alemania 2006
 PANENKA|3|Penal picado al medio|El checo que lo inventó en 1976
 VUVUZELA|3|La corneta de Sudáfrica 2010|Zumbaba en todos los partidos
-WAKAWAKA|3|El tema de Shakira en Sudáfrica|Esta vez es por África
+WAKAWAKA|3|El tema de Shakira en Sudáfrica|En español, su subtítulo es Esto es África
 CONMEBOL|3|La confederación sudamericana|Tiene su sede en Luque
 FIFA|3|La que organiza el Mundial|La fundaron en París en 1904
 `;

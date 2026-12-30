@@ -44,10 +44,10 @@ CELTIC|2|The green and white side of Glasgow|The Lisbon Lions played for it
 MODRIC|2|Luka, from Croatia|Winner of the 2018 Ballon d’Or
 ZIDANE|2|The Frenchman who headbutted Materazzi|He scored twice in the 1998 final
 HAALAND|2|Erling, the Norwegian scorer|Born in Leeds, starred for Manchester City
-AGUERO|2|Sergio, who scored at 93:20|He won City the league with the last kick
-KANE|2|Harry, England’s top scorer|Citizen of Orson Welles
-SALAH|2|Mo, the Egyptian winger|The King at Anfield
-ROONEY|2|Wayne, Manchester United’s record scorer|Everton’s teenage wonder
+AGUERO|2|Sergio, who scored at 93:20|He won City the 2012 league in stoppage time
+KANE|2|Harry, England’s captain at the 2022 World Cup|Citizen of Orson Welles
+SALAH|2|Mo, the Egyptian winger|He won the league twice with Liverpool
+ROONEY|2|Wayne, who scored 253 goals for Manchester United|Everton’s teenage wonder
 SCALONI|2|Coach of the champions in Qatar|Lionel, but not Messi
 RIQUELME|2|Boca’s great number 10|He missed a semi-final penalty for Villarreal
 HATTRICK|2|Three goals by one player|Geoff Hurst got one in a final
@@ -69,7 +69,7 @@ ANFIELD|2|Liverpool’s stadium|Home of the Kop
 OLDTRAFFORD|2|Manchester United’s stadium|The Theatre of Dreams
 BOCA|3|The blue and gold club from Buenos Aires|It plays at La Bombonera
 RIVERPLATE|3|The club with the red sash|Boca’s eternal rival
-BATISTUTA|3|Batigol|Fiorentina built him a statue
+BATISTUTA|3|Batigol|Fiorentina’s fans put up a statue of him
 KEMPES|3|Argentina’s hero in 1978|Mario, known as El Matador
 BILARDO|3|Argentina’s coach in 1986|Carlos, a doctor by training
 CRUYFF|3|Johan, the Dutch number 14|A turn is named after him
