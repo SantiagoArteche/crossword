@@ -1,7 +1,7 @@
 import type { LevelId, Locale, ThemeId } from '@tintas/contracts';
 import { describe, expect, it } from 'vitest';
-import { generatePuzzle, wordCells, type Puzzle } from '../src/puzzle/generator.js';
-import { LEVEL_IDS, LEVELS } from '../src/puzzle/levels.js';
+import { generatePuzzle, gridSize, wordCells, type Puzzle } from '../src/puzzle/generator.js';
+import { LEVEL_IDS } from '../src/puzzle/levels.js';
 import { MAIN_THEME_IDS, SPECIAL_THEME_IDS } from '../src/puzzle/themes.js';
 import { normalizedWords } from '../src/puzzle/word-bank.js';
 
@@ -75,7 +75,7 @@ function problemsOf(puzzle: Puzzle, themes: readonly ThemeId[], level: LevelId):
     problems.push(`only ${puzzle.words.length} words`);
   }
   if (puzzle.rows !== puzzle.cols) problems.push('the grid is not square');
-  if (puzzle.rows > LEVELS[level].size) problems.push('the grid is too big');
+  if (puzzle.rows > gridSize(level, themes.length)) problems.push('the grid is too big');
   return problems;
 }
 
