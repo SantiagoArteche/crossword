@@ -25,16 +25,29 @@ export class RequestError extends Error {
 export const errorCode = (error: unknown) =>
   error instanceof RequestError ? error.code : 'INTERNAL';
 
-async function request<T>(method: string, path: string, body?: object): Promise<T> {
+/** Requests that change something and have not finished yet. */
+const writes = new Set<Promise<unknown>>();
+
+function request<T>(method: string, path: string, body?: object): Promise<T> {
+  const result = send<T>(method, path, body);
+  if (method !== 'GET') {
+    writes.add(result);
+    const forget = () => writes.delete(result);
+    result.then(forget, forget);
+  }
+  return result;
+}
+
+async function send<T>(method: string, path: string, body?: object): Promise<T> {
   let response: Response;
   try {
     response = await fetch(`/api${path}`, {
       method,
+      // Lets the last save or the logout finish even if the player closes the tab.
+      keepalive: method !== 'GET',
       ...(body && {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(body),
-        // Lets the last save finish even if the player closes the tab.
-        keepalive: true,
       }),
     });
   } catch {
@@ -51,7 +64,11 @@ export const api = {
   me: () => request<User>('GET', '/auth/me'),
   login: (body: LoginRequest) => request<User>('POST', '/auth/login', body),
   register: (body: RegisterRequest) => request<User>('POST', '/auth/register', body),
-  logout: () => request<void>('POST', '/auth/logout'),
+  /** Goes after whatever is being saved, which needs the session. */
+  logout: async () => {
+    await Promise.allSettled(writes);
+    await request<void>('POST', '/auth/logout');
+  },
   updateUser: (body: UpdateUserRequest) => request<User>('PATCH', '/auth/me', body),
 
   games: () => request<GameSummary[]>('GET', '/games'),
