@@ -28,6 +28,8 @@ export interface GenerateOptions {
   seed: string;
   /** Recently seen answers, used only as a last resort. */
   avoid?: ReadonlySet<string>;
+  /** Layouts to choose from. */
+  attempts?: number;
 }
 
 interface Candidate {
@@ -47,52 +49,42 @@ type PlacedWord = Candidate & Placement;
 
 interface Layout {
   words: PlacedWord[];
-  crossings: number;
+  /** Cells with a letter. */
+  filled: number;
 }
 
-const MAX_ATTEMPTS = 40;
+/** The fullest of this many layouts wins. */
+const ATTEMPTS = 12;
 /** Many themes on a small grid may need more luck to fit at all. */
 const LAST_ATTEMPT = 2000;
-/** The most interlocked of this many complete layouts wins. */
-const GOOD_LAYOUTS = 3;
 const SAMPLE_SIZE = 10;
 
 export function generatePuzzle(options: GenerateOptions): Puzzle {
-  const { locale, themes, level, seed, avoid } = options;
+  const { locale, themes, level, seed, avoid, attempts = ATTEMPTS } = options;
   const config = LEVELS[level];
   const rng = createRng(seed);
-  const target = Math.max(config.words, themes.length);
   const candidates = candidatesFor(locale, themes, config);
 
   let best: Layout | undefined;
-  let complete = 0;
-  for (let i = 0; i < (best ? MAX_ATTEMPTS : LAST_ATTEMPT) && complete < GOOD_LAYOUTS; i++) {
-    const layout = new LayoutBuilder(config, rng, candidates, avoid).build(themes, target);
+  for (let i = 0; i < (best ? attempts : LAST_ATTEMPT); i++) {
+    const layout = new LayoutBuilder(config, rng, candidates, avoid).build(themes);
     if (new Set(layout.words.map((word) => word.theme)).size < themes.length) continue;
-    if (layout.words.length === target) complete++;
-    if (!best || isBetter(layout, best)) best = layout;
+    if (!best || layout.filled > best.filled) best = layout;
   }
   if (!best) throw new Error(`Could not lay out a ${level} crossword with ${themes.join(', ')}`);
 
   return toPuzzle(best.words, config, rng);
 }
 
-function isBetter(a: Layout, b: Layout): boolean {
-  return a.words.length === b.words.length
-    ? a.crossings > b.crossings
-    : a.words.length > b.words.length;
-}
-
 function candidatesFor(
   locale: Locale,
   themes: readonly ThemeId[],
-  { rows, cols, tiers, clue }: LevelConfig,
+  { size, tiers, clue }: LevelConfig,
 ): Candidate[] {
-  const maxLength = Math.max(rows, cols);
   return WORD_BANK[locale]
     .filter(
       (word) =>
-        themes.includes(word.theme) && tiers.includes(word.tier) && word.answer.length <= maxLength,
+        themes.includes(word.theme) && tiers.includes(word.tier) && word.answer.length <= size,
     )
     .map((word) => ({
       answer: word.answer,
@@ -111,7 +103,6 @@ class LayoutBuilder {
   private readonly placed: PlacedWord[] = [];
   private readonly pools = new Map<ThemeId, Candidate[]>();
   private readonly cellsByLetter = new Map<string, number[]>();
-  private crossings = 0;
 
   constructor(
     config: LevelConfig,
@@ -119,8 +110,8 @@ class LayoutBuilder {
     candidates: readonly Candidate[],
     avoid: ReadonlySet<string> = new Set(),
   ) {
-    this.rows = config.rows;
-    this.cols = config.cols;
+    this.rows = config.size;
+    this.cols = config.size;
     this.letters = new Array<string | undefined>(this.rows * this.cols);
     this.directions = new Array<Direction | 'both' | undefined>(this.rows * this.cols);
 
@@ -136,20 +127,26 @@ class LayoutBuilder {
     }
   }
 
-  build(themes: readonly ThemeId[], target: number): Layout {
+  /** Adds words until no more fit. */
+  build(themes: readonly ThemeId[]): Layout {
     const order = shuffle(themes, this.rng);
     this.placeFirst(order[0]!);
 
     const counts = new Map(order.map((theme) => [theme, 0]));
     counts.set(order[0]!, 1);
-    while (this.placed.length < target) {
+    for (;;) {
       // The theme with the fewest words goes first, so all of them show up evenly.
-      const byNeed = [...order].sort((a, b) => counts.get(a)! - counts.get(b)!);
-      const theme = byNeed.find((candidate) => this.placeFrom(candidate));
+      const byNeed = [...counts.keys()].sort((a, b) => counts.get(a)! - counts.get(b)!);
+      const theme = byNeed.find((candidate) => {
+        if (this.placeFrom(candidate)) return true;
+        // Trying again after every other word is slow and seldom works.
+        if (counts.get(candidate)! > 0) counts.delete(candidate);
+        return false;
+      });
       if (!theme) break;
       counts.set(theme, counts.get(theme)! + 1);
     }
-    return { words: this.placed, crossings: this.crossings };
+    return { words: this.placed, filled: this.letters.filter(Boolean).length };
   }
 
   private placeFirst(theme: ThemeId): void {
@@ -241,8 +238,8 @@ class LayoutBuilder {
   private place(word: Candidate, placement: Placement): void {
     for (const [i, cell] of wordCells({ ...placement, answer: word.answer }, this.cols).entries()) {
       const letter = word.answer[i]!;
-      if (this.letters[cell]) this.crossings++;
-      else this.cellsByLetter.set(letter, [...(this.cellsByLetter.get(letter) ?? []), cell]);
+      if (!this.letters[cell])
+        this.cellsByLetter.set(letter, [...(this.cellsByLetter.get(letter) ?? []), cell]);
       this.letters[cell] = letter;
       this.directions[cell] = this.directions[cell] ? 'both' : placement.direction;
     }
@@ -262,21 +259,25 @@ export function wordCells(word: Placement & { answer: string }, cols: number): n
   return Array.from(word.answer, (_, i) => (word.row + dr * i) * cols + (word.col + dc * i));
 }
 
-/** Trims empty edges, numbers the words and picks the cells that come already filled in. */
+function extent(values: readonly number[]): [number, number] {
+  return [Math.min(...values), Math.max(...values)];
+}
+
+/** Trims the grid to the smallest square, numbers the words and picks the cells that come already filled in. */
 function toPuzzle(placed: readonly PlacedWord[], config: LevelConfig, rng: Rng): Puzzle {
-  const top = Math.min(...placed.map((word) => word.row));
-  const left = Math.min(...placed.map((word) => word.col));
   const ends = placed.map((word) => {
     const [dr, dc] = step(word.direction);
-    return [
-      word.row + dr * (word.answer.length - 1),
-      word.col + dc * (word.answer.length - 1),
-    ] as const;
+    const last = word.answer.length - 1;
+    return { row: word.row + dr * last, col: word.col + dc * last };
   });
-  const rows = Math.max(...ends.map(([row]) => row)) - top + 1;
-  const cols = Math.max(...ends.map(([, col]) => col)) - left + 1;
+  const [firstRow, lastRow] = extent([...placed, ...ends].map(({ row }) => row));
+  const [firstCol, lastCol] = extent([...placed, ...ends].map(({ col }) => col));
+  const size = Math.max(lastRow - firstRow, lastCol - firstCol) + 1;
+  // The shorter side is centred.
+  const top = firstRow - Math.floor((size - (lastRow - firstRow + 1)) / 2);
+  const left = firstCol - Math.floor((size - (lastCol - firstCol + 1)) / 2);
 
-  const starts = placed.map((word) => (word.row - top) * cols + (word.col - left));
+  const starts = placed.map((word) => (word.row - top) * size + (word.col - left));
   const numbers = new Map(
     [...new Set(starts)].sort((a, b) => a - b).map((cell, i) => [cell, i + 1]),
   );
@@ -292,9 +293,9 @@ function toPuzzle(placed: readonly PlacedWord[], config: LevelConfig, rng: Rng):
     }))
     .sort((a, b) => a.direction.localeCompare(b.direction) || a.number - b.number);
 
-  const cells = [...new Set(words.flatMap((word) => wordCells(word, cols)))];
+  const cells = [...new Set(words.flatMap((word) => wordCells(word, size)))];
   const prefilled = shuffle(cells, rng)
     .slice(0, Math.round(cells.length * config.prefilled))
     .sort((a, b) => a - b);
-  return { rows, cols, words, prefilled };
+  return { rows: size, cols: size, words, prefilled };
 }
