@@ -169,7 +169,7 @@ class LayoutBuilder {
     for (let start = 0; start < pool.length; start += SAMPLE_SIZE) {
       let best: { word: Candidate; placement: Placement; score: number } | undefined;
       for (const word of pool.slice(start, start + SAMPLE_SIZE)) {
-        if (this.revealsAnswer(word)) continue;
+        if (this.clashes(word)) continue;
         for (const placement of this.placementsFor(word.answer)) {
           const crossings = this.crossingsAt(word.answer, placement);
           if (crossings === 0) continue;
@@ -185,10 +185,13 @@ class LayoutBuilder {
     return false;
   }
 
-  /** Whether a clue would name the answer of another word in the same crossword. */
-  private revealsAnswer(word: Candidate): boolean {
+  /** Whether the word is already there, maybe from another theme, or a clue would name an answer. */
+  private clashes(word: Candidate): boolean {
     return this.placed.some(
-      (other) => other.clueWords.has(word.answer) || word.clueWords.has(other.answer),
+      (other) =>
+        other.answer === word.answer ||
+        other.clueWords.has(word.answer) ||
+        word.clueWords.has(other.answer),
     );
   }
 

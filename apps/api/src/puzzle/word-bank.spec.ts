@@ -22,8 +22,8 @@ describe.each(LOCALES)('word bank (%s)', (locale) => {
     expect(words.flatMap((word) => problemsOf(word, alphabet))).toEqual([]);
   });
 
-  it('does not repeat answers', () => {
-    const answers = words.map((word) => word.answer);
+  it.each(THEME_IDS)('does not repeat answers about %s', (theme) => {
+    const answers = words.filter((word) => word.theme === theme).map((word) => word.answer);
     expect(answers.filter((answer, i) => answers.indexOf(answer) !== i)).toEqual([]);
   });
 
