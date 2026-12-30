@@ -18,7 +18,7 @@ export class StatsService {
   async statsOf(user: User): Promise<Stats> {
     const solvedByUser = and(eq(games.userId, user.id), isNotNull(games.completedAt));
     const word = sql`jsonb_array_elements(${games.puzzle} -> 'words')`;
-    const theme = sql<ThemeId>`${word} ->> 'theme'`;
+    const theme = sql<ThemeId | null>`${word} ->> 'theme'`;
 
     const [levels, themes, days] = await Promise.all([
       this.db
