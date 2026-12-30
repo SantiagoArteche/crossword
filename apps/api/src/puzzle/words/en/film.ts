@@ -12,7 +12,7 @@ SIMBA|1|The Lion King|Mufasa's heir
 FROZEN|1|Film of Elsa and Anna|Let It Go comes from it
 AVATAR|1|Film of tall blue aliens|Pandora is its setting
 ROCKY|1|Boxer played by Stallone|He ran up Philadelphia's museum steps
-ALIEN|1|Creature that hunts Ripley|In space, no one could hear you scream
+ALIEN|1|Creature that hunts Ripley|Its poster warned that in space no one can hear you scream
 HULK|1|Green Marvel giant|Bruce Banner in a bad mood
 THOR|1|Marvel hero with a hammer|Chris Hemsworth role
 YODA|1|Small green Jedi master|Speak backwards, he does
@@ -27,10 +27,10 @@ FRIENDS|1|Sitcom of Ross and Rachel|Ten seasons at Central Perk
 HOMER|2|Bart Simpson's dad|Safety inspector in Sector 7-G
 CHAPLIN|2|The Tramp|He made The Great Dictator
 PIXAR|2|Studio of Toy Story|Its logo has a hopping lamp
-DISNEY|2|Mickey's studio|Walt, who won 22 Academy Awards
+DISNEY|2|Mickey's studio|Walt, who opened a theme park in California in 1955
 MATRIX|2|Film of Neo and the red pill|The Wachowskis released it in 1999
 PSYCHO|2|Film with a famous shower scene|Norman Bates runs its motel
-CASABLANCA|2|Film of Bogart and Bergman|They'll always have Paris in it
+CASABLANCA|2|Film of Bogart and Bergman|Its lovers will always have Paris
 GODFATHER|2|Don Corleone's title|He made an offer you can't refuse
 JAWS|2|Spielberg's shark film|They needed a bigger boat
 GLADIATOR|2|Russell Crowe's Roman epic|Are you not entertained?, he asks
@@ -65,7 +65,7 @@ GARBO|3|Swedish star of silent films|She wanted to be alone
 LYNCH|3|Director of Mulholland Drive|Co-creator of Twin Peaks
 CUARON|3|Mexican director of Gravity|Roma's maker
 LUMIERE|3|Brothers who pioneered cinema|They filmed workers leaving a factory
-MELIES|3|Maker of A Trip to the Moon|Magician who invented screen tricks
+MELIES|3|Maker of A Trip to the Moon|Stage magician who brought his tricks to the screen
 CAMEO|3|Brief appearance by a celebrity|Stan Lee's habit
 MONTAGE|3|Sequence of short edited shots|Rocky trains during one
 ZOOM|3|To make the image look closer|Change of focal length

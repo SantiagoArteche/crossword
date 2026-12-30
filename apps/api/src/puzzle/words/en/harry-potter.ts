@@ -1,15 +1,15 @@
 /** ANSWER | tier (1-3) | direct clue | harder clue */
 export default `
-POTTER|1|Surname of the Boy Who Lived|It belongs to James, Lily and Harry
+POTTER|1|Surname of the Boy Who Lived|James, Lily and Harry share this name
 HERMIONE|1|Best friend of Harry and Ron|Her parents are dentists
 RON|1|Harry’s best friend|He is terrified of spiders
 HAGRID|1|Keeper of Keys at Hogwarts|Half-giant with a soft spot for monsters
 DUMBLEDORE|1|Headmaster of Hogwarts|Albus Percival Wulfric Brian
 SNAPE|1|Potions master|The Half-Blood Prince
-VOLDEMORT|1|He Who Must Not Be Named|He split his soul into seven
+VOLDEMORT|1|He Who Must Not Be Named|He set out to split his soul into seven
 DRACO|1|Harry’s rival in Slytherin|Son of Lucius and Narcissa
 HOGWARTS|1|School of Witchcraft and Wizardry|Castle with moving staircases
-GRYFFINDOR|1|House of the lion|The one for the brave
+GRYFFINDOR|1|House of the lion|Where the Sorting Hat sends the brave
 SLYTHERIN|1|House of the serpent|Its common room is under the lake
 QUIDDITCH|1|Sport played on broomsticks|Seven players a side and four balls
 MUGGLE|1|Person without magic|Vernon Dursley, for one
@@ -30,7 +30,7 @@ LUNA|1|Lovegood, the friend from Ravenclaw|She reads The Quibbler
 ROWLING|1|Author of the series|She goes by the initials J. K.
 NEVILLE|2|Longbottom, the forgetful friend|He killed Nagini with a sword
 HUFFLEPUFF|2|House of the badger|Home to Cedric and Tonks
-RAVENCLAW|2|House of the eagle|The one with the lost diadem
+RAVENCLAW|2|House of the eagle|Its founder owned the lost diadem
 HORCRUX|2|Object that hides a piece of a soul|The ring, the locket or the cup
 BASILISK|2|Giant snake in the Chamber of Secrets|Its stare kills
 HOGSMEADE|2|Wizarding village near the school|Home of the Three Broomsticks
@@ -55,7 +55,7 @@ TIMETURNER|2|Hourglass that takes you back|How Hermione attended several classes
 FRED|2|One of the red-haired twins|The twin who died in the final battle
 AUROR|2|Wizard who hunts dark wizards|Tonks’s job
 LOCKHART|2|Gilderoy, the vain teacher|He lost his memory to his own spell
-MALFOY|2|Surname of Lucius and Narcissa|The one with a manor in Wiltshire
+MALFOY|2|Surname of Lucius and Narcissa|Family with a manor in Wiltshire
 CLOAK|2|It makes Harry invisible|One of the three Deathly Hallows
 NIMBUS|2|Make of Harry’s first broomstick|The 2000 ended up in the Whomping Willow
 GLASSES|2|Harry’s are round|Hermione mends them with a spell
@@ -69,7 +69,7 @@ FILCH|3|Caretaker of Hogwarts|His cat is Mrs Norris
 MYRTLE|3|The moaning ghost in the bathroom|She died looking into yellow eyes
 PEEVES|3|The castle’s poltergeist|He never made it into the films
 KREACHER|3|House-elf of the Black family|He lived at Grimmauld Place
-SLUGHORN|3|Horace, host of a club for the talented|He altered a memory about seven pieces
+SLUGHORN|3|Horace, host of a club for the talented|He altered his own memory about Horcruxes
 TRELAWNEY|3|Divination teacher|She foretold a boy born in July
 QUIRRELL|3|Teacher with a turban|He carried his master on the back of his head
 FLITWICK|3|The tiny Charms teacher|Head of Ravenclaw
@@ -81,12 +81,12 @@ MANDRAKE|3|Plant that screams when pulled up|It cures the petrified
 BEZOAR|3|Stone that saves you from most poisons|It comes from the stomach of a goat
 PENSIEVE|3|Basin for watching memories|Where Harry learned the truth about Snape
 SQUIB|3|Child of wizards born without magic|Filch is one
-QUAFFLE|3|Red ball used to score goals|The one Chasers throw
+QUAFFLE|3|Red ball used to score goals|Chasers throw it through the hoops
 BLUDGER|3|Ball that knocks players down|Beaters hit it away
 DURMSTRANG|3|Karkaroff’s school|It came by ship to the Triwizard Tournament
 BEAUXBATONS|3|Madame Maxime’s school|It arrived in a flying carriage
 GRINDELWALD|3|Dark wizard defeated in 1945|He held the Elder Wand before Dumbledore
-OLLIVANDER|3|Wandmaker|He remembers every one he ever sold
+OLLIVANDER|3|Wandmaker|He remembers every wand he ever sold
 SECTUMSEMPRA|3|Spell that slashes|Harry found it in a used Potions book
 CRUCIO|3|Curse that tortures|One of the three Unforgivables
 RICKMAN|3|Alan, the actor who played Snape|Also the villain in Die Hard

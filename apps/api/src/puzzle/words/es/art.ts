@@ -6,40 +6,40 @@ PINTURA|1|Arte de Velázquez y Goya|Al óleo, al temple o acrílica
 PINCEL|1|Herramienta del pintor|De cerdas, chato o redondo
 MUSEO|1|El Louvre o el Prado|Casa de las musas, en origen
 RETRATO|1|Pintura de una persona|La Gioconda lo es
-MARCO|1|Borde del cuadro|Rodea al lienzo
-ESTATUA|1|Figura esculpida|La de la Libertad mira a Nueva York
+MARCO|1|Borde del cuadro|Fue también la moneda alemana antes del euro
+ESTATUA|1|Figura esculpida|La de la Libertad fue un regalo de Francia
 DAVID|1|Escultura famosa de Miguel Ángel|Mármol de más de cinco metros en Florencia
 MONALISA|1|La Gioconda|Sonríe detrás de un vidrio en el Louvre
 DIBUJO|1|Imagen hecha con lápiz|Escher los hacía imposibles
 COLOR|1|Rojo, azul o verde|Tiene tono, saturación y valor
-AZUL|1|Color primario del cielo|Klein patentó uno propio
+AZUL|1|Color primario del cielo|Yves Klein creó uno propio
 ROJO|1|Color primario de la sangre|Bermellón o carmín
 AMARILLO|1|Color primario de los girasoles|El favorito de Van Gogh en Arlés
 VERDE|1|Mezcla de azul y amarillo|Veronés o esmeralda
 LAPIZ|1|Se usa para bocetar y se borra|HB o 2B
 TEATRO|1|Arte de actuar en un escenario|El Colón es el más famoso de Buenos Aires
-DANZA|1|Arte del movimiento|Pina Bausch la llevó a Wuppertal
+DANZA|1|Arte del movimiento|Pina Bausch la renovó desde Wuppertal
 BALLET|1|El lago de los cisnes, por ejemplo|Se baila en puntas con tutú
-FOTO|1|Imagen que saca una cámara|Lo que hacían Cartier-Bresson y Capa
-TELA|1|Donde se pinta un cuadro|Lienzo
+FOTO|1|Imagen que saca una cámara|Cartier-Bresson la sacaba en el instante decisivo
+TELA|1|Género que se estira en un bastidor para pintar|Si el tema da para mucho, hay para cortar
 MURAL|1|Pintura sobre una pared|Siqueiros pintó muchos
 ARCILLA|1|Tierra húmeda que se modela|Materia prima del alfarero
-FRIDA|2|Kahlo, pintora mexicana de autorretratos|La dueña de la Casa Azul de Coyoacán
-RIVERA|2|Diego, muralista mexicano|Pintó y vio destruir su mural en el Rockefeller Center
+FRIDA|2|Kahlo, pintora mexicana de autorretratos|Nació y murió en la Casa Azul de Coyoacán
+RIVERA|2|Diego, muralista mexicano|Le destruyeron un mural en el Rockefeller Center
 GOYA|2|Pintor de La maja desnuda|Aragonés de las Pinturas negras
 MONET|2|Pintor de los nenúfares|Impresión, sol naciente es suyo
-MANET|2|Pintor de Olympia|Autor del Almuerzo sobre la hierba
+MANET|2|Pintor de Olympia|Su Almuerzo sobre la hierba escandalizó en 1863
 DEGAS|2|Pintor de bailarinas|Su bailarina de catorce años es de cera
 RODIN|2|Escultor de El pensador|Esculpió El beso y Los burgueses de Calais
 KLIMT|2|Austríaco de El beso|Vienés del pan de oro
-MUNCH|2|Noruego de El grito|Pintó la angustia en un puente de Oslo
+MUNCH|2|Noruego de El grito|Autor de La niña enferma, con museo propio en Oslo
 MIRO|2|Catalán de formas y estrellas de colores|Joan, de las Constelaciones
 WARHOL|2|Artista pop de las latas de sopa|Dueño de The Factory
 BOTERO|2|Colombiano de figuras voluminosas|Fernando, de Medellín
-BANKSY|2|Grafitero británico anónimo|Trituró su propia obra en una subasta
+BANKSY|2|Grafitero británico de Niña con globo|Trituró su propia obra en una subasta
 GAUDI|2|Arquitecto de la Sagrada Familia|Lo atropelló un tranvía en 1926
 BERNI|2|Argentino de Juanito Laguna|Rosarino que hizo collages con chatarra
-QUINQUELA|2|Pintor del puerto de La Boca|Benito, de apellido Martín
+QUINQUELA|2|Pintor del puerto de La Boca|Benito, el que le dio colores a Caminito
 OLEO|2|Pintura a base de aceite|Van Eyck perfeccionó esa técnica
 FRESCO|2|Pintura sobre yeso húmedo|Como los de la Capilla Sixtina
 ACUARELA|2|Pintura que se diluye en agua|Transparente y sobre papel
@@ -64,10 +64,10 @@ MAGRITTE|3|Belga de Esto no es una pipa|Surrealista del bombín y la manzana
 KANDINSKY|3|Ruso pionero de la abstracción|Escribió De lo espiritual en el arte
 ROTHKO|3|Pintor de grandes campos de color|Tiene una capilla en Houston
 POLLOCK|3|Pintor del goteo|Jack the Dripper
-HOPPER|3|Estadounidense de Nighthawks|Retrató la soledad en un bar de noche
-CALDER|3|Escultor de los móviles|Colgó sus esculturas en el aire
+HOPPER|3|Estadounidense de Nighthawks|Una casa que pintó inspiró la de Psicosis
+CALDER|3|Escultor de los móviles|Sus nubes cuelgan del Aula Magna de Caracas
 CHAGALL|3|Pintor de novios que vuelan|Bielorruso que pintó el techo de la Ópera de París
-TIZIANO|3|Veneciano de la Venus de Urbino|Maestro del color en Venecia
+TIZIANO|3|Veneciano de la Venus de Urbino|Retrató a Carlos V a caballo en Mühlberg
 GIOTTO|3|Pintor de la capilla de los Scrovegni|Dejó atrás la rigidez bizantina
 BAUHAUS|3|Escuela alemana de diseño|Gropius la fundó en Weimar
 DADA|3|Movimiento del urinario de Duchamp|Nació en el Cabaret Voltaire
@@ -77,8 +77,8 @@ SFUMATO|3|Técnica de contornos difusos de Leonardo|Humo en la cara de la Giocon
 GRABADO|3|Imagen impresa desde una plancha|Durero y Rembrandt fueron maestros en eso
 FRISO|3|Banda decorativa del templo griego|Entre el arquitrabe y la cornisa
 ATRIL|3|Soporte para el cuadro o la partitura|Caballete de escritorio
-TOTEM|3|Poste tallado de pueblos norteamericanos|Talla sagrada en un tronco
-MOSAICO|3|Imagen hecha con piezas pequeñas|Los de Ravena brillan en oro
+TOTEM|3|Poste tallado de pueblos norteamericanos|Freud lo puso en un título junto al tabú
+MOSAICO|3|Imagen hecha con piezas pequeñas|Los de Rávena brillan en oro
 ORIGAMI|3|Arte japonés de plegar papel|Mil grullas conceden un deseo
 RETABLO|3|Obra detrás del altar|El de Isenheim es de Grünewald
 CUADRO|1|Se cuelga en la pared del museo|En el teatro, parte de un acto

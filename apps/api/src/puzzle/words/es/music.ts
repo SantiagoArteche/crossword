@@ -4,7 +4,7 @@ GUITARRA|1|Instrumento de seis cuerdas|Andrés Segovia la llevó a las salas de 
 PIANO|1|Instrumento de teclas blancas y negras|Bartolomeo Cristofori lo inventó hacia 1700
 TANGO|1|Género rioplatense que cantaba Gardel|Un pensamiento triste que se baila, según Discépolo
 ROCK|1|Género de los Rolling Stones|Little Richard y Chuck Berry están entre sus pioneros
-OPERA|1|Teatro completamente cantado|Lo que se representa en La Scala
+OPERA|1|Obra teatral cantada, con orquesta|Lo que se representa en La Scala
 CORO|1|Grupo de personas que cantan juntas|Schiller llega a la Novena de Beethoven gracias a él
 BATERIA|1|Instrumento de tambores y platillos|El puesto de Ringo y de John Bonham
 VIOLIN|1|Cuerda frotada que se apoya en el hombro|Stradivarius por excelencia
@@ -22,10 +22,10 @@ ARPA|1|Instrumento vertical de muchas cuerdas|Tiene siete pedales y suele ser do
 NOTA|1|Do, re o mi, por ejemplo|Redonda, blanca o negra
 RADIO|1|Aparato donde suenan los temas del momento|Kraftwerk la unió a la actividad en 1975
 BOMBO|1|Tambor grande de sonido grave|El legüero acompaña a la chacarera
-SAXO|2|Viento de metal clásico del jazz|Coltrane lo tocó tenor y soprano
+SAXO|2|Viento con lengüeta, clásico del jazz|Coltrane lo tocó tenor y soprano
 JAZZ|2|Género nacido en Nueva Orleans|Swing, bebop y cool son ramas suyas
 BLUES|2|Género melancólico de B. B. King|Doce compases y una nota triste
-REGGAE|2|Género jamaiquino de Bob Marley|Acentúa el segundo y el cuarto tiempo
+REGGAE|2|Género jamaiquino de Bob Marley|Género de Jimmy Cliff y Peter Tosh
 BOLERO|2|Canción romántica lenta|Ravel compuso uno que crece durante un cuarto de hora
 FLAMENCO|2|Arte andaluz de cante, toque y baile|Camarón y Paco de Lucía lo renovaron
 MOZART|2|Genio de Salzburgo|Dejó inconcluso su Réquiem en 1791
@@ -44,14 +44,14 @@ BATUTA|2|Varita del director de orquesta|Von Karajan la movía con los ojos cerr
 NIRVANA|2|Banda de Kurt Cobain|Lanzó Nevermind en 1991
 CERATI|2|Cantante de Soda Stereo|Grabó Bocanada y Fuerza natural
 SPINETTA|2|El Flaco del rock argentino|Lideró Almendra, Pescado Rabioso e Invisible
-PIAZZOLLA|2|Autor de Adiós Nonino|Revolucionó el tango desde Mar del Plata
+PIAZZOLLA|2|Autor de Adiós Nonino|Marplatense que revolucionó el tango con su bandoneón
 SHAKIRA|2|Colombiana de Hips Don't Lie|Barranquillera de Pies descalzos
 BOWIE|2|David que fue Ziggy Stardust|Su último disco, Blackstar, salió dos días antes de su muerte
-RITMO|2|Lo que marca el compás|Orden del sonido en el tiempo
-SOLO|2|Pasaje que toca un único músico|Momento de lucimiento sin compañía
+RITMO|2|Lo que lleva el baterista y sigue el que baila|Orden del sonido en el tiempo
+SOLO|2|Pasaje que toca un único músico|Jimmy Page toca uno célebre en Stairway to Heaven
 UKELELE|2|Guitarrita hawaiana de cuatro cuerdas|Desciende del braguinha portugués
 HIMNO|2|Canción que representa a un país|El de España no tiene letra oficial
-PENTAGRAMA|3|Cinco líneas donde se escribe la música|Cuatro espacios y cinco líneas
+PENTAGRAMA|3|Cinco líneas donde se escribe la música|Por él se reparten claves, figuras y silencios
 FUGA|3|Forma en que las voces se persiguen con un tema|Pareja habitual de la tocata
 SONATA|3|Obra para uno o dos instrumentos|Claro de luna es una
 ARIA|3|Pieza para solista dentro de una ópera|Nessun dorma, por ejemplo
@@ -69,7 +69,7 @@ LISZT|3|Húngaro virtuoso del piano|Suegro de Wagner
 CLAVE|3|Signo que abre el pentagrama|De sol, de fa o cubana de madera
 OCTAVA|3|Distancia de un do al siguiente do|Intervalo que duplica la frecuencia
 TIMBRE|3|Cualidad que distingue a un instrumento de otro|Color del sonido
-ARPEGIO|3|Acorde tocado nota por nota|Notas de un acorde en fila
+ARPEGIO|3|Acorde tocado nota por nota|Con uno tras otro empieza el Claro de luna de Beethoven
 CHARANGO|3|Cuerda andina de caja pequeña|Se hacía con caparazón de armadillo
 MARIMBA|3|Percusión de láminas de madera|Emblema musical de Guatemala
 MILONGA|3|Prima campera y bailable del tango|Género y también salón de baile porteño

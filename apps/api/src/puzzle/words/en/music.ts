@@ -2,11 +2,11 @@
 export default `
 GUITAR|1|Six-stringed instrument|Segovia took it into the concert hall
 PIANO|1|Instrument with black and white keys|Cristofori's invention from around 1700
-DRUMS|1|Instrument played with sticks|Ringo's and Bonham's place on stage
+DRUMS|1|Percussion kit played with sticks|Ringo's and Bonham's place on stage
 VIOLIN|1|Bowed instrument held under the chin|Stradivari's masterpiece
 FLUTE|1|Wind instrument held sideways|Mozart wrote an opera about a magic one
 ROCK|1|Genre of the Rolling Stones|Roll's partner
-OPERA|1|Play that is entirely sung|La Scala staple
+OPERA|1|Drama set to music and sung|La Scala staple
 TANGO|1|Dance from Buenos Aires|A sad thought that is danced
 SONG|1|It has verses and a chorus|Schubert wrote over six hundred
 CHOIR|1|Group of singers in a church|Sopranos, altos, tenors and basses
@@ -43,11 +43,11 @@ BATON|2|Conductor's stick|Lully fatally hurt his foot with a bigger one
 NIRVANA|2|Kurt Cobain's band|They released Nevermind
 BOWIE|2|Singer who was Ziggy Stardust|Blackstar was his farewell
 HENDRIX|2|Guitarist who burned his guitar|He played the anthem at Woodstock
-ENCORE|2|Extra song at the end of a concert|Again, to a French audience
+ENCORE|2|Extra song at the end of a concert|Again, in French
 TEMPO|2|Speed of the music|Allegro or largo
 LYRICS|2|Words of a song|Bernie Taupin supplied them to Elton John
-DUET|2|Song for two|Number for a pair
-SOLO|2|Passage for one performer|Not a group effort
+DUET|2|Song for two|Islands in the Stream or Don't Go Breaking My Heart
+SOLO|2|Passage for one performer|Jimmy Page plays a famous one in Stairway to Heaven
 UKULELE|2|Small Hawaiian guitar|Jumping flea, in Hawaiian
 BANJO|2|Round-bodied bluegrass instrument|Earl Scruggs picked it
 SAX|2|Coltrane's instrument, for short|Adolphe's invention, for short
@@ -62,12 +62,12 @@ BASSOON|3|Low double-reed woodwind|It opens The Rite of Spring
 SITAR|3|Ravi Shankar's instrument|George Harrison played it on Norwegian Wood
 RAVEL|3|French composer of Bolero|He orchestrated Pictures at an Exhibition
 SATIE|3|Composer of the Gymnopedies|Eccentric behind Vexations
-WAGNER|3|German composer of the Ring cycle|Bayreuth was built for him
+WAGNER|3|German composer of the Ring cycle|He founded the Bayreuth Festival
 LISZT|3|Hungarian piano virtuoso|Father-in-law of the Ring cycle's composer
 CLEF|3|Symbol at the start of a staff|Treble or bass
 OCTAVE|3|Interval of eight notes|Its top note doubles the frequency
 TIMBRE|3|Tone colour of an instrument|What tells a horn from a harp
-ARPEGGIO|3|Chord played one note at a time|Broken chord
+ARPEGGIO|3|Chord played one note at a time|The Moonlight Sonata opens with one after another
 RIFF|3|Short repeated guitar phrase|Smoke on the Water opens with one
 MARIMBA|3|Wooden percussion with bars|Guatemala's national instrument
 FLAT|3|Sign that lowers a note a semitone|Opposite of sharp

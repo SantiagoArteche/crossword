@@ -1,11 +1,11 @@
 /** ANSWER | tier (1-3) | direct clue | harder clue */
 export default `
-ROME|1|Empire of Julius Caesar|It was not built in a day
+ROME|1|City of the Colosseum and the gladiators|It was not built in a day
 EGYPT|1|Land of the pharaohs|Narmer united its Upper and Lower halves
 PHARAOH|1|King of ancient Egypt|He wore a double crown
 COLUMBUS|1|He reached America in 1492|He commanded the Pinta, the Nina and another
 INCA|1|Empire with its capital in Cusco|Atahualpa was one
-MAYA|1|Civilization of Chichen Itza|They counted in base twenty
+MAYA|1|Civilisation of Chichen Itza|They counted in base twenty
 AZTEC|1|Empire of Moctezuma|Founder of Tenochtitlan
 NAPOLEON|1|Emperor defeated at Waterloo|He died on Saint Helena
 CAESAR|1|Roman killed on the Ides of March|He crossed the Rubicon
@@ -22,7 +22,7 @@ SPARTA|1|Greek city of fierce warriors|Home of Leonidas
 TROY|1|City of the wooden horse|Schliemann dug it up at Hisarlik
 WALL|1|Berlin's came down in 1989|Hadrian built one
 SWORD|1|Weapon of a medieval warrior|Damocles sat beneath one
-CLEOPATRA|2|Last queen of Egypt|She had children with Mark Antony
+CLEOPATRA|2|Last queen of ancient Egypt|She had children with Mark Antony
 BOLIVAR|2|Liberator of Venezuela|He wrote the Jamaica Letter
 MANDELA|2|South African president and Nobel laureate|He spent 27 years in prison
 GANDHI|2|Leader of Indian independence|He led the Salt March
@@ -34,14 +34,14 @@ ATTILA|2|King of the Huns|The Scourge of God
 NERO|2|Emperor when Rome burned|Builder of the Golden House
 ATHENS|2|Birthplace of democracy|City of Pericles
 SPUTNIK|2|First artificial satellite|Fellow traveller, in Russian
-BASTILLE|2|Paris prison stormed in 1789|It fell on a July 14
+BASTILLE|2|Paris prison stormed in 1789|It fell on 14 July
 TITANIC|2|Ship that sank in 1912|The Carpathia picked up its survivors
 DRAKE|2|English captain of the Golden Hind|Bowls player before the Armada, says legend
 MAGELLAN|2|He began the first voyage around the world|He died at Mactan in 1521
 CORTES|2|Conqueror of Mexico|Hernan, who scuttled his ships
 TSAR|2|Russian emperor|Title borrowed from a Roman name
 SAMURAI|2|Warrior of feudal Japan|Follower of bushido
-PLAGUE|2|The Black Death, for one|It closed London's theatres in 1592
+PLAGUE|2|The Black Death, for one|It closed London's theatres in 1593
 SERF|2|Medieval peasant bound to the land|Alexander II freed them in 1861
 PAPYRUS|2|Egyptian writing material|Nile plant turned into page
 SENATE|2|Assembly of ancient Rome|The S in SPQR
@@ -61,11 +61,11 @@ HANNIBAL|3|He crossed the Alps with elephants|Victor at Cannae
 CARTHAGE|3|Rome's rival in the Punic Wars|Cato insisted it must be destroyed
 TRAJAN|3|Roman emperor with a famous column|He conquered Dacia
 RAMESSES|3|Pharaoh of Abu Simbel|He fought the Hittites at Kadesh
-HAMMURABI|3|Babylonian king of a law code|An eye for an eye was his idea
+HAMMURABI|3|Babylonian king of a law code|His stele in the Louvre demands an eye for an eye
 YALTA|3|1945 conference of the Big Three|Crimean summit
 ROSETTA|3|Stone that unlocked hieroglyphs|Champollion's key
 DOGE|3|Ruler of old Venice|He lived by St Mark's
-VISIGOTH|3|Germanic people who sacked Rome|Alaric, for one
+VISIGOTH|3|Member of a Germanic people that sacked Rome|Alaric, for one
 JACOBIN|3|French revolutionary like Robespierre|Member of a radical Paris club
 KREMLIN|3|Seat of power in Moscow|Citadel, in Russian
 APARTHEID|3|South African segregation|Afrikaans for separateness
@@ -73,7 +73,7 @@ MARATHON|3|Greek battle that named a race|Miltiades won there in 490 BC
 HELOT|3|Serf of the Spartans|Subjugated Messenian
 GLASNOST|3|Gorbachev's policy of openness|Perestroika's partner
 ARMADA|3|Spanish fleet of 1588|Medina Sidonia commanded it
-MAGNA|3|Carta of 1215|First word of a Runnymede document
+MAGNA|3|Word before Carta, in 1215|First word of a Runnymede document
 MEDICI|3|Ruling family of Florence|Lorenzo the Magnificent's family
 QUEEN|1|Victoria or Elizabeth, for example|Lady Jane Grey held the title for nine days
 PRINCE|1|Son of a king|Title of a guide for rulers by Machiavelli
