@@ -1,0 +1,36 @@
+.wordmark {
+  display: inline-flex;
+  isolation: isolate;
+  font-stretch: 118%;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.wordmark > span {
+  position: relative;
+  padding: 0.28em 0.36em;
+}
+
+.wordmark > span::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: var(--ink);
+  content: '';
+  mix-blend-mode: multiply;
+}
+
+.wordmark > span:first-child {
+  --ink: #ff6fae;
+}
+
+.wordmark > span:last-child {
+  --ink: #45bdf5;
+  margin-left: -0.3em;
+}
+
+.wordmark > span:last-child::before {
+  transform: translateY(0.12em);
+}

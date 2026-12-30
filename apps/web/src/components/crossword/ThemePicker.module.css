@@ -1,0 +1,37 @@
+.word {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.word:hover {
+  background: color-mix(in srgb, var(--ink) 35%, transparent);
+}
+
+.word[aria-pressed='true']:hover {
+  background: rgb(255 255 255 / 0.25);
+}
+
+.word:focus-visible {
+  z-index: 1;
+  outline-offset: -1px;
+  outline-width: 4px;
+}
+
+.letter {
+  z-index: 1; /* Above the inks, which make a stacking context of their own. */
+  display: grid;
+  place-items: center;
+  font-stretch: 105%;
+  font-weight: 750;
+  line-height: 1;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+
+.letter[data-inked='false'] {
+  opacity: 0.55;
+}
