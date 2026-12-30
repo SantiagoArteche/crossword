@@ -5,6 +5,9 @@ import { LEVEL_IDS, LEVELS } from '../src/puzzle/levels.js';
 import { MAIN_THEME_IDS, SPECIAL_THEME_IDS } from '../src/puzzle/themes.js';
 import { normalizedWords } from '../src/puzzle/word-bank.js';
 
+/** Fewest words that make a decent crossword. */
+const MIN_WORDS: Record<LevelId, number> = { easy: 7, normal: 11, hard: 13, hardcore: 15 };
+
 /** Every non-empty subset of the themes. */
 const combinationsOf = (themes: readonly ThemeId[]): ThemeId[][] =>
   Array.from({ length: 2 ** themes.length - 1 }, (_, i) =>
@@ -22,7 +25,13 @@ const SPECIAL_COMBINATIONS = combinationsOf(SPECIAL_THEME_IDS).flatMap((special)
 
 function failuresIn(combinations: ThemeId[][], locale: Locale, level: LevelId): string[] {
   return combinations.flatMap((themes) => {
-    const puzzle = generatePuzzle({ locale, themes, level, seed: themes.join() });
+    const puzzle = generatePuzzle({
+      locale,
+      themes,
+      level,
+      seed: themes.join(),
+      attempts: 4, // Fewer than in a real game, to be strict and quick.
+    });
     return problemsOf(puzzle, themes, level).map((p) => `${themes.join('+')}: ${p}`);
   });
 }
@@ -62,12 +71,11 @@ function problemsOf(puzzle: Puzzle, themes: readonly ThemeId[], level: LevelId):
   if (puzzle.words.some((word) => normalizedWords(word.clue).some((w) => answers.includes(w)))) {
     problems.push('a clue gives away another answer');
   }
-  if (puzzle.words.length < Math.max(LEVELS[level].words, themes.length) * 0.8) {
+  if (puzzle.words.length < MIN_WORDS[level]) {
     problems.push(`only ${puzzle.words.length} words`);
   }
-  if (puzzle.rows > LEVELS[level].rows || puzzle.cols > LEVELS[level].cols) {
-    problems.push('the grid is too big');
-  }
+  if (puzzle.rows !== puzzle.cols) problems.push('the grid is not square');
+  if (puzzle.rows > LEVELS[level].size) problems.push('the grid is too big');
   return problems;
 }
 

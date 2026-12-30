@@ -46,6 +46,7 @@ packages/contracts/  HTTP types shared by both
 Some decisions worth knowing:
 
 - **Answers never reach the browser.** The API checks the letters and says only what the level allows: word by word on easy and normal, by spending a check on hard, and nothing until the end on hardcore.
+- **Grids are square** and get words until no more fit. Of several layouts, the fullest one wins.
 - **The generator is deterministic.** The same seed gives the same crossword, which is how everyone gets the same daily one. Tests lay out all 1023 combinations of the main themes, plus the special ones, on every level and in both languages.
 - **Sessions are random tokens** in an HttpOnly cookie, stored hashed. Logging out really ends them, and there is no signing secret to manage.
 - **A day counts as played with the first move**, in the player's own timezone.
