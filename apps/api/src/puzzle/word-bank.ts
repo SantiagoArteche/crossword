@@ -1,0 +1,82 @@
+import type { Locale, ThemeId } from '@tintas/contracts';
+import enArt from './words/en/art.js';
+import enFilm from './words/en/film.js';
+import enFood from './words/en/food.js';
+import enGeography from './words/en/geography.js';
+import enHistory from './words/en/history.js';
+import enLiterature from './words/en/literature.js';
+import enMusic from './words/en/music.js';
+import enScience from './words/en/science.js';
+import enSports from './words/en/sports.js';
+import enTechnology from './words/en/technology.js';
+import esArt from './words/es/art.js';
+import esFilm from './words/es/film.js';
+import esFood from './words/es/food.js';
+import esGeography from './words/es/geography.js';
+import esHistory from './words/es/history.js';
+import esLiterature from './words/es/literature.js';
+import esMusic from './words/es/music.js';
+import esScience from './words/es/science.js';
+import esSports from './words/es/sports.js';
+import esTechnology from './words/es/technology.js';
+
+export type Tier = 1 | 2 | 3;
+
+export interface BankWord {
+  answer: string;
+  theme: ThemeId;
+  tier: Tier;
+  easy: string;
+  hard: string;
+}
+
+function parse(sources: Record<ThemeId, string>): readonly BankWord[] {
+  return Object.entries(sources).flatMap(([theme, source]) =>
+    source
+      .trim()
+      .split('\n')
+      .map((line) => {
+        const [answer = '', tier, easy = '', hard = ''] = line.split('|');
+        return { answer, theme: theme as ThemeId, tier: Number(tier) as Tier, easy, hard };
+      }),
+  );
+}
+
+export const WORD_BANK: Record<Locale, readonly BankWord[]> = {
+  es: parse({
+    music: esMusic,
+    history: esHistory,
+    geography: esGeography,
+    sports: esSports,
+    science: esScience,
+    art: esArt,
+    film: esFilm,
+    literature: esLiterature,
+    food: esFood,
+    technology: esTechnology,
+  }),
+  en: parse({
+    music: enMusic,
+    history: enHistory,
+    geography: enGeography,
+    sports: enSports,
+    science: enScience,
+    art: enArt,
+    film: enFilm,
+    literature: enLiterature,
+    food: enFood,
+    technology: enTechnology,
+  }),
+};
+
+/** The words of a text, uppercase and without accents (Ñ is a letter of its own and stays). */
+export function normalizedWords(text: string): string[] {
+  return (
+    text
+      .toUpperCase()
+      .normalize('NFD')
+      .replace(/N\u0303/g, 'Ñ')
+      .replace(/[\u0300-\u036f]/g, '')
+      .match(/[A-ZÑ]+/g) ?? []
+  );
+}
