@@ -38,7 +38,7 @@ FRODO|2|Hobbit who carries the ring|Bilbo's heir
 GANDALF|2|Wizard who tells a Balrog it shall not pass|The Grey, later the White
 ULYSSES|2|Joyce's Dublin novel|Roman name of Odysseus
 ILIAD|2|Homer's poem about the Trojan War|It sings the wrath of Achilles
-ODYSSEY|2|Poem of a long trip back to Ithaca|Long journey
+ODYSSEY|2|Poem of a long trip back to Ithaca|Penelope weaves and unweaves in it
 SONNET|2|Poem of fourteen lines|Shakespeare wrote 154
 PROSE|2|Ordinary writing, not poetry|Monsieur Jourdain spoke it unknowingly
 ESSAY|2|Short text about a subject|Montaigne invented the genre
@@ -57,17 +57,17 @@ HOLDEN|2|Hero of The Catcher in the Rye|Caulfield who hated phonies
 DANTE|3|Author of the Divine Comedy|Virgil was his guide
 VIRGIL|3|Author of the Aeneid|Guide through the Inferno
 AESOP|3|Greek teller of fables|His fox gave up on the grapes
-CAMUS|3|Author of The Stranger|The Plague is his
+CAMUS|3|French author of The Outsider|The Plague is his
 PROUST|3|Author of In Search of Lost Time|A madeleine brought it all back to him
 JOYCE|3|Author of Dubliners|He is celebrated on Bloomsday
 WOOLF|3|Author of Mrs Dalloway|She wanted a room of one's own
-BRONTE|3|Surname of Emily, Charlotte and Anne|Haworth sisters
+BRONTE|3|Surname of Emily, Charlotte and Anne|Surname of Jane Eyre's creator
 PESSOA|3|Portuguese poet with many personas|The Book of Disquiet is his
 PLATH|3|Author of The Bell Jar|Sylvia, who wrote Ariel
 ELIOT|3|Poet of The Waste Land|His cats became a musical
 KEATS|3|Poet of Ode to a Nightingale|He is buried in Rome, his name writ in water
 BYRON|3|Poet of Don Juan|He died in Greece in 1824
-BECKETT|3|Author of Waiting for Godot|Irishman whose tramps keep waiting
+BECKETT|3|Author of Waiting for Godot|Irish Nobel winner who wrote Endgame
 HAIKU|3|Japanese poem of three lines|Basho's form
 ODE|3|Poem of praise|Keats wrote one on a Grecian urn
 ELEGY|3|Poem for the dead|Gray wrote one in a country churchyard

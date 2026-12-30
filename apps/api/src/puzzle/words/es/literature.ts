@@ -30,7 +30,7 @@ MISTRAL|2|Gabriela, Nobel chilena|Primera Nobel de Literatura de América Latina
 CERVANTES|2|Autor del Quijote|El manco de Lepanto
 LORCA|2|Autor de Bodas de sangre|Granadino de Poeta en Nueva York
 MACONDO|2|Pueblo de Cien años de soledad|Lo fundaron los Buendía
-ALLENDE|2|Isabel, autora de La casa de los espíritus|Chilena que le escribió a su hija Paula
+ALLENDE|2|Isabel, autora de La casa de los espíritus|Chilena que escribió Eva Luna y Paula
 SABATO|2|Autor de El túnel|Escribió Sobre héroes y tumbas
 QUIROGA|2|Autor de Cuentos de la selva|Uruguayo que vivió en Misiones
 FIERRO|2|Martín, gaucho de Hernández|Aquí se puso a cantar
@@ -41,7 +41,7 @@ ORWELL|2|Autor de 1984|Se llamaba Eric Blair
 AGATHA|2|Christie, reina del crimen|Creó a Poirot y a Miss Marple
 TOLKIEN|2|Autor de El señor de los anillos|Filólogo de Oxford que inventó idiomas élficos
 ROWLING|2|Autora de Harry Potter|Firma policiales como Robert Galbraith
-FRODO|2|Hobbit portador del anillo|Sobrino de Bilbo
+FRODO|2|Hobbit portador del anillo|Heredero de Bilbo en Bolsón Cerrado
 ULISES|2|Héroe que tarda diez años en volver a Ítaca|Novela de Joyce
 ILIADA|2|Poema de Homero sobre la guerra de Troya|Canta la cólera de Aquiles
 ODISEA|2|Poema del regreso a Ítaca|Tiene veinticuatro cantos y un cíclope
@@ -59,11 +59,11 @@ PAZ|3|Octavio, Nobel mexicano|Escribió El laberinto de la soledad
 DANTE|3|Autor de la Divina comedia|Lo guiaron Virgilio y Beatriz
 VIRGILIO|3|Autor de la Eneida|Guía en el Infierno
 ESOPO|3|Griego de las fábulas|Contó la de la zorra y las uvas
-CAMUS|3|Autor de El extranjero|Nobel argelino francés de La peste
+CAMUS|3|Autor de El extranjero|Nobel francés nacido en Argelia, autor de La peste
 PROUST|3|Autor de En busca del tiempo perdido|Una magdalena le trajo todo de vuelta
 JOYCE|3|Irlandés del Ulises|Narró el 16 de junio de 1904
 WOOLF|3|Autora de La señora Dalloway|Reclamó un cuarto propio
-BRONTE|3|Apellido de Emily, Charlotte y Anne|Hermanas de Haworth
+BRONTE|3|Apellido de Emily, Charlotte y Anne|Apellido de la autora de Jane Eyre
 AUSTEN|3|Autora de Orgullo y prejuicio|Creó a Elizabeth Bennet y a Emma
 PESSOA|3|Portugués de muchos heterónimos|Persona, en su idioma
 BECQUER|3|Sevillano de las Rimas y leyendas|Volverán las oscuras golondrinas
@@ -76,7 +76,7 @@ HAIKU|3|Poema japonés de tres versos|Cinco, siete, cinco
 ODA|3|Poema de alabanza|Neruda le escribió una a la cebolla
 ELEGIA|3|Poema de lamento por una muerte|Miguel Hernández le dedicó una a Ramón Sijé
 PROLOGO|3|Texto que abre el libro|Lo contrario del epílogo
-EPOPEYA|3|Poema extenso de hazañas heroicas|La de Gilgamesh es la más antigua
+EPOPEYA|3|Poema extenso de hazañas heroicas|La de Gilgamesh tiene más de tres mil años
 HIPERBOLE|3|Exageración literaria|Érase un hombre a una nariz pegado
 CAPITULO|3|División de una novela|Rayuela tiene 155
 LECTOR|1|Quien disfruta de una novela|Cortázar lo quería cómplice
