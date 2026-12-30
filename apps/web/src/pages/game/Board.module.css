@@ -52,6 +52,11 @@
   box-shadow: inset 0 0 0 max(3px, 0.12em) var(--key);
 }
 
+/* Stands out from the rest of its word and from the blocks around it. */
+.cell[data-active='true']:not([data-inked='true']) {
+  background-color: color-mix(in srgb, var(--tint) 85%, transparent);
+}
+
 .cell[data-active='true'] small {
   translate: 2px 2px;
 }
