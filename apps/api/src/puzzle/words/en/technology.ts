@@ -1,7 +1,7 @@
 /** ANSWER | tier (1-3) | direct clue | harder clue */
 export default `
 INTERNET|1|Worldwide computer network|ARPANET's descendant
-MOUSE|1|It moves the cursor|Engelbart built the first one out of wood
+MOUSE|1|It moves the cursor|Engelbart's first one was made of wood
 KEYBOARD|1|You type on it|QWERTY device
 PHONE|1|Device in your pocket that rings|Martin Cooper took it out for a walk in 1973
 GOOGLE|1|Most popular search engine|Page and Brin's company
@@ -16,7 +16,7 @@ CLICK|1|Press a button with your finger|Double or right action
 VIDEO|1|YouTube content|VHS or MP4 content
 CHAT|1|Online conversation|Cat, in French
 EMOJI|1|Smiley face in a message|Picture character, in Japanese
-WIFI|1|Wireless internet|Coffee shop password's purpose
+WIFI|1|Wireless internet|You ask the café for its password
 CABLE|1|Wire that connects devices|Coaxial or submarine line
 BATTERY|1|It powers the remote control|Volta made the first one
 EMAIL|1|Electronic message|Ray Tomlinson gave it the @
@@ -79,7 +79,7 @@ TRANSISTOR|3|It replaced vacuum tubes|Bell Labs breakthrough of 1947
 LOOM|3|Weaving machine|Jacquard's used punched cards
 SILICON|3|Material of microchips|California valley's element
 PROXY|3|Go-between for user and website|Someone authorised to vote for you
-BUG|3|Error in a program|Hopper taped a moth in her logbook as one
+BUG|3|Error in a program|A moth taped into a 1947 logbook was a real one
 CACHE|3|Fast temporary memory|Clearing it is often the first advice
 ROVER|3|Vehicle that explores Mars|Curiosity or Perseverance
 HARDWARE|3|Physical part of a computer|The part you can kick
