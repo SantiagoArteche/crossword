@@ -5,7 +5,7 @@ CELULA|1|Unidad básica de los seres vivos|Hooke la bautizó mirando corcho
 SOL|1|Estrella más cercana a la Tierra|Concentra más del 99 % de la masa del sistema
 LUNA|1|Satélite de la Tierra|Siempre muestra la misma cara
 MARTE|1|Planeta rojo|Fobos y Deimos lo orbitan
-TIERRA|1|Nuestro planeta|El tercero contando desde el centro
+TIERRA|1|Nuestro planeta|Tercer planeta contando desde el Sol
 SATURNO|1|Planeta de los anillos|Titán es su luna mayor
 JUPITER|1|Planeta más grande del sistema solar|Su Gran Mancha Roja es una tormenta
 AGUA|1|H2O|Es más densa a 4 grados que congelada
@@ -15,21 +15,21 @@ ORO|1|Metal precioso amarillo|Au
 IMAN|1|Atrae al hierro|Tiene norte y sur aunque lo cortes
 ADN|1|Molécula de la herencia|Doble hélice de Watson, Crick y Franklin
 VIRUS|1|Microbio que causa la gripe|Necesita una célula ajena para reproducirse
-VACUNA|1|Previene enfermedades|Jenner la llamó así por las vacas
+VACUNA|1|Previene enfermedades|Jenner probó la primera en 1796 contra la viruela
 CORAZON|1|Órgano que bombea sangre|Tiene dos aurículas y dos ventrículos
 CEREBRO|1|Órgano del pensamiento|Pesa cerca de 1,4 kilos y gasta un quinto de la energía
 HUESO|1|El fémur es el más largo|El adulto tiene 206
 SANGRE|1|Líquido rojo del cuerpo|Tiene grupo y factor
 EINSTEIN|1|Autor de la teoría de la relatividad|Ganó el Nobel por el efecto fotoeléctrico
-COMETA|1|Astro con cola|El Halley vuelve cada 76 años
+COMETA|1|Astro con cola|El Halley vuelve cada unos 76 años
 RAYO|1|Descarga eléctrica de una tormenta|Franklin lo buscó con un barrilete
 GEN|1|Unidad de la herencia|Mendel lo intuyó sin nombrarlo
 NEWTON|2|Formuló la ley de la gravedad|Unidad de fuerza y padre del cálculo junto a Leibniz
 DARWIN|2|Autor de El origen de las especies|Viajó en el Beagle
-GALILEO|2|Italiano que miró las lunas de Júpiter|Y sin embargo se mueve
+GALILEO|2|Italiano que miró las lunas de Júpiter|Y sin embargo se mueve, dicen que murmuró
 CURIE|2|Marie, descubridora del radio|Ganó el Nobel en dos ciencias distintas
 PASTEUR|2|Creó la vacuna contra la rabia|Calentó el vino para salvarlo
-TESLA|2|Inventor serbio de la corriente alterna|Rival de Edison
+TESLA|2|Inventor de origen serbio que impulsó la corriente alterna|Rival de Edison
 HAWKING|2|Autor de Breve historia del tiempo|Predijo que los agujeros negros emiten radiación
 NEURONA|2|Célula del sistema nervioso|Cajal demostró que es independiente
 PROTON|2|Partícula de carga positiva|Su cantidad define al elemento
@@ -40,7 +40,7 @@ HELIO|2|Gas que infla los globos|Se descubrió antes en el Sol que en la Tierra
 SODIO|2|Metal de la sal de mesa|Na
 PLOMO|2|Metal pesado y tóxico|Pb
 COBRE|2|Metal rojizo de los cables|Cu
-VENUS|2|Segundo planeta desde el Sol|Su día dura más que su año
+VENUS|2|Segundo planeta desde el Sol|Tarda más en girar sobre sí mismo que en dar la vuelta al Sol
 URANO|2|Planeta que gira acostado|Herschel lo descubrió en 1781
 PLUTON|2|Dejó de ser planeta en 2006|Caronte lo acompaña
 NEPTUNO|2|Octavo planeta|Se lo halló con cálculos antes que con telescopio
@@ -57,7 +57,7 @@ LASER|2|Haz de luz concentrada|Sigla de luz amplificada por emisión estimulada
 ECLIPSE|2|La Luna tapa al Sol|En 1919, uno le dio la razón a Einstein
 FOTON|3|Partícula de luz|Cuanto sin masa
 QUARK|3|Partícula que forma protones|Up, down, charm o strange
-ENZIMA|3|Proteína que acelera reacciones|Catalizador biológico
+ENZIMA|3|Proteína que acelera reacciones|Amilasa, lactasa o pepsina
 ISOTOPO|3|Mismo elemento, distinta cantidad de neutrones|Deuterio, para el hidrógeno
 ION|3|Átomo con carga eléctrica|Anión o catión
 MITOSIS|3|División celular en dos iguales|Profase, metafase, anafase y telofase
@@ -65,7 +65,7 @@ MEIOSIS|3|División que forma óvulos y espermatozoides|Reduce los cromosomas a 
 RIBOSOMA|3|Fabrica proteínas en la célula|Lee el ARN mensajero
 ENTROPIA|3|Medida del desorden|Crece según la segunda ley
 KELVIN|3|Escala que empieza en el cero absoluto|Su cero está a 273,15 bajo cero
-MENDEL|3|Monje de los guisantes y la genética|Fraile agustino de Brno
+MENDEL|3|Monje de las arvejas y la genética|Fraile agustino de Brno
 KEPLER|3|Describió las órbitas elípticas|Sus tres leyes ordenaron los planetas
 BOHR|3|Danés del modelo atómico de órbitas|Discutió la cuántica con Einstein
 BOSON|3|El de Higgs se detectó en 2012|Lo contrario de un fermión
