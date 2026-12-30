@@ -1,0 +1,57 @@
+.frame {
+  container-type: inline-size;
+  width: 100%;
+}
+
+.sheet {
+  --cell: calc(100cqw / var(--cols));
+
+  display: grid;
+  grid-template: repeat(var(--rows), 1fr) / repeat(var(--cols), 1fr);
+  aspect-ratio: var(--cols) / var(--rows);
+  isolation: isolate;
+  font-size: calc(var(--cell) * 0.56);
+}
+
+.paper {
+  margin: -0.5px;
+  border: 1px solid var(--key);
+  background: var(--paper);
+}
+
+/* Each direction is a separate pass of the press, slightly out of register. */
+.ink {
+  background: var(--ink);
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+.ink[data-direction='across'] {
+  translate: -1.5px 1.5px;
+  animation: print-across 0.5s var(--ease) calc(var(--order) * 70ms) backwards;
+}
+
+.ink[data-direction='down'] {
+  translate: 1.5px -1.5px;
+  animation: print-down 0.5s var(--ease) calc(var(--order) * 70ms) backwards;
+}
+
+@keyframes print-across {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+
+  to {
+    clip-path: inset(0);
+  }
+}
+
+@keyframes print-down {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+
+  to {
+    clip-path: inset(0);
+  }
+}
