@@ -1,0 +1,39 @@
+{
+  "name": "tintas-cruzadas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Themed crosswords in Spanish and English: every theme is an ink, every combination an overprint.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c yellow,magenta \"npm run dev -w @tintas/api\" \"npm run dev -w @tintas/web\"",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "concurrently": "^10.1.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3",
+    "typescript": "~6.0",
+    "typescript-eslint": "^8.79.0"
+  },
+  "overrides": {
+    "@nestjs/cli": {
+      "minimatch": "^11.0.25"
+    }
+  }
+}
