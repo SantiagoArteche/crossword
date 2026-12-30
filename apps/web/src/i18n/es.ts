@@ -38,6 +38,7 @@ export const es = {
     'martin-cirio': 'Martín Cirio',
     'vampire-diaries': 'Vampire Diaries y Originals',
     'harry-potter': 'Harry Potter',
+    football: 'Fútbol',
   } satisfies Record<ThemeId, string>,
   levels: {
     easy: { name: 'Fácil', rules: 'Trae letras de regalo y las ayudas no tienen límite.' },

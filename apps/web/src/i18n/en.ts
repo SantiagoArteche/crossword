@@ -32,6 +32,7 @@ export const en: Messages = {
     'martin-cirio': 'Martín Cirio',
     'vampire-diaries': 'Vampire Diaries & Originals',
     'harry-potter': 'Harry Potter',
+    football: 'Football',
   },
   levels: {
     easy: { name: 'Easy', rules: 'Some letters are given and hints are unlimited.' },
