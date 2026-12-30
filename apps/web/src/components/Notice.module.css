@@ -1,0 +1,9 @@
+.notice {
+  display: grid;
+  gap: 1rem;
+  justify-items: center;
+  align-content: center;
+  min-height: 50dvh;
+  padding: 1.5rem;
+  text-align: center;
+}
