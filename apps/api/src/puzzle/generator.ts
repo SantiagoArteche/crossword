@@ -51,6 +51,8 @@ interface Layout {
 }
 
 const MAX_ATTEMPTS = 40;
+/** Many themes on a small grid may need more luck to fit at all. */
+const LAST_ATTEMPT = 2000;
 /** The most interlocked of this many complete layouts wins. */
 const GOOD_LAYOUTS = 3;
 const SAMPLE_SIZE = 10;
@@ -64,7 +66,7 @@ export function generatePuzzle(options: GenerateOptions): Puzzle {
 
   let best: Layout | undefined;
   let complete = 0;
-  for (let i = 0; i < MAX_ATTEMPTS && complete < GOOD_LAYOUTS; i++) {
+  for (let i = 0; i < (best ? MAX_ATTEMPTS : LAST_ATTEMPT) && complete < GOOD_LAYOUTS; i++) {
     const layout = new LayoutBuilder(config, rng, candidates, avoid).build(themes, target);
     if (new Set(layout.words.map((word) => word.theme)).size < themes.length) continue;
     if (layout.words.length === target) complete++;
@@ -167,7 +169,7 @@ class LayoutBuilder {
     for (let start = 0; start < pool.length; start += SAMPLE_SIZE) {
       let best: { word: Candidate; placement: Placement; score: number } | undefined;
       for (const word of pool.slice(start, start + SAMPLE_SIZE)) {
-        if (this.revealsAnswer(word)) continue;
+        if (this.clashes(word)) continue;
         for (const placement of this.placementsFor(word.answer)) {
           const crossings = this.crossingsAt(word.answer, placement);
           if (crossings === 0) continue;
@@ -183,10 +185,13 @@ class LayoutBuilder {
     return false;
   }
 
-  /** Whether a clue would name the answer of another word in the same crossword. */
-  private revealsAnswer(word: Candidate): boolean {
+  /** Whether the word is already there, maybe from another theme, or a clue would name an answer. */
+  private clashes(word: Candidate): boolean {
     return this.placed.some(
-      (other) => other.clueWords.has(word.answer) || word.clueWords.has(other.answer),
+      (other) =>
+        other.answer === word.answer ||
+        other.clueWords.has(word.answer) ||
+        word.clueWords.has(other.answer),
     );
   }
 

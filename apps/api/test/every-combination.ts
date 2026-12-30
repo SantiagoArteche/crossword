@@ -2,13 +2,30 @@ import type { LevelId, Locale, ThemeId } from '@tintas/contracts';
 import { describe, expect, it } from 'vitest';
 import { generatePuzzle, wordCells, type Puzzle } from '../src/puzzle/generator.js';
 import { LEVEL_IDS, LEVELS } from '../src/puzzle/levels.js';
-import { THEME_IDS } from '../src/puzzle/themes.js';
+import { MAIN_THEME_IDS, SPECIAL_THEME_IDS } from '../src/puzzle/themes.js';
 import { normalizedWords } from '../src/puzzle/word-bank.js';
 
 /** Every non-empty subset of the themes. */
-const COMBINATIONS: ThemeId[][] = Array.from({ length: 2 ** THEME_IDS.length - 1 }, (_, i) =>
-  THEME_IDS.filter((_, bit) => (i + 1) & (1 << bit)),
-);
+const combinationsOf = (themes: readonly ThemeId[]): ThemeId[][] =>
+  Array.from({ length: 2 ** themes.length - 1 }, (_, i) =>
+    themes.filter((_, bit) => (i + 1) & (1 << bit)),
+  );
+
+const MAIN_COMBINATIONS = combinationsOf(MAIN_THEME_IDS);
+
+/** Every mix of special themes, alone, with each main theme and with all of them. */
+const SPECIAL_COMBINATIONS = combinationsOf(SPECIAL_THEME_IDS).flatMap((special) => [
+  special,
+  ...MAIN_THEME_IDS.map((theme) => [theme, ...special]),
+  [...MAIN_THEME_IDS, ...special],
+]);
+
+function failuresIn(combinations: ThemeId[][], locale: Locale, level: LevelId): string[] {
+  return combinations.flatMap((themes) => {
+    const puzzle = generatePuzzle({ locale, themes, level, seed: themes.join() });
+    return problemsOf(puzzle, themes, level).map((p) => `${themes.join('+')}: ${p}`);
+  });
+}
 
 function problemsOf(puzzle: Puzzle, themes: readonly ThemeId[], level: LevelId): string[] {
   const problems: string[] = [];
@@ -60,14 +77,14 @@ export function describeEveryCombination(locale: Locale): void {
     it.each(LEVEL_IDS)(
       'lays out a valid %s crossword for each of the 1023 combinations',
       (level) => {
-        expect(COMBINATIONS).toHaveLength(1023);
-        const failures = COMBINATIONS.flatMap((themes) => {
-          const puzzle = generatePuzzle({ locale, themes, level, seed: themes.join() });
-          return problemsOf(puzzle, themes, level).map((p) => `${themes.join('+')}: ${p}`);
-        });
-        expect(failures).toEqual([]);
+        expect(MAIN_COMBINATIONS).toHaveLength(1023);
+        expect(failuresIn(MAIN_COMBINATIONS, locale, level)).toEqual([]);
       },
       120_000,
     );
+
+    it.each(LEVEL_IDS)('lays out valid %s crosswords with the special themes', (level) => {
+      expect(failuresIn(SPECIAL_COMBINATIONS, locale, level)).toEqual([]);
+    });
   });
 }

@@ -225,7 +225,7 @@ describe('the crossword of the day', () => {
     (await agent.post('/api/games/daily').send({ locale: 'en', level: 'easy' }).expect(200))
       .body as Game;
 
-  it('mixes every theme, is the same for everyone and opens only once a day', async () => {
+  it('mixes every main theme, is the same for everyone and opens only once a day', async () => {
     const mine = await daily();
     expect(mine.themes).toHaveLength(10);
     expect(mine.dailyDate).toBe(localDate(TIMEZONE));

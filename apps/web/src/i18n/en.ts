@@ -29,6 +29,7 @@ export const en: Messages = {
     literature: 'Literature',
     food: 'Food',
     technology: 'Technology',
+    'martin-cirio': 'Martín Cirio',
   },
   levels: {
     easy: { name: 'Easy', rules: 'Some letters are given and hints are unlimited.' },
@@ -50,6 +51,8 @@ export const en: Messages = {
     everything: 'Total mix',
     chosen: (count) => (count === 1 ? '1 theme' : `${count} themes`),
     pickOne: 'Pick at least one theme',
+    special: 'Specials',
+    specialDetail: 'Play them on their own or add them to the mix.',
     level: 'Level',
     play: 'Play',
     creating: 'Setting it up…',

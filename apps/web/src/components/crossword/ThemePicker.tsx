@@ -1,21 +1,22 @@
-import type { ThemeId } from '@tintas/contracts';
+import type { Locale, ThemeId } from '@tintas/contracts';
 import type { CSSProperties } from 'react';
 import { useLocale } from '../../i18n/locale';
 import { INKS, letterColor } from '../../inks/inks';
 import { areaOf, cellsOf } from './geometry';
 import { placeCell, Sheet } from './Sheet';
-import { THEME_CROSSWORD } from './theme-crossword';
+import type { ThemeCrossword } from './theme-crossword';
 import styles from './ThemePicker.module.css';
 
 interface ThemePickerProps {
+  crossword: Record<Locale, ThemeCrossword>;
   selected: readonly ThemeId[];
   onToggle: (theme: ThemeId) => void;
 }
 
 /** A crossword of theme names where each word is a switch that puts its ink on or off. */
-export function ThemePicker({ selected, onToggle }: ThemePickerProps) {
+export function ThemePicker({ crossword, selected, onToggle }: ThemePickerProps) {
   const { locale, t } = useLocale();
-  const { rows, cols, words } = THEME_CROSSWORD[locale];
+  const { rows, cols, words } = crossword[locale];
   const printed = words
     .filter((word) => selected.includes(word.theme))
     .map((word) => ({ ...word, id: word.theme, ink: INKS[word.theme] }));

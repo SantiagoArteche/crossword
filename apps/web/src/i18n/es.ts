@@ -35,6 +35,7 @@ export const es = {
     literature: 'Literatura',
     food: 'Cocina',
     technology: 'Tecnología',
+    'martin-cirio': 'Martín Cirio',
   } satisfies Record<ThemeId, string>,
   levels: {
     easy: { name: 'Fácil', rules: 'Trae letras de regalo y las ayudas no tienen límite.' },
@@ -53,6 +54,8 @@ export const es = {
     everything: 'Mezcla total',
     chosen: (count: number) => (count === 1 ? '1 temática' : `${count} temáticas`),
     pickOne: 'Elegí al menos una temática',
+    special: 'Especiales',
+    specialDetail: 'Jugalas solas o sumalas a la mezcla.',
     level: 'Nivel',
     play: 'Jugar',
     creating: 'Armando…',
