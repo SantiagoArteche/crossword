@@ -1,21 +1,21 @@
 /** ANSWER | tier (1-3) | direct clue | harder clue */
 export default `
-POTTER|1|Apellido del niño que sobrevivió|El de James, Lily y Harry
+POTTER|1|Apellido del niño que sobrevivió|James, Lily y Harry comparten este apellido
 HERMIONE|1|La mejor amiga de Harry y Ron|Sus padres son dentistas
 RON|1|El mejor amigo de Harry|Le tiene terror a las arañas
 HAGRID|1|Guardián de las llaves de Hogwarts|Medio gigante con debilidad por los monstruos
 DUMBLEDORE|1|Director de Hogwarts|Albus Percival Wulfric Brian
 SNAPE|1|Profesor de Pociones|El Príncipe Mestizo
-VOLDEMORT|1|El que no debe ser nombrado|Dividió su alma en siete
+VOLDEMORT|1|El que no debe ser nombrado|Quiso dividir su alma en siete
 DRACO|1|El rival de Harry en Slytherin|Hijo de Lucius y Narcissa
 HOGWARTS|1|Escuela de magia y hechicería|Castillo con escaleras que se mueven
-GRYFFINDOR|1|Casa del león|La de los valientes
+GRYFFINDOR|1|Casa del león|El Sombrero manda ahí a los valientes
 SLYTHERIN|1|Casa de la serpiente|Tiene su sala común bajo el lago
 QUIDDITCH|1|Deporte que se juega en escoba|Siete jugadores por equipo y cuatro pelotas
 MUGGLE|1|Persona sin magia|Vernon Dursley, por ejemplo
 VARITA|1|Lo que se usa para hacer hechizos|Elige al mago, según Ollivander
 DOBBY|1|Elfo doméstico amigo de Harry|Una media le dio la libertad
-HEDWIG|1|Lechuza blanca de Harry|Regalo de Hagrid por sus once años
+HEDWIG|1|Lechuza blanca de Harry|Regalo de Hagrid cuando Harry cumplió once
 SNITCH|1|Pelota dorada con alas|Atraparla vale 150 puntos
 ESCOBA|1|Transporte volador de los magos|La Nimbus 2000 es una
 CICATRIZ|1|Marca con forma de rayo|Harry la lleva en la frente
@@ -29,8 +29,8 @@ MAGO|1|Hombre con poderes mágicos|Merlín fue uno famoso
 LUNA|1|Lovegood, la amiga de Ravenclaw|Lee El Quisquilloso
 ROWLING|1|Autora de la saga|Usa las iniciales J. K.
 NEVILLE|2|Longbottom, el amigo olvidadizo|Mató a Nagini con una espada
-HUFFLEPUFF|2|Casa del tejón|La de Cedric y Tonks
-RAVENCLAW|2|Casa del águila|La de la diadema perdida
+HUFFLEPUFF|2|Casa del tejón|La casa de Cedric y Tonks
+RAVENCLAW|2|Casa del águila|Su fundadora era la dueña de la diadema perdida
 HORROCRUX|2|Objeto que guarda un pedazo de alma|El anillo, el relicario o la copa
 BASILISCO|2|Serpiente gigante de la Cámara Secreta|Su mirada mata
 HOGSMEADE|2|Pueblo de magos junto al colegio|Ahí está Las Tres Escobas
@@ -55,7 +55,7 @@ GIRATIEMPO|2|Reloj de arena para volver atrás|Así cursaba Hermione varias mate
 FRED|2|Uno de los gemelos pelirrojos|El gemelo que murió en la batalla final
 AUROR|2|Mago que persigue a los magos tenebrosos|El trabajo de Tonks
 LOCKHART|2|Gilderoy, el profesor vanidoso|Perdió la memoria con su propio hechizo
-MALFOY|2|Apellido de Lucius y Narcissa|El de la mansión de Wiltshire
+MALFOY|2|Apellido de Lucius y Narcissa|Familia con una mansión en Wiltshire
 SOMBRERO|2|Reparte a los alumnos en las casas|El Seleccionador canta cada año
 NIMBUS|2|Marca de la primera escoba de Harry|La 2000 terminó en el sauce boxeador
 ANTEOJOS|2|Los de Harry son redondos|Hermione se los arregló con un hechizo
@@ -69,7 +69,7 @@ FILCH|3|El celador de Hogwarts|Su gata es la Señora Norris
 MYRTLE|3|La fantasma llorona del baño|Murió al ver unos ojos amarillos
 PEEVES|3|El poltergeist del castillo|No aparece en las películas
 KREACHER|3|Elfo doméstico de los Black|Vivía en Grimmauld Place
-SLUGHORN|3|Horace, el del Club de las Eminencias|Alteró un recuerdo sobre los siete pedazos
+SLUGHORN|3|Horace, el del Club de las Eminencias|Alteró su propio recuerdo sobre los horrocruxes
 TRELAWNEY|3|Profesora de Adivinación|Hizo la profecía sobre el niño nacido en julio
 QUIRRELL|3|Profesor del turbante|Llevaba a su amo en la nuca
 FLITWICK|3|El pequeño profesor de Encantamientos|Jefe de la casa Ravenclaw
@@ -81,12 +81,12 @@ MANDRAGORA|3|Planta que grita al desenterrarla|Cura a los petrificados
 BEZOAR|3|Piedra que salva de casi cualquier veneno|Sale del estómago de una cabra
 PENSADERO|3|Vasija para ver recuerdos|Ahí Harry conoció la verdad sobre Snape
 SQUIB|3|Hijo de magos que nació sin magia|Filch es uno
-QUAFFLE|3|Pelota roja para meter goles|La que usan los cazadores
+QUAFFLE|3|Pelota roja para meter goles|Los cazadores la meten por los aros
 BLUDGER|3|Pelota que golpea a los jugadores|La desvían los golpeadores
 DURMSTRANG|3|Colegio de Karkarov|Llegó en barco al Torneo de los Tres Magos
 BEAUXBATONS|3|Colegio de Madame Maxime|Llegó en un carruaje volador
 GRINDELWALD|3|Mago tenebroso vencido en 1945|Tuvo la Varita de Saúco antes que Dumbledore
-OLLIVANDER|3|Fabricante de varitas|Recuerda cada una de las que vendió
+OLLIVANDER|3|Fabricante de varitas|Recuerda cada varita que vendió
 SECTUMSEMPRA|3|Hechizo que hace cortes profundos|Harry lo sacó de un libro usado de Pociones
 CRUCIO|3|Maldición que tortura|Una de las tres imperdonables
 RICKMAN|3|Alan, el actor que hizo de Snape|También fue el villano de Duro de matar
