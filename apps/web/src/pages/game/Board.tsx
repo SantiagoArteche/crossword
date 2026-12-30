@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { cellsOf } from '../../components/crossword/geometry';
 import { placeCell, Sheet } from '../../components/crossword/Sheet';
 import { useLocale } from '../../i18n/locale';
-import { INKS, letterColor } from '../../inks/inks';
+import { inkOf, letterColor } from '../../inks/inks';
 import styles from './Board.module.css';
 import { EMPTY, type GameSession, type GameState } from './game-session';
 
@@ -26,13 +26,22 @@ export function Board({ session, state }: BoardProps) {
     for (const [i, cell] of cellsOf(word, game.cols).entries()) {
       const entry = cells.get(cell) ?? { inks: [] };
       if (i === 0) entry.number = word.number;
-      if (word.solved && word.theme) entry.inks.push(INKS[word.theme]);
+      if (word.solved) entry.inks.push(inkOf(word.theme));
       cells.set(cell, entry);
     }
   }
+  // However many words there are, printing them all takes about the same time.
+  const pace = Math.min(1, 28 / game.words.length);
   const printed = game.words.flatMap((word, id) =>
-    word.solved && word.theme
-      ? [{ ...word, id, ink: INKS[word.theme], order: isOver && !solvedAtStart[id] ? id : 0 }]
+    word.solved
+      ? [
+          {
+            ...word,
+            id,
+            ink: inkOf(word.theme),
+            order: isOver && !solvedAtStart[id] ? id * pace : 0,
+          },
+        ]
       : [],
   );
   const locked = new Set(game.locked);
@@ -78,7 +87,7 @@ export function Board({ session, state }: BoardProps) {
                   {
                     ...placeCell(cell, game.cols),
                     '--letter': letterColor(inks),
-                    '--tint': activeWord.theme ? INKS[activeWord.theme] : 'var(--line)',
+                    '--tint': activeWord.theme ? inkOf(activeWord.theme) : 'var(--line)',
                   } as CSSProperties
                 }
                 onClick={() => session.select(cell)}

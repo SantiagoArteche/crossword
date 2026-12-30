@@ -59,6 +59,10 @@ const cellsOf = (game: Game, index: number) => {
   return Array.from({ length: word.length }, (_, i) => word.row * game.cols + word.col + i * step);
 };
 
+/** Everyday words have no theme. */
+const themesOf = (game: Game) => new Set(game.words.map((word) => word.theme));
+const themedWords = (game: Game) => game.words.filter((word) => word.theme).length;
+
 /** The grid with the right letters only on some cells. */
 const only = (solution: string, cells: number[]) =>
   [...solution].map((letter, cell) => (cells.includes(cell) ? letter : '.')).join('');
@@ -86,7 +90,7 @@ describe('creating a game', () => {
     const game = await create('normal');
     expect(game.letters).toMatch(/^\.+$/);
     expect(JSON.stringify(game)).not.toContain('answer');
-    expect(game.words.every((word) => ['music', 'art'].includes(word.theme!))).toBe(true);
+    expect(themesOf(game)).toEqual(new Set(['music', 'art', null]));
   });
 
   it('hides the theme of each clue on hardcore', async () => {
@@ -173,7 +177,8 @@ describe('playing', () => {
 
     const done = await save(game, solution);
     expect(done.completedAt).not.toBeNull();
-    expect(done.words.every((word) => word.solved && word.theme)).toBe(true);
+    expect(done.words.every((word) => word.solved)).toBe(true);
+    expect(themesOf(done)).toEqual(new Set(['music', 'art', null]));
   });
 
   it('reveals a cell with a hint, once per cell and up to the limit', async () => {
@@ -312,8 +317,8 @@ describe('stats', () => {
       ['hardcore', 0],
     ]);
     const words = Object.fromEntries(result.themes.map(({ theme, words }) => [theme, words]));
-    expect(words.food).toBe(helped.words.length);
-    expect(words.music! + words.art!).toBe(alone.words.length);
+    expect(words.food).toBe(themedWords(helped));
+    expect(words.music! + words.art!).toBe(themedWords(alone));
     expect(words.sports).toBe(0);
   });
 });

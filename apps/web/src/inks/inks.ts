@@ -22,6 +22,11 @@ const SPECIAL_INKS: Record<SpecialThemeId, string> = {
 
 export const INKS: Record<ThemeId, string> = { ...MAIN_INKS, ...SPECIAL_INKS };
 
+/** Everyday words, and the ones whose theme is not known yet. */
+const PLAIN_INK = '#e6e8f1';
+
+export const inkOf = (theme: ThemeId | null) => (theme ? INKS[theme] : PLAIN_INK);
+
 export const MAIN_THEME_IDS = Object.keys(MAIN_INKS) as MainThemeId[];
 export const SPECIAL_THEME_IDS = Object.keys(SPECIAL_INKS) as SpecialThemeId[];
 export const THEME_IDS: ThemeId[] = [...MAIN_THEME_IDS, ...SPECIAL_THEME_IDS];
