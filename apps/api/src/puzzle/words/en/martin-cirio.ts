@@ -30,10 +30,10 @@ BAR|2|Where the Carolos meet|It counts beats, in a score
 TUPIZA|2|Maravillosa..., the name of his blog|Town in southern Bolivia
 MARAVILLOSA|2|His blog’s word for Tupiza|Spanish for wonderful, in the feminine
 FARANEWS|2|His showbiz news segment|His nickname meets a bulletin
-GUSTAVO|2|His first name on paper|Like Cerati, of Soda Stereo
-MARIANO|2|His second name on paper|Like Rivera, the Yankees’ closer
-LUGANO|2|Buenos Aires neighbourhood where he was born|Also a Swiss city by a lake
-PATRICIOS|2|Parque..., the neighbourhood where he grew up|Home of the football club Huracán
+GUSTAVO|2|Cerati, of Soda Stereo|Dudamel, the Venezuelan conductor
+MARIANO|2|Rivera, the Yankees’ legendary closer|Spanish name that hides an aria
+LUGANO|2|Swiss city by a lake|Where Switzerland speaks Italian
+PATRICIOS|2|Parque..., home of the football club Huracán|Several Patricks, in Spanish
 NIGHT|2|Martina’s..., his biggest show|It falls but never breaks
 MOVISTAR|2|Name of the arena he filled in 2025|Mobile phone brand
 ARENA|2|Large venue for his biggest show|Gladiators fought in one
@@ -45,8 +45,8 @@ DAME|2|His 2020 song says it three times|Judi Dench’s title
 LUIS|2|Yami Safdie song whose video he acts in|Suárez, the Uruguayan striker
 COACH|2|His role on the talent show|A trainer, or a bus
 JURY|2|Ángela Torres and Nicki Nicole sit on it|Twelve people in a courtroom
-JUNE|2|The month of his birthday|It has the longest day up north
-GEMINI|2|His sign, being born on 13 June|The twins of the zodiac
+JUNE|2|The month when European summer starts|It has the longest day up north
+GEMINI|2|Zodiac sign of late May and June|The twins of the zodiac
 THEATRE|2|Where he performs live|The Globe is one
 TICKETS|2|They sell out before each show|You also get them for bad parking
 SPANISH|2|The language of his videos|Cervantes wrote in it
@@ -58,7 +58,7 @@ BOLIVIA|2|Country where Tupiza is|Its seat of government is La Paz
 CLIPS|2|Short cuts from a stream|They hold papers together too
 INSTAGRAM|2|Network for photos, reels and stories|Facebook bought it in 2012
 CHARACTER|2|La Faraona is one|What an actor builds
-FRATTINI|3|His father’s surname|The one he does not use on stage
+IRONY|3|Saying the opposite of what you mean|A fire station burning down is one
 SAMANTHA|3|Another of his stage names|Like Jones in Sex and the City
 GRAPHIC|3|Kind of design he began to study|A novel can be this
 YAMI|3|Safdie, the singer of De nada|She sings Querida yo

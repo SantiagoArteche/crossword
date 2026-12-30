@@ -27,23 +27,23 @@ CAROLOS|2|Los que están en el bar, en su segmento|Toman algo y charlan en su ca
 TUPIZA|2|Maravillosa..., el nombre de su blog|Ciudad del sur de Bolivia
 MARAVILLOSA|2|Así era Tupiza en su blog|Alicia anduvo por el país de las..., en singular
 FARANEWS|2|Su segmento de noticias del espectáculo|Mezcla de su apodo y un noticiero
-GUSTAVO|2|Su primer nombre en el documento|Como Cerati
-MARIANO|2|Su segundo nombre en el documento|Como Moreno, el de la Primera Junta
-LUGANO|2|Barrio porteño donde nació|También es una ciudad suiza con lago
-PATRICIOS|2|Parque..., el barrio donde se crió|El barrio de Huracán
+GUSTAVO|2|Cerati, el de Soda Stereo|Bécquer, el de las oscuras golondrinas
+MARIANO|2|Moreno, el de la Primera Junta|Mores, el del tango Uno
+LUGANO|2|Villa..., barrio del sur porteño|También es una ciudad suiza con lago
+PATRICIOS|2|Parque..., el barrio de Huracán|El regimiento que mandó Saavedra
 NOCHE|2|La... de Martina, su show más grande|Va del atardecer al amanecer
 MOVISTAR|2|El Arena donde se presentó en 2025|Marca de telefonía celular
 OLGA|2|El canal de streaming que produjo su show|El de Migue Granados
-HERMANO|2|El Gran... que comentó en streaming|El suyo es mayor que él
+HERMANO|2|El Gran... que comentó en streaming|Hijo de los mismos padres
 ENEMA|2|Su primer videoclip, de 2019|También es un procedimiento médico
 MATE|2|... alert, uno de sus videoclips|Se ceba y se comparte
 DAME|2|Título de su tema de 2020, repetido tres veces|Pedido sin por favor
 LUIS|2|Tema de Yami Safdie en cuyo video actúa|Nombre de Spinetta
 COACH|2|Su rol en el reality de la banda|Entrenador, en inglés
 JURADO|2|Lo integran Ángela Torres y Nicki Nicole|El que pone el puntaje
-JUNIO|2|Mes de su cumpleaños|El del Día de la Bandera
-GEMINIS|2|Su signo, por haber nacido el 13 de junio|Los mellizos del zodíaco
-PORTEÑO|2|Lo que es por haber nacido en Buenos Aires|Gentilicio de la Capital
+JUNIO|2|Mes en que arranca el invierno argentino|El del Día de la Bandera
+GEMINIS|2|Signo que va de fines de mayo a junio|Los mellizos del zodíaco
+PORTEÑO|2|El nacido en la Ciudad de Buenos Aires|Gentilicio de la Capital
 TEATRO|2|Donde se presenta en vivo|El Gran Rex es uno
 ENTRADAS|2|Se agotan antes de cada show|También son empanadas y fiambres
 DOCUMENTAL|2|El... , su espectáculo sobre su propia vida|Película sin ficción
@@ -55,7 +55,7 @@ BOLIVIA|2|El país donde queda Tupiza|Su sede de gobierno es La Paz
 CLIPS|2|Videítos cortos sacados de un stream|También sujetan papeles
 INSTAGRAM|2|Red de fotos, reels e historias|La compró Facebook en 2012
 PERSONAJE|2|La Faraona es uno|Lo que un actor construye
-FRATTINI|3|Su apellido paterno|El que no usa en el escenario
+IRONIA|3|Decir lo contrario de lo que se piensa|¡Qué puntual!, al que llega tarde
 SAMANTHA|3|Otro de sus nombres artísticos|Como la Jones de Sex and the City
 GRAFICO|3|Tipo de diseño que empezó a estudiar|Una torta o unas barras con datos
 YAMI|3|Safdie, la cantante de De nada|La que canta Querida yo
