@@ -1,0 +1,12 @@
+{
+  "name": "@tintas/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Types shared by the API and the client. Types only: it emits no runtime code.",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts"
+    }
+  }
+}
