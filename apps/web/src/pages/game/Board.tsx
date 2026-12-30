@@ -48,7 +48,7 @@ export function Board({ session, state }: BoardProps) {
 
   return (
     <div ref={boardRef} role="group" aria-label={t.game.board}>
-      <Sheet rows={game.rows} cols={game.cols} words={game.words} printed={printed}>
+      <Sheet blocked rows={game.rows} cols={game.cols} words={game.words} printed={printed}>
         {[...cells]
           .sort(([a], [b]) => a - b)
           .map(([cell, { number, inks }]) => {
