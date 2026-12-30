@@ -57,10 +57,10 @@ HOLDEN|2|Hero of The Catcher in the Rye|Caulfield who hated phonies
 DANTE|3|Author of the Divine Comedy|Virgil was his guide
 VIRGIL|3|Author of the Aeneid|Guide through the Inferno
 AESOP|3|Greek teller of fables|His fox gave up on the grapes
-CAMUS|3|French author of The Outsider|The Plague is his
+CAMUS|3|French author of The Stranger|The Plague is his
 PROUST|3|Author of In Search of Lost Time|A madeleine brought it all back to him
 JOYCE|3|Author of Dubliners|He is celebrated on Bloomsday
-WOOLF|3|Author of Mrs Dalloway|She wanted a room of one's own
+WOOLF|3|Author of Mrs. Dalloway|She wanted a room of one's own
 BRONTE|3|Surname of Emily, Charlotte and Anne|Surname of Jane Eyre's creator
 PESSOA|3|Portuguese poet with many personas|The Book of Disquiet is his
 PLATH|3|Author of The Bell Jar|Sylvia, who wrote Ariel
@@ -73,11 +73,11 @@ ODE|3|Poem of praise|Keats wrote one on a Grecian urn
 ELEGY|3|Poem for the dead|Gray wrote one in a country churchyard
 PROLOGUE|3|Introduction to a play or book|Opposite of epilogue
 EPIC|3|Long poem of heroic deeds|Beowulf or Gilgamesh
-SATIRE|3|Humour that mocks society|Swift's weapon
+SATIRE|3|Humor that mocks society|Swift's weapon
 STANZA|3|Group of lines in a poem|Room, in Italian
 MELVILLE|3|Author of Moby-Dick|Bartleby's creator
 READER|1|Person who enjoys a novel|Jane Eyre tells this person that she married him
-CHAPTER|1|Section of a novel|Unit of a book, or of cathedral canons
+CHAPTER|1|Section of a novel|Unit of a book, or of a fraternity
 LIBRARY|1|Place that lends books|Hogwarts has a restricted section in this room
 PEN|1|Writing tool filled with ink|Mightier than the sword
 PENCIL|1|Writing tool with a lead|An eraser’s best friend
@@ -86,9 +86,9 @@ PAPER|1|Pages are made of it|It wraps stone but loses to scissors
 WORD|1|You look it up in a dictionary|Give yours and you must keep it
 PLOT|1|What happens in a story|Guy Fawkes was part of one
 HERO|1|Brave main character|Achilles, Perseus or Theseus
-VILLAIN|1|The baddie of the story|Moriarty or Captain Hook
+VILLAIN|1|The bad guy of the story|Moriarty or Captain Hook
 OGRE|1|Man-eating giant of fairy tales|Puss in Boots tricked one into becoming a mouse
-DRAGON|1|Beast that breathes fire|Smaug or the one St George slew
+DRAGON|1|Beast that breathes fire|Smaug or the one St. George slew
 GIANT|1|He lives at the top of the beanstalk|Fee-fi-fo-fum is his cry
 WOLF|1|He dressed up as Red Riding Hood’s grandma|He huffed and he puffed
 PRINCE|1|Son of a king|Machiavelli wrote a handbook for this ruler
@@ -112,9 +112,9 @@ PIGLET|1|Small, timid friend of Winnie-the-Pooh|Little pink one of the Hundred A
 EEYORE|1|Gloomy donkey friend of Pooh|Christopher Robin had to nail his tail back on
 PADDINGTON|1|Bear from Peru who loves marmalade|He was found at a London station
 MATILDA|1|Roald Dahl’s girl who loves reading|She outwits Miss Trunchbull
-GRUFFALO|1|Monster met by a mouse in a deep dark wood|He has terrible tusks and terrible claws
+CHARLOTTE|1|Spider who saves Wilbur the pig|She wove Some Pig into her web
 MERMAID|1|Half woman, half fish|Andersen’s little one gave up her voice
-UNICORN|1|Horse with a horn|Rival of the lion for the crown
+UNICORN|1|Horse with a horn|Voldemort drank its silver blood
 TROLL|1|He lives under the billy goats’ bridge|Annoying person on the internet
 ELF|1|Small helper of Santa|Legolas is one
 ROBINHOOD|1|He stole from the rich to give to the poor|Maid Marian’s archer
@@ -127,7 +127,7 @@ COMMA|1|Mark for a short pause|The Oxford one comes before and
 ALPHABET|1|All 26 letters|Its name joins two Greek letters
 VERB|1|Run or eat, but not runner|A doing or being word
 RIDDLE|1|Puzzling question|The Sphinx asked Oedipus one
-DICTIONARY|1|Book that explains words|Dr Johnson published one in 1755
+DICTIONARY|1|Book that explains words|Noah Webster published a famous one in 1828
 HORROR|1|Genre meant to scare you|Lovecraft’s and Stephen King’s genre
 COMEDY|1|Play that makes you laugh|Dante’s was divine
 STAGE|1|Where actors perform|All the world’s one, says Jaques
@@ -138,7 +138,7 @@ GRINCH|1|He stole Christmas|His heart was two sizes too small
 ZEUS|1|Greek god of thunder|Father of Athena, home on Olympus
 MEDUSA|1|She had snakes for hair|Perseus used a shield to beat her
 CRUSOE|1|Robinson, the castaway|He called his companion Friday
-DOROTHY|1|Girl who went to Oz|She travelled from Kansas by tornado
+DOROTHY|1|Girl who went to Oz|She traveled from Kansas by tornado
 TOTO|1|Dorothy’s dog|He pulled the curtain on the Wizard of Oz
 HOBBIT|1|Small person with hairy feet|Bilbo is one and so is Frodo
 GRIMM|2|Brothers who collected fairy tales|Jacob or Wilhelm
@@ -148,8 +148,8 @@ WONKA|2|Owner of the chocolate factory|Willy, who hid five golden tickets
 MILNE|2|Creator of Winnie-the-Pooh|He wrote about his son, Christopher Robin
 CARROLL|2|Author of Alice in Wonderland|Pen name of the Oxford don Charles Dodgson
 SEUSS|2|Doctor who wrote The Cat in the Hat|He served up green eggs and ham
-POIROT|2|Belgian detective by Agatha Christie|He trusts his little grey cells
-MARPLE|2|Agatha Christie’s Miss who solves crimes|Sleuth from St Mary Mead
+POIROT|2|Belgian detective by Agatha Christie|He trusts his little gray cells
+MARPLE|2|Agatha Christie’s Miss who solves crimes|Sleuth from St. Mary Mead
 MORIARTY|2|Sherlock Holmes’s great enemy|Professor who fell at the Reichenbach Falls
 DOYLE|2|Creator of Sherlock Holmes|Sir Arthur, author of The Lost World
 FAGIN|2|Leader of Oliver Twist’s thieves|The Artful Dodger’s boss
@@ -158,12 +158,12 @@ MARLEY|2|Scrooge’s dead business partner|Ghost in chains, or reggae’s Bob
 CRATCHIT|2|Scrooge’s poor clerk|Tiny Tim’s surname
 DARCY|2|Elizabeth Bennet’s proud suitor|Master of Pemberley
 EMMA|2|Jane Austen’s matchmaker|Miss Woodhouse, or Madame Bovary
-EYRE|2|Jane, governess at Thornfield Hall|Orphan who marries Mr Rochester
-GULLIVER|2|Traveller tied down by tiny people|He met giants in Brobdingnag
+EYRE|2|Jane, governess at Thornfield Hall|Orphan who marries Mr. Rochester
+GULLIVER|2|Traveler tied down by tiny people|He met giants in Brobdingnag
 SWIFT|2|Creator of Gulliver|Irish satirist, or a fast bird
 DEFOE|2|Author of Robinson Crusoe|He also wrote Moll Flanders
-STEVENSON|2|Author of Treasure Island|Edinburgh man behind Dr Jekyll
-HYDE|2|Dr Jekyll’s evil side|He shares his name with a London park
+STEVENSON|2|Author of Treasure Island|Edinburgh man behind Dr. Jekyll
+HYDE|2|Dr. Jekyll’s evil side|He shares his name with a London park
 SILVER|2|Long John, pirate of Treasure Island|Second place metal
 NEMO|2|Captain of the Nautilus|No one, in Latin
 NARNIA|2|Land reached through a wardrobe|The White Witch made it always winter there
@@ -179,7 +179,7 @@ DUMAS|2|Author of The Three Musketeers|He also created the Count of Monte Cristo
 QUASIMODO|2|Hunchback of Notre-Dame|Bell-ringer who loves Esmeralda
 MACBETH|2|Scotsman who kills King Duncan|Superstitious actors avoid saying his name
 IAGO|2|He deceives Othello|Villain of Venice with a stolen handkerchief
-PUCK|2|Mischievous sprite of A Midsummer Night’s Dream|Ice hockey disc
+PUCK|2|Mischievous sprite of A Midsummer Night’s Dream|What hockey players chase
 LEAR|2|King with three daughters|Edward, who wrote The Owl and the Pussycat
 HOMER|2|Poet of the Iliad|Marge Simpson’s husband
 ACHILLES|2|Greek hero with a weak heel|He never catches Zeno’s tortoise
@@ -214,7 +214,7 @@ ECO|3|Author of The Name of the Rose|Umberto, or a prefix for green things
 HAVISHAM|3|Jilted bride of Great Expectations|She never took off her wedding dress
 PIP|3|Hero of Great Expectations|Apple seed
 HEEP|3|Uriah, villain of David Copperfield|He claims to be ever so humble
-HEATHCLIFF|3|Cathy’s love in Wuthering Heights|Foundling brought home by Mr Earnshaw
+HEATHCLIFF|3|Cathy’s love in Wuthering Heights|Foundling brought home by Mr. Earnshaw
 BOVARY|3|Flaubert’s unhappy Madame|Emma, wife of a country doctor
 KARENINA|3|Tolstoy’s Anna|She leaves her husband for Vronsky
 TESS|3|Thomas Hardy’s d’Urberville girl|Milkmaid who marries Angel Clare
@@ -233,7 +233,7 @@ HUXLEY|3|Author of Brave New World|Aldous, who imagined a drug called soma
 GOLDING|3|Author of Lord of the Flies|He stranded schoolboys on an island
 PIGGY|3|Boy with glasses in Lord of the Flies|Bank for a child’s coins
 WAUGH|3|Author of Brideshead Revisited|Evelyn, who sent up journalists in Scoop
-GREENE|3|Author of Brighton Rock|He sent Our Man to Havana
+GREENE|3|Author of The Quiet American|He sent Our Man to Havana
 SMILEY|3|John le Carré’s spy|George of the Circus, with a cheerful name
 FLEMING|3|Creator of 007|He also wrote Chitty-Chitty-Bang-Bang
 SHAW|3|Author of Pygmalion|He sent Eliza Doolittle for speech lessons
@@ -248,16 +248,16 @@ CORDELIA|3|King Lear’s honest daughter|Sister of Goneril and Regan
 MERCUTIO|3|Romeo’s witty friend|He wished a plague on both houses
 CHAUCER|3|Author of The Canterbury Tales|He sent pilgrims from Southwark, telling stories
 MILTON|3|Poet of Paradise Lost|He was blind when he wrote of Adam and Eve’s fall
-DONNE|3|Poet who said no man is an island|Dean of St Paul’s who told Death not to be proud
+DONNE|3|Poet who said no man is an island|Dean of St. Paul’s who told Death not to be proud
 POPE|3|Poet who wrote To err is human|Alexander, or the head of the Vatican
-BLAKE|3|Poet of The Tyger|He wrote the words of Jerusalem
-BURNS|3|Scottish poet of Auld Lang Syne|His night is 25 January, with haggis
+BLAKE|3|Poet of The Tyger|He saw a World in a Grain of Sand
+BURNS|3|Scottish poet of Auld Lang Syne|Steinbeck took the title Of Mice and Men from his verse
 WORDSWORTH|3|Poet of the daffodils|He wandered lonely as a cloud
 TENNYSON|3|Poet of The Charge of the Light Brigade|He wrote about the Lady of Shalott
 YEATS|3|Irish poet of Easter, 1916|He dreamed of the Lake Isle of Innisfree
-AUDEN|3|Poet who said Stop all the clocks|He put the Night Mail into verse
+AUDEN|3|Poet who said Stop all the clocks|He wrote Funeral Blues and September 1, 1939
 HEANEY|3|Irish poet of Digging|Seamus, Nobel laureate from County Derry
-LARKIN|3|Poet of The Whitsun Weddings|Librarian in Hull who wrote poems
+HUGHES|3|Langston of the Harlem Renaissance|He asked what happens to a dream deferred
 WHITMAN|3|Poet of Leaves of Grass|He mourned Lincoln in O Captain! My Captain!
 SAPPHO|3|Ancient Greek poet from Lesbos|Plato is said to have called her the tenth Muse
 OVID|3|Roman poet of the Metamorphoses|He wrote The Art of Love and died in exile
