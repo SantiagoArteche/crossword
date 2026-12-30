@@ -9,17 +9,17 @@ BATMAN|1|Héroe de Ciudad Gótica|Bruce Wayne de noche
 SUPERMAN|1|Héroe de Krypton|Lo debilita la kryptonita
 JOKER|1|Villano de sonrisa pintada|Le dio premios a Ledger y a Phoenix
 SIMBA|1|El rey león|Hijo de Mufasa
-FROZEN|1|Película de Elsa y Anna|Libre soy, en su idioma original
+FROZEN|1|Película de Elsa y Anna|La canción Libre soy es de esta película
 AVATAR|1|Película de seres azules de James Cameron|Transcurre en Pandora
 ROCKY|1|Boxeador de Stallone|Subió las escaleras del museo de Filadelfia
 ALIEN|1|Criatura que enfrenta Ripley|El octavo pasajero
 HULK|1|Gigante verde de Marvel|Bruce Banner enojado
 THOR|1|Héroe del martillo|Chris Hemsworth, hijo de Odín
 YODA|1|Maestro jedi pequeño y verde|Hablar al revés suele
-MATILDA|1|Nena con poderes que ama leer|Danny DeVito dirigió y actuó
-TERROR|1|Género de El exorcista|Carpenter y Craven son maestros
+MATILDA|1|Nena con poderes que ama leer|Danny DeVito la dirigió y actuó en ella
+TERROR|1|Género de El exorcista|El género de John Carpenter y Wes Craven
 COMEDIA|1|Género que hace reír|El de Chaplin y Billy Wilder
-DRAMA|1|Género serio y emotivo|Categoría opuesta a la comedia en los Globos
+DRAMA|1|Género serio y emotivo|Categoría opuesta a la comedia en los Globos de Oro
 SERIE|1|Se ve por temporadas|Los Soprano o Breaking Bad
 PANTALLA|1|Donde se proyecta la película|Puede ser chica o grande
 CAMARA|1|Aparato con que se filma|Sigue a luces y antecede a acción
@@ -39,7 +39,7 @@ PARASITOS|2|Película coreana que ganó el Oscar en 2020|Los Kim entran a la cas
 COCO|2|Película de Pixar sobre el Día de Muertos|Miguel cruza el puente de cempasúchil
 WALLE|2|Robot que limpia la Tierra|Se enamora de EVA
 DARIN|2|Actor de Nueve reinas|Benjamín Espósito en la pantalla
-NOLAN|2|Director de Inception|Ganó su primer Oscar con Oppenheimer
+NOLAN|2|Director de El origen|Ganó su primer Oscar con Oppenheimer
 TARANTINO|2|Director de Pulp Fiction|Quentin, de Perros de la calle
 SPIELBERG|2|Director de E.T.|Dirigió La lista de Schindler
 HITCHCOCK|2|Maestro del suspenso|Hacía cameos en sus películas
@@ -48,7 +48,7 @@ SCORSESE|2|Director de Taxi Driver|Neoyorquino de Buenos muchachos
 KUBRICK|2|Director de El resplandor|Filmó 2001 y La naranja mecánica
 GUION|2|Texto de una película|Lo escribe Aaron Sorkin
 ESCENA|2|Parte de una película|La postcréditos es típica de Marvel
-DOBLE|2|Reemplaza al actor en escenas peligrosas|Oficio de Cliff Booth en Érase una vez en Hollywood
+DOBLE|2|Reemplaza al actor en escenas peligrosas|Oficio de Cliff Booth en Había una vez en Hollywood
 TRAILER|2|Avance de una película|Se ve antes de la función
 WESTERN|2|Género de vaqueros|El de Leone se llama spaghetti
 SAGA|2|Conjunto de películas de una historia|Star Wars o El señor de los anillos
@@ -63,12 +63,12 @@ WELLES|3|Director de El ciudadano|Asustó por radio con La guerra de los mundos
 BRANDO|3|Actor de Vito Corleone|Rechazó su Oscar en 1973
 KEATON|3|Buster, cómico de cara de piedra|Apellido compartido por Diane y Michael
 GARBO|3|Diva sueca del cine mudo|Greta, que quería estar sola
-LYNCH|3|Director de Mulholland Drive|Creador de Twin Peaks
+LYNCH|3|Director de Mulholland Drive|Cocreador de Twin Peaks
 CUARON|3|Mexicano que dirigió Gravity|Filmó la Colonia Roma en blanco y negro
 CAMPANELLA|3|Director de El secreto de sus ojos|También dirigió Luna de Avellaneda
 MARTEL|3|Salteña que dirigió La ciénaga|Lucrecia, de Zama
 LUMIERE|3|Hermanos que inventaron el cinematógrafo|Filmaron la salida de su fábrica en Lyon
-MELIES|3|Francés de Viaje a la Luna|Mago que inventó los trucos de cámara
+MELIES|3|Francés de Viaje a la Luna|Mago que llevó sus trucos al cine mudo
 CAMEO|3|Aparición breve de un famoso|Los de Stan Lee eran un clásico
 MONTAJE|3|Unión de las tomas filmadas|Eisenstein lo teorizó
 TRAVELLING|3|Movimiento de cámara sobre rieles|Desplazamiento que no es paneo
@@ -77,7 +77,7 @@ CLAQUETA|3|Pizarra que marca cada toma|Hace clac para sincronizar imagen y sonid
 STORYBOARD|3|Guion dibujado en viñetas|Cómic previo al rodaje
 REMAKE|3|Nueva versión de una película|Scarface de 1983 lo es
 SPOILER|3|Revelación que arruina el final|Contar quién era el asesino
-NOIR|3|Cine negro, en francés|Género de detectives y mujeres fatales
+NOIR|3|Negro, en francés|Género de detectives y mujeres fatales
 FOCO|3|Punto nítido de la imagen|Lo ajusta un asistente de cámara
 ELSA|1|Hermana de Anna, con poderes de hielo|Reina de Arendelle
 OLAF|1|Muñeco de nieve de Frozen|Le gustan los abrazos y sueña con el verano
