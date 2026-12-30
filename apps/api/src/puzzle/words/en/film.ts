@@ -77,4 +77,204 @@ BIOPIC|3|Film about a real person's life|Gandhi or Bohemian Rhapsody
 FOCUS|3|Sharpness of the image|It is pulled by a camera assistant
 EXTRA|3|Actor in a crowd scene|Unnamed face in the background
 DUBBING|3|Replacing the voices of a film|Alternative to subtitles
+ELSA|1|Anna’s sister with icy powers|Queen of Arendelle
+OLAF|1|Snowman in Frozen|He likes warm hugs and dreams of summer
+DONKEY|1|Shrek’s chatty companion|Eddie Murphy voiced this dragon’s sweetheart
+FIONA|1|Princess who marries Shrek|She turns into an ogre at sunset
+WOODY|1|Cowboy in Toy Story|Tom Hanks voices him, with Andy on his boot
+BUZZ|1|Lightyear of Toy Story|To infinity and beyond, he says
+DORY|1|Forgetful blue fish|Just keep swimming, she sings
+BAMBI|1|Disney’s young deer|Thumper the rabbit is his friend
+DUMBO|1|Elephant with enormous ears|He thought a feather made him fly
+PINOCCHIO|1|Puppet whose nose grows when he lies|Geppetto carved him
+ALADDIN|1|Owner of the genie’s lamp|He showed Jasmine a whole new world
+MULAN|1|Disney’s Chinese warrior|She joined the army in her father’s place
+MOANA|1|Disney heroine who sails with Maui|She restored the heart of Te Fiti
+ARIEL|1|The Little Mermaid|She swapped her voice for legs
+MINIONS|1|Gru’s yellow helpers|They talk gibberish and love bananas
+ENCANTO|1|Disney film set in Colombia|We don’t talk about Bruno comes from it
+CARS|1|Pixar film of Lightning McQueen|Radiator Springs is full of them
+WALLE|1|Pixar robot who cleans up Earth|He falls for EVE
+PADDINGTON|1|Bear who loves marmalade|Peruvian taken in by the Browns
+WALLACE|1|Inventor who loves Wensleydale|His cracking plans need a clever dog
+GROMIT|1|Wallace’s silent dog|He knits, reads and never says a word
+SHAUN|1|Aardman’s clever sheep|Simon Pegg’s zombie fighter, of the Dead
+KINGKONG|1|Giant ape on the Empire State Building|Fay Wray screamed at him in 1933
+GODZILLA|1|Giant monster that flattens Tokyo|Japanese reptile born of atomic fears
+DRACULA|1|Vampire count from Transylvania|Christopher Lee wore his cape for Hammer
+TARZAN|1|Man raised by apes|Swimmer Johnny Weissmuller gave him his yell
+ZORRO|1|Masked swordsman who leaves a letter behind|His name is Spanish for fox
+BARBIE|1|Doll played by Margot Robbie|Greta Gerwig’s pink hit of 2023
+TITANIC|1|Film about a ship that hits an iceberg|Jack and Rose meet on board
+VADER|1|Darth of Star Wars|Heavy breather who is Luke’s father
+LUKE|1|Skywalker of Star Wars|Leia’s twin brother
+JEDI|1|Star Wars knight with a lightsaber|His return came in 1983
+FRODO|1|Hobbit who carries the ring to Mordor|Elijah Wood with hairy feet
+GANDALF|1|Wizard in The Lord of the Rings|Ian McKellen in grey, then white
+IRONMAN|1|Tony Stark in armour|Robert Downey Jr.’s metal hero
+SPIDERMAN|1|Hero who swings from webs|Peter Parker
+THANOS|1|Purple villain of the Avengers films|He wiped out half of all life with a snap
+ROBIN|1|Batman’s sidekick|Red-breasted garden bird
+BOND|1|Agent 007|Shaken-not-stirred spy named James
+GRINCH|1|Green creature who hates Christmas|Jim Carrey tried to ruin Whoville
+GARFIELD|1|Orange cat who loves lasagne|Andrew, one of the Peter Parkers
+SCOOBY|1|Great Dane who solves mysteries|Shaggy’s best friend, fond of snacks
+BART|1|Simpson boy with a skateboard|Don’t have a cow, man, he says
+LISA|1|Simpson girl who plays the saxophone|Mona of the Louvre
+MARGE|1|Simpson mum with blue hair|Fargo’s pregnant police chief
+DALEK|1|Doctor Who enemy that looks like a pepper pot|Exterminate! is its catchphrase
+SHERLOCK|1|Detective played by Benedict Cumberbatch|Baker Street’s Holmes
+POPPINS|1|Mary, the flying nanny|Julie Andrews with an umbrella
+ELF|1|Will Ferrell’s Christmas film|Buddy thinks he is one
+BABE|1|Pig who herds sheep|That’ll do, Farmer Hoggett told him
+GREASE|1|Musical of Danny and Sandy|Summer Nights comes from it
+JUMANJI|1|Board game that unleashes jungle animals|Robin Williams was trapped inside it
+ZOMBIE|1|Walking dead creature|George Romero’s slow, hungry monster
+ACTION|1|Genre of chases and explosions|Word shouted to start a take
+DIRECTOR|1|Person in charge of making a film|Job of the one who shouts cut
+STAR|1|Very famous actor|Each name on Hollywood’s Walk of Fame is set in one
+TICKET|1|You buy it to get into a film|It gets torn at the door
+CINEMA|1|Place to watch films|Odeon or Curzon
+POSTER|1|Printed advert for a film|Sheet that ends up on a teenager’s wall
+CARTOON|1|Tom and Jerry or Bugs Bunny|Drawing that may be animated or in a newspaper
+HERO|1|The good guy|Greek figure such as Perseus
+MUSICAL|1|Genre in which characters burst into song|Singin’ in the Rain or La La Land
+PREMIERE|1|First showing of a film|Red carpet night in Leicester Square
+SUBTITLES|1|Translated words at the foot of the screen|You read them when you watch Parasite in Korean
+VAMPIRE|1|Bloodsucker of horror films|Brad Pitt gave an interview as one
+GRU|2|Boss of the Minions|He tried to steal the Moon and adopted three girls
+HANSOLO|2|Pilot of the Millennium Falcon|I know, he told Leia
+LEIA|2|Princess of Star Wars|Carrie Fisher with two buns
+GOLLUM|2|Creature who calls the ring his precious|Once known as Sméagol
+HOBBIT|2|Small resident of the Shire|Bilbo Baggins, for one
+WOLVERINE|2|Mutant with metal claws|Hugh Jackman’s Logan
+LOKI|2|Thor’s mischievous brother|Norse trickster played by Tom Hiddleston
+ALFRED|2|Batman’s butler|Hitchcock’s first name
+DEADPOOL|2|Ryan Reynolds’s foul-mouthed antihero|Red-suited joker who talks to the audience
+CATWOMAN|2|Feline thief of Gotham|Selina Kyle, played by Michelle Pfeiffer
+TERMINATOR|2|Schwarzenegger’s cyborg|I’ll be back, he promised
+ROBOCOP|2|Half-machine policeman of Detroit|Officer Murphy, rebuilt
+RAMBO|2|Stallone’s Vietnam veteran|First name John, first film First Blood
+FREDDY|2|Krueger, killer in your dreams|Elm Street’s man in a striped jumper
+PENNYWISE|2|Evil clown in It|Careful with small change, but pound foolish
+BURNS|2|Homer Simpson’s rich boss|Excellent, he says, tapping his fingers
+FLANDERS|2|The Simpsons’ religious neighbour|Belgian region of the poppies
+GREMLINS|2|Creatures you must not feed after midnight|Gizmo’s nasty offspring
+CORALINE|2|Girl whose other mother has button eyes|Neil Gaiman tale filmed in stop motion
+MIYAGI|2|Teacher in The Karate Kid|Wax on, wax off, he taught
+BENHUR|2|Epic with a chariot race|Charlton Heston won an Academy Award for it
+CLEOPATRA|2|Egyptian queen played by Elizabeth Taylor|Richard Burton was her Mark Antony
+VERTIGO|2|Hitchcock film about fear of heights|Dizzy feeling, or James Stewart in San Francisco
+GHOST|2|Patrick Swayze and Demi Moore romance|Whoopi Goldberg won an Academy Award as its medium
+DUNE|2|Sandworm epic with Timothée Chalamet|Hill of sand
+AMADEUS|2|Film about Mozart|Salieri tells its story
+CABARET|2|Liza Minnelli musical set in Berlin|Sally Bowles sings at the Kit Kat Klub
+GOLDFINGER|2|Bond villain whose henchman is Oddjob|Shirley Bassey sang about his Midas touch
+MONEYPENNY|2|M’s secretary in the Bond films|Flirt with cash in her surname
+SKYFALL|2|Bond film with a theme by Adele|Bond’s childhood home in Scotland
+CONNERY|2|Sean, the first film James Bond|Scot who played Indiana Jones’s father
+CRAIG|2|Daniel of Casino Royale|Benoit Blanc in Knives Out
+MOORE|2|Roger who played James Bond|Demi, Julianne or Dudley
+DENCH|2|Judi who played M|Elizabeth I in Shakespeare in Love
+CAINE|2|Michael of The Italian Job|Alfie, and later Batman’s butler
+GRANT|2|Hugh of Notting Hill|Cary of North by Northwest
+FIRTH|2|Colin of The King’s Speech|Scottish sea inlet, such as that of Forth
+WINSLET|2|Kate of Titanic|She was Marianne in Sense and Sensibility
+HEPBURN|2|Audrey of Breakfast at Tiffany’s|Katharine of The African Queen
+MONROE|2|Marilyn of Some Like It Hot|She was born Norma Jeane
+HANKS|2|Tom of Forrest Gump|His co-star in Cast Away was a volleyball
+CRUISE|2|Tom of Top Gun|Holiday on a ship
+DICAPRIO|2|Leonardo of Titanic|He survived a bear in The Revenant
+STREEP|2|Meryl of The Devil Wears Prada|She played Thatcher in The Iron Lady
+PACINO|2|Al of Scarface|Michael Corleone
+DENIRO|2|Robert of Taxi Driver|You talkin’ to me?, he asked the mirror
+EASTWOOD|2|Clint, star of Dirty Harry|Unforgiven’s director and star
+BURTON|2|Tim, director of Edward Scissorhands|Richard, twice married to Elizabeth Taylor
+CAMERON|2|James, director of Titanic|Diaz of There’s Something About Mary
+LUCAS|2|George, creator of Star Wars|American Graffiti’s director
+COPPOLA|2|Director of The Godfather|Sofia, who made Lost in Translation
+BAFTA|2|British film award shaped like a mask|London’s answer to the Academy Award
+HOLLYWOOD|2|Los Angeles home of American cinema|Big white letters on a hill
+BOLLYWOOD|2|Hindi film industry|Mumbai’s dream factory
+PREQUEL|2|Film set before an earlier one|The Phantom Menace is one
+TRILOGY|2|Set of three films|Back to the Future forms one
+THRILLER|2|Suspenseful genre|Michael Jackson album
+SITCOM|2|Funny show such as Fawlty Towers|Its canned laughter is a cliché
+EPISODE|2|One part of a TV show|Star Wars began with the fourth
+PLOT|2|Storyline of a film|Piece of land, or Guy Fawkes’s scheme
+EDITOR|2|Person who cuts the footage|Newspaper boss, or Thelma Schoonmaker’s job
+TAKE|2|One attempt at filming a shot|The clapperboard gives it a number
+SET|2|Place where a film is shot|Part of a tennis match
+COSTUME|2|Clothes an actor wears in a role|Edith Head won eight Academy Awards for designing it
+PRODUCER|2|Person who gets a film made and funded|One of these collects the Best Picture award
+BLACKADDER|2|Rowan Atkinson’s scheming Edmund|Baldrick’s master
+FAWLTY|2|Basil, the rude Torquay hotelier|John Cleese’s surname among the Towers
+TARDIS|2|The Doctor’s time machine|Police box that is bigger on the inside
+SEINFELD|2|Sitcom of Jerry, George, Elaine and Kramer|The show about nothing
+SOPRANO|2|Tony, mob boss of New Jersey|Highest female singing voice
+CRUELLA|2|De Vil who wants a Dalmatian coat|Glenn Close and Emma Stone played her
+INCEPTION|2|DiCaprio film about dreams within dreams|It ends with a spinning top
+NOSFERATU|3|Vampire of German silent cinema|Count Orlok’s film
+METROPOLIS|3|Fritz Lang’s silent science fiction film|It shares its name with Superman’s city
+ROSEBUD|3|Citizen Kane’s dying word|Flower about to open, or a sledge
+RIPLEY|3|Sigourney Weaver’s role in Alien|Matt Damon’s talented Mr
+HAL|3|Computer in 2001: A Space Odyssey|I’m sorry, Dave, it says
+LEAN|3|David, director of Lawrence of Arabia|Without fat, like good meat
+LOACH|3|Ken, director of Kes|Freshwater fish who made I, Daniel Blake
+TRUFFAUT|3|French director of The 400 Blows|He interviewed Hitchcock for a famous book
+TARKOVSKY|3|Russian director of Solaris|He sent three men into the Zone in Stalker
+OZU|3|Japanese director of Tokyo Story|Yasujiro of the low camera
+MURNAU|3|German director of Sunrise|His Nosferatu came out in 1922
+LANG|3|Fritz, director of M|Austrian who built Metropolis
+VARDA|3|Agnès, director of Cléo from 5 to 7|New Wave woman of The Gleaners and I
+FORD|3|John, director of The Searchers|Harrison, or a make of car
+WILDER|3|Billy, director of Some Like It Hot|Gene who played Willy Wonka
+CAPRA|3|Frank, director of It’s a Wonderful Life|Goat, to a scientist or an Italian
+HUSTON|3|John, director of The Maltese Falcon|Anjelica, the screen’s Morticia
+LEONE|3|Sergio of spaghetti western fame|He directed The Good, the Bad and the Ugly
+VISCONTI|3|Italian director of The Leopard|Luchino, count who filmed Death in Venice
+GILLIAM|3|Terry, director of Brazil|Monty Python’s American-born animator
+MORRICONE|3|Ennio, composer of The Mission|He scored Clint Eastwood’s spaghetti duels
+ZIMMER|3|Hans, composer of Gladiator|Walking frame, in Britain
+HERRMANN|3|Bernard, composer of Psycho|His violins shrieked in the shower
+MIYAZAKI|3|Director of Spirited Away|Hayao, co-founder of Studio Ghibli
+GHIBLI|3|Japanese studio of Princess Mononoke|Hot desert wind that named a studio
+TOTORO|3|Furry forest spirit of Japanese animation|He waits for the Catbus in the rain
+HARRYHAUSEN|3|Ray, stop-motion monster maker|He animated the skeletons that fight Jason
+AARDMAN|3|Bristol studio of Chicken Run|Nick Park’s plasticine home
+EALING|3|Studio of The Ladykillers|West London home of classic British comedies
+PINEWOOD|3|Buckinghamshire studios, home of James Bond|Timber for cheap furniture and grand film sets
+HAMMER|3|British studio famous for horror|Tool for nails
+KARLOFF|3|Boris who played Frankenstein’s monster|Narrator of the 1966 Grinch cartoon
+LUGOSI|3|Bela, Hungarian-born Dracula|Martin Landau played him in Ed Wood
+BOGART|3|Rick in Casablanca|Humphrey who hunted the Maltese Falcon
+BACALL|3|Lauren of The Big Sleep|She asked if you knew how to whistle
+OLIVIER|3|Laurence, star and director of Hamlet|The National Theatre’s largest stage
+GUINNESS|3|Alec, the first Obi-Wan Kenobi|Stout from Dublin
+ASTAIRE|3|Fred who danced with Ginger Rogers|Top Hat and tails man
+DIETRICH|3|Marlene of The Blue Angel|German star who sang Falling in Love Again
+CAGNEY|3|James of The Public Enemy|Lacey’s partner on TV
+VALENTINO|3|Rudolph, silent star of The Sheik|Latin lover who shares a name with a fashion house
+DEAN|3|James of Rebel Without a Cause|Head of a cathedral or a faculty
+BULLITT|3|Steve McQueen film with a famous car chase|Mustang driver of San Francisco
+BLOFELD|3|Bond villain with a white cat|Ernst Stavro, head of SPECTRE
+WITHNAIL|3|Richard E. Grant’s role in a 1987 cult comedy|He went on holiday by mistake with I
+FOLEY|3|Art of adding footsteps and other sounds|Coconut shells for hooves belong to this craft
+GAFFER|3|Head electrician on a film set|Boss or football manager, in British slang
+DOLLY|3|Wheeled platform for a camera|Parton, or a cloned sheep
+BOOM|3|Pole that holds the microphone|Sound of an explosion
+PROPS|3|Objects handled by actors|Front-row forwards in rugby
+RUSHES|3|Raw footage from a day’s shooting|Tall waterside plants, or hurries
+FLASHBACK|3|Scene that returns to the past|Leap in time that Casablanca uses for Paris
+MACGUFFIN|3|Hitchcock’s term for a plot device|The briefcase in Pulp Fiction is often called one
+CELLULOID|3|Old film material|Flammable plastic that came to mean cinema
+FRAME|3|Single image on a strip of film|Twenty-four pass every second
+PAN|3|Horizontal turn of the camera|Kitchen item, or Peter who never grew up
+CGI|3|Computer-made effects, for short|Three letters that brought Gollum to life
+STOPMOTION|3|Animating models one photo at a time|Chicken Run technique
+SCORE|3|Music written for a film|Twenty, or a match result
+SCREENPLAY|3|Written text of a film|Academy Award category that is original or adapted
+AUTEUR|3|Director with a personal style|Author, in French
+SLAPSTICK|3|Comedy of falls and custard pies|Laurel and Hardy’s physical style
+HEISENBERG|3|Walter White’s alias in Breaking Bad|Physicist of the uncertainty principle
 `;

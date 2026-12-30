@@ -29,7 +29,7 @@ describe.each(LOCALES)('word bank (%s)', (locale) => {
 
   it.each(THEME_IDS)('has enough words about %s for every level', (theme) => {
     const own = words.filter((word) => word.theme === theme);
-    expect(own.filter((word) => word.tier <= 2).length).toBeGreaterThanOrEqual(45);
-    expect(own.filter((word) => word.tier >= 2).length).toBeGreaterThanOrEqual(50);
+    expect(own.filter((word) => word.tier <= 2).length).toBeGreaterThanOrEqual(150);
+    expect(own.filter((word) => word.tier >= 2).length).toBeGreaterThanOrEqual(150);
   });
 });
