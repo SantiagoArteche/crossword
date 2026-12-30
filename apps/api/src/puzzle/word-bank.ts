@@ -10,6 +10,7 @@ import enMusic from './words/en/music.js';
 import enScience from './words/en/science.js';
 import enSports from './words/en/sports.js';
 import enTechnology from './words/en/technology.js';
+import enVampireDiaries from './words/en/vampire-diaries.js';
 import esArt from './words/es/art.js';
 import esFilm from './words/es/film.js';
 import esFood from './words/es/food.js';
@@ -21,6 +22,7 @@ import esMusic from './words/es/music.js';
 import esScience from './words/es/science.js';
 import esSports from './words/es/sports.js';
 import esTechnology from './words/es/technology.js';
+import esVampireDiaries from './words/es/vampire-diaries.js';
 
 export type Tier = 1 | 2 | 3;
 
@@ -57,6 +59,7 @@ export const WORD_BANK: Record<Locale, readonly BankWord[]> = {
     food: esFood,
     technology: esTechnology,
     'martin-cirio': esMartinCirio,
+    'vampire-diaries': esVampireDiaries,
   }),
   en: parse({
     music: enMusic,
@@ -70,6 +73,7 @@ export const WORD_BANK: Record<Locale, readonly BankWord[]> = {
     food: enFood,
     technology: enTechnology,
     'martin-cirio': enMartinCirio,
+    'vampire-diaries': enVampireDiaries,
   }),
 };
 
