@@ -73,7 +73,7 @@ NOVIEMBRE|3|Mes de sus dos shows en el estadio|Penúltimo del año
 DOMINGO|3|Día de su primera función en el Arena|El de las pastas y la siesta
 ARENA|3|Lo que cubre el desierto egipcio|También es un estadio techado
 ESFINGE|3|Cuerpo de león y cara humana|Le falta la nariz, en Guiza
-MUMIA|3|Cadáver envuelto en vendas|Lo que quedó de Tutankamón
+MOMIA|3|Cadáver envuelto en vendas|Lo que quedó de Tutankamón
 BOSFORO|3|Estrecho que parte en dos a Estambul|Une el mar Negro con el de Mármara
 KEBAB|3|Carne asada típica turca|Se sirve en pan pita
 LIRA|3|Moneda de Turquía|La de los griegos sonaba
