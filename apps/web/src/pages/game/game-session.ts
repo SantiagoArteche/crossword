@@ -50,6 +50,8 @@ export class GameSession {
   private unsaved = false;
   private saveTimer: ReturnType<typeof setTimeout> | undefined;
   private clock: ReturnType<typeof setInterval> | undefined;
+  /** The cell the player has just selected, until the cursor does anything else. */
+  private justSelected: number | undefined;
   /** Cells of each word, in the order of `game.words`. */
   private readonly wordCells: readonly number[][];
 
@@ -121,10 +123,33 @@ export class GameSession {
     return index === -1 ? undefined : index;
   }
 
-  /** Selecting the current cell again turns the cursor, as in every crossword. */
+  /**
+   * Selecting a cell twice in a row turns the cursor, as in every crossword. The first time never
+   * leaves the word being filled in, even if the cursor was already on that cell.
+   */
   select(cell: number): void {
-    if (cell === this.state.cell) this.turn();
-    else this.moveTo(cell);
+    if (cell === this.justSelected) {
+      this.turn();
+      return;
+    }
+    const { direction } = this.state;
+    const isInActiveWord = this.wordCells[this.activeWord]!.includes(cell);
+    this.set({ cell, direction: isInActiveWord ? direction : this.directionFor(cell) });
+    this.justSelected = cell;
+  }
+
+  /** Of the words through a cell: the one that starts there, or else the one left to finish. */
+  private directionFor(cell: number): Direction {
+    const { direction } = this.state;
+    const words = (['across', 'down'] as const).flatMap((way) => this.wordAt(cell, way) ?? []);
+    const starting = words.filter((word) => this.wordCells[word]![0] === cell);
+    const unfinished = words.filter((word) => this.hasGaps(word));
+    const [only] = [words, starting, unfinished].find((some) => some.length === 1) ?? [];
+    return only === undefined ? direction : this.state.game.words[only]!.direction;
+  }
+
+  private hasGaps(word: number): boolean {
+    return this.wordCells[word]!.some((cell) => this.isEmpty(cell));
   }
 
   turn(): void {
@@ -136,6 +161,7 @@ export class GameSession {
   private moveTo(cell: number): void {
     const { direction } = this.state;
     const other: Direction = direction === 'across' ? 'down' : 'across';
+    this.justSelected = undefined;
     this.set({
       cell,
       direction: this.wordAt(cell, direction) === undefined ? other : direction,
@@ -144,6 +170,7 @@ export class GameSession {
 
   goToWord(index: number): void {
     const cells = this.wordCells[index]!;
+    this.justSelected = undefined;
     this.set({
       cell: cells.find((cell) => this.isEmpty(cell)) ?? cells[0]!,
       direction: this.state.game.words[index]!.direction,
@@ -157,7 +184,7 @@ export class GameSession {
       { length: total - 1 },
       (_, i) => (this.activeWord + step * (i + 1) + total) % total,
     );
-    const unfinished = others.find((i) => this.wordCells[i]!.some((cell) => this.isEmpty(cell)));
+    const unfinished = others.find((i) => this.hasGaps(i));
     this.goToWord(unfinished ?? others[0]!);
   }
 
@@ -188,26 +215,28 @@ export class GameSession {
     return this.state.letters[cell] === EMPTY;
   }
 
+  /** Writes a letter and moves along the word, but never out of it: that is up to the player. */
   type(letter: string): void {
     if (this.isOver) return;
     const { cell } = this.state;
+    const isCorrection = !this.isEmpty(cell);
     this.write(cell, letter);
+    this.justSelected = undefined;
 
     const cells = this.wordCells[this.activeWord]!;
     const position = cells.indexOf(cell);
-    const following = [...cells.slice(position + 1), ...cells.slice(0, position)];
-    const nextEmpty = following.find((other) => this.isEmpty(other));
-    if (nextEmpty !== undefined) {
-      this.set({ cell: nextEmpty });
-      return;
-    }
-    // The word is full, so there may be something to print: no need to wait.
-    void this.flush();
-    if (!this.isFull()) this.stepWord(1);
+    const following = cells.slice(position + 1);
+    const next = isCorrection
+      ? following[0]
+      : [...following, ...cells.slice(0, position)].find((other) => this.isEmpty(other));
+    if (next !== undefined) this.set({ cell: next });
+    // Once the word is full there may be something to print: no need to wait.
+    if (!this.hasGaps(this.activeWord)) void this.flush();
   }
 
   erase(): void {
     if (this.isOver) return;
+    this.justSelected = undefined;
     const { cell } = this.state;
     if (!this.locked.has(cell) && !this.isEmpty(cell)) {
       this.write(cell, EMPTY);
