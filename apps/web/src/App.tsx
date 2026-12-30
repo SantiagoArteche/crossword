@@ -7,6 +7,7 @@ import { LocaleProvider } from './i18n/LocaleProvider';
 import { AuthPage } from './pages/auth/AuthPage';
 import { GamePage } from './pages/game/GamePage';
 import { HomePage } from './pages/home/HomePage';
+import { StatsPage } from './pages/stats/StatsPage';
 import { RequireSession } from './session/RequireSession';
 
 export function App() {
@@ -22,6 +23,7 @@ export function App() {
               <Route element={<Layout />}>
                 <Route index element={<HomePage />} />
                 <Route path="/games/:id" element={<GamePage />} />
+                <Route path="/progress" element={<StatsPage />} />
               </Route>
             </Route>
             <Route path="*" element={<Navigate to="/" replace />} />
