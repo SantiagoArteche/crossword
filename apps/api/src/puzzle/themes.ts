@@ -16,6 +16,7 @@ export const MAIN_THEME_IDS = [
 export const SPECIAL_THEME_IDS = [
   'martin-cirio',
   'vampire-diaries',
+  'harry-potter',
 ] as const satisfies readonly SpecialThemeId[];
 
 export const THEME_IDS: readonly ThemeId[] = [...MAIN_THEME_IDS, ...SPECIAL_THEME_IDS];
