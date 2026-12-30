@@ -20,7 +20,7 @@ export type MainThemeId =
   | 'technology';
 
 /** Themes for fans: they only show up when the player picks them. */
-export type SpecialThemeId = 'martin-cirio' | 'vampire-diaries' | 'harry-potter';
+export type SpecialThemeId = 'martin-cirio' | 'vampire-diaries' | 'harry-potter' | 'football';
 
 export type ThemeId = MainThemeId | SpecialThemeId;
 
