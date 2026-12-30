@@ -9,5 +9,5 @@ it('formats durations', () => {
 
 it('writes days without shifting them to another timezone', () => {
   expect(formatDay('2026-03-01', 'es')).toBe('domingo, 1 de marzo');
-  expect(formatDay('2026-03-01', 'en')).toBe('Sunday 1 March');
+  expect(formatDay('2026-03-01', 'en')).toBe('Sunday, March 1');
 });
