@@ -24,12 +24,7 @@ export function Layout() {
         <div className={styles.locale}>
           <LocaleSwitch />
         </div>
-        <button
-          type="button"
-          className={styles.logout}
-          disabled={logout.isPending}
-          onClick={() => logout.mutate()}
-        >
+        <button type="button" className={styles.logout} onClick={logout}>
           {t.nav.logout}
         </button>
       </header>
