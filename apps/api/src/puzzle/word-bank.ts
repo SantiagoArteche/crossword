@@ -5,6 +5,7 @@ import enFood from './words/en/food.js';
 import enGeography from './words/en/geography.js';
 import enHistory from './words/en/history.js';
 import enLiterature from './words/en/literature.js';
+import enMartinCirio from './words/en/martin-cirio.js';
 import enMusic from './words/en/music.js';
 import enScience from './words/en/science.js';
 import enSports from './words/en/sports.js';
@@ -15,6 +16,7 @@ import esFood from './words/es/food.js';
 import esGeography from './words/es/geography.js';
 import esHistory from './words/es/history.js';
 import esLiterature from './words/es/literature.js';
+import esMartinCirio from './words/es/martin-cirio.js';
 import esMusic from './words/es/music.js';
 import esScience from './words/es/science.js';
 import esSports from './words/es/sports.js';
@@ -54,6 +56,7 @@ export const WORD_BANK: Record<Locale, readonly BankWord[]> = {
     literature: esLiterature,
     food: esFood,
     technology: esTechnology,
+    'martin-cirio': esMartinCirio,
   }),
   en: parse({
     music: enMusic,
@@ -66,6 +69,7 @@ export const WORD_BANK: Record<Locale, readonly BankWord[]> = {
     literature: enLiterature,
     food: enFood,
     technology: enTechnology,
+    'martin-cirio': enMartinCirio,
   }),
 };
 
