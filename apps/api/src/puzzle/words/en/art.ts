@@ -10,13 +10,13 @@ FRAME|1|Border around a picture|To set up an innocent person
 STATUE|1|The one of Liberty is in New York|Pygmalion fell in love with one
 DAVID|1|Michelangelo's marble man|Florentine giant who beat a giant
 DRAWING|1|Picture made with a pencil|Escher made impossible ones
-COLOR|1|Red, blue or green|It has hue, saturation and value
+COLOUR|1|Red, blue or green|It has hue, saturation and value
 BLUE|1|Colour of the sky|Yves Klein patented his own
 RED|1|Colour of blood|Crimson or scarlet
 YELLOW|1|Colour of sunflowers|Van Gogh's favourite in Arles
 GREEN|1|Blue and yellow mixed|Emerald or olive
 PENCIL|1|Tool for sketching|HB or 2B item
-THEATER|1|Place to see a play|The Globe was Shakespeare's
+THEATRE|1|Place to see a play|The Globe was Shakespeare's
 DANCE|1|Art of movement|Martha Graham's field
 BALLET|1|Swan Lake, for example|Its dancers wear tutus and go on pointe
 PHOTO|1|Picture taken with a camera|Cartier-Bresson's product
