@@ -51,6 +51,8 @@ interface Layout {
 }
 
 const MAX_ATTEMPTS = 40;
+/** Many themes on a small grid may need more luck to fit at all. */
+const LAST_ATTEMPT = 2000;
 /** The most interlocked of this many complete layouts wins. */
 const GOOD_LAYOUTS = 3;
 const SAMPLE_SIZE = 10;
@@ -64,7 +66,7 @@ export function generatePuzzle(options: GenerateOptions): Puzzle {
 
   let best: Layout | undefined;
   let complete = 0;
-  for (let i = 0; i < MAX_ATTEMPTS && complete < GOOD_LAYOUTS; i++) {
+  for (let i = 0; i < (best ? MAX_ATTEMPTS : LAST_ATTEMPT) && complete < GOOD_LAYOUTS; i++) {
     const layout = new LayoutBuilder(config, rng, candidates, avoid).build(themes, target);
     if (new Set(layout.words.map((word) => word.theme)).size < themes.length) continue;
     if (layout.words.length === target) complete++;
