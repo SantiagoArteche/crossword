@@ -1,0 +1,28 @@
+.calendar {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(7, 1fr);
+  width: min(100%, 25rem);
+  aspect-ratio: 12 / 7;
+}
+
+.calendar li {
+  margin: -0.5px;
+  border: 1px solid var(--key);
+  background: var(--paper);
+}
+
+.calendar li[data-played='true'] {
+  background: var(--key);
+}
+
+.calendar li[data-today='true'] {
+  z-index: 1;
+  outline: 3px solid #ff6fae;
+  outline-offset: -1px;
+}
+
+.calendar li:hover {
+  z-index: 1;
+  outline: 3px solid var(--key);
+}
