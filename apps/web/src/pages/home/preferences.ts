@@ -1,6 +1,6 @@
 import type { LevelId, ThemeId } from '@tintas/contracts';
 import { useEffect, useState } from 'react';
-import { THEME_IDS } from '../../inks/inks';
+import { MAIN_THEME_IDS, THEME_IDS } from '../../inks/inks';
 
 export const LEVEL_IDS: LevelId[] = ['easy', 'normal', 'hard', 'hardcore'];
 
@@ -10,7 +10,9 @@ interface Preferences {
 }
 
 const STORAGE_KEY = 'tintas:preferences';
-const DEFAULTS: Preferences = { themes: THEME_IDS, level: 'easy' };
+const DEFAULTS: Preferences = { themes: MAIN_THEME_IDS, level: 'easy' };
+
+const isMain = (theme: ThemeId) => (MAIN_THEME_IDS as ThemeId[]).includes(theme);
 
 function stored(): Preferences {
   try {
@@ -25,7 +27,7 @@ function stored(): Preferences {
   }
 }
 
-/** The last mix and level the player chose. It starts on the main mode: every theme at once. */
+/** The last mix and level the player chose. It starts on the main mode: every main theme at once. */
 export function usePreferences() {
   const [preferences, setPreferences] = useState(stored);
 
@@ -40,7 +42,13 @@ export function usePreferences() {
   return {
     ...preferences,
     setLevel: (level: LevelId) => setPreferences((current) => ({ ...current, level })),
-    setThemes: (themes: ThemeId[]) => setPreferences((current) => ({ ...current, themes })),
+    /** Adds every main theme and leaves the special ones as they are. */
+    selectAll: () =>
+      setPreferences((current) => ({
+        ...current,
+        themes: THEME_IDS.filter((id) => isMain(id) || current.themes.includes(id)),
+      })),
+    selectNone: () => setPreferences((current) => ({ ...current, themes: [] })),
     toggleTheme: (theme: ThemeId) =>
       setPreferences((current) => ({
         ...current,
