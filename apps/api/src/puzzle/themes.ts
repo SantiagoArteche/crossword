@@ -1,6 +1,6 @@
-import type { ThemeId } from '@tintas/contracts';
+import type { MainThemeId, SpecialThemeId, ThemeId } from '@tintas/contracts';
 
-export const THEME_IDS = [
+export const MAIN_THEME_IDS = [
   'music',
   'history',
   'geography',
@@ -11,4 +11,8 @@ export const THEME_IDS = [
   'literature',
   'food',
   'technology',
-] as const satisfies readonly ThemeId[];
+] as const satisfies readonly MainThemeId[];
+
+export const SPECIAL_THEME_IDS = ['martin-cirio'] as const satisfies readonly SpecialThemeId[];
+
+export const THEME_IDS: readonly ThemeId[] = [...MAIN_THEME_IDS, ...SPECIAL_THEME_IDS];

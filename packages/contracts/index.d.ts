@@ -6,7 +6,8 @@ export interface HealthResponse {
 
 export type Locale = 'es' | 'en';
 
-export type ThemeId =
+/** The themes of the main mix and of the crossword of the day. */
+export type MainThemeId =
   | 'music'
   | 'history'
   | 'geography'
@@ -17,6 +18,11 @@ export type ThemeId =
   | 'literature'
   | 'food'
   | 'technology';
+
+/** Themes for fans: they only show up when the player picks them. */
+export type SpecialThemeId = 'martin-cirio';
+
+export type ThemeId = MainThemeId | SpecialThemeId;
 
 export type LevelId = 'easy' | 'normal' | 'hard' | 'hardcore';
 

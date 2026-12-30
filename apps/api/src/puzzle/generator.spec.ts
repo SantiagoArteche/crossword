@@ -10,6 +10,18 @@ describe('generatePuzzle', () => {
     expect(generatePuzzle(options)).not.toEqual(generatePuzzle({ ...options, seed: 'b' }));
   });
 
+  it('always fits every theme at once in the smallest grid', () => {
+    for (let i = 0; i < 20; i++) {
+      const puzzle = generatePuzzle({
+        locale: 'es',
+        themes: THEME_IDS,
+        level: 'easy',
+        seed: `${i}`,
+      });
+      expect(new Set(puzzle.words.map((word) => word.theme)).size).toBe(THEME_IDS.length);
+    }
+  });
+
   it('prefers words that were not seen recently', () => {
     const options = { locale: 'es', themes: ['music'], level: 'easy' } as const;
     const seen = new Set(generatePuzzle({ ...options, seed: 'a' }).words.map((w) => w.answer));

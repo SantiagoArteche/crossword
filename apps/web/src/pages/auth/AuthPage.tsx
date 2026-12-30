@@ -4,6 +4,7 @@ import { Link, Navigate, useLocation } from 'react-router';
 import type { ThemeId } from '@tintas/contracts';
 import { errorCode } from '../../api/client';
 import { meQuery } from '../../api/queries';
+import { THEME_CROSSWORD } from '../../components/crossword/theme-crossword';
 import { ThemePicker } from '../../components/crossword/ThemePicker';
 import { LocaleSwitch } from '../../components/LocaleSwitch';
 import { Wordmark } from '../../components/Wordmark';
@@ -55,6 +56,7 @@ export function AuthPage({ mode }: { mode: Credentials['mode'] }) {
         </div>
         <div className={styles.sample}>
           <ThemePicker
+            crossword={THEME_CROSSWORD}
             selected={sample}
             onToggle={(theme) =>
               setSample((current) =>

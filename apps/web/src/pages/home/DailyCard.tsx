@@ -5,7 +5,7 @@ import { api, errorCode } from '../../api/client';
 import { gamesQuery } from '../../api/queries';
 import { formatClock } from '../../i18n/format';
 import { useLocale } from '../../i18n/locale';
-import { INKS, THEME_IDS } from '../../inks/inks';
+import { INKS, MAIN_THEME_IDS } from '../../inks/inks';
 import styles from './DailyCard.module.css';
 
 export function DailyCard({ level }: { level: LevelId }) {
@@ -29,7 +29,7 @@ export function DailyCard({ level }: { level: LevelId }) {
   return (
     <section className={styles.daily}>
       <div className={styles.inks} aria-hidden="true">
-        {THEME_IDS.map((theme) => (
+        {MAIN_THEME_IDS.map((theme) => (
           <span key={theme} style={{ background: INKS[theme] }} />
         ))}
       </div>

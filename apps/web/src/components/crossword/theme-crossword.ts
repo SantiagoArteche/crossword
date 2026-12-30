@@ -14,8 +14,14 @@ const word = (
   direction: Direction,
 ): ThemeWord => ({ theme, answer, row, col, direction, length: answer.length });
 
-/** The names of the themes laid out as a crossword of their own. */
-export const THEME_CROSSWORD: Record<Locale, { rows: number; cols: number; words: ThemeWord[] }> = {
+export interface ThemeCrossword {
+  rows: number;
+  cols: number;
+  words: ThemeWord[];
+}
+
+/** The names of the main themes laid out as a crossword of their own. */
+export const THEME_CROSSWORD: Record<Locale, ThemeCrossword> = {
   es: {
     rows: 10,
     cols: 12,
@@ -48,4 +54,10 @@ export const THEME_CROSSWORD: Record<Locale, { rows: number; cols: number; words
       word('geography', 'GEOGRAPHY', 9, 3, 'across'),
     ],
   },
+};
+
+/** The special themes have a crossword apart, since they stay out of the main mix. */
+export const SPECIAL_CROSSWORD: Record<Locale, ThemeCrossword> = {
+  es: { rows: 1, cols: 5, words: [word('martin-cirio', 'CIRIO', 0, 0, 'across')] },
+  en: { rows: 1, cols: 5, words: [word('martin-cirio', 'CIRIO', 0, 0, 'across')] },
 };

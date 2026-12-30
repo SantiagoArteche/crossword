@@ -1,10 +1,11 @@
 import { useMutation } from '@tanstack/react-query';
 import { useNavigate } from 'react-router';
 import { api, errorCode } from '../../api/client';
+import { SPECIAL_CROSSWORD, THEME_CROSSWORD } from '../../components/crossword/theme-crossword';
 import { ThemePicker } from '../../components/crossword/ThemePicker';
 import { describeMix } from '../../i18n/describe-mix';
 import { useLocale } from '../../i18n/locale';
-import { THEME_IDS } from '../../inks/inks';
+import { MAIN_THEME_IDS, SPECIAL_THEME_IDS } from '../../inks/inks';
 import { DailyCard } from './DailyCard';
 import styles from './HomePage.module.css';
 import { LevelPicker } from './LevelPicker';
@@ -15,7 +16,8 @@ import { UnfinishedGames } from './UnfinishedGames';
 export function HomePage() {
   const { locale, t } = useLocale();
   const navigate = useNavigate();
-  const { themes, level, setThemes, toggleTheme, setLevel } = usePreferences();
+  const { themes, level, selectAll, selectNone, toggleTheme, setLevel } = usePreferences();
+  const [main, special] = [THEME_CROSSWORD[locale], SPECIAL_CROSSWORD[locale]];
   const create = useMutation({
     mutationFn: () => api.createGame({ locale, themes, level }),
     onSuccess: (game) => navigate(`/games/${game.id}`),
@@ -33,8 +35,8 @@ export function HomePage() {
             <button
               type="button"
               className="button"
-              disabled={themes.length === THEME_IDS.length}
-              onClick={() => setThemes(THEME_IDS)}
+              disabled={MAIN_THEME_IDS.every((theme) => themes.includes(theme))}
+              onClick={selectAll}
             >
               {t.common.all}
             </button>
@@ -42,13 +44,23 @@ export function HomePage() {
               type="button"
               className="button"
               disabled={themes.length === 0}
-              onClick={() => setThemes([])}
+              onClick={selectNone}
             >
               {t.common.none}
             </button>
           </div>
         </div>
-        <ThemePicker selected={themes} onToggle={toggleTheme} />
+        <ThemePicker crossword={THEME_CROSSWORD} selected={themes} onToggle={toggleTheme} />
+        <div className={styles.special}>
+          <div>
+            <h2>{t.home.special}</h2>
+            <p>{t.home.specialDetail}</p>
+            <p>{SPECIAL_THEME_IDS.map((theme) => t.themes[theme]).join(' · ')}</p>
+          </div>
+          <div style={{ width: `${(100 * special.cols) / main.cols}%` }}>
+            <ThemePicker crossword={SPECIAL_CROSSWORD} selected={themes} onToggle={toggleTheme} />
+          </div>
+        </div>
       </section>
 
       <div className={styles.side}>
