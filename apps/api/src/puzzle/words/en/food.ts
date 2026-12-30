@@ -3,7 +3,7 @@ export default `
 PIZZA|1|Round dough with tomato and cheese|UNESCO honours the Neapolitan art of making it
 PASTA|1|Spaghetti or ravioli|It should be al dente
 BREAD|1|Baker's product|Baguette, pita or focaccia
-CHEESE|1|Mouse's favourite food|What to say for a photo
+CHEESE|1|A cartoon mouse's favourite food|What to say for a photo
 EGG|1|A hen lays it|Benedict's breakfast
 RICE|1|Grain in sushi and paella|Basmati or jasmine
 SOUP|1|Hot food eaten with a spoon|Gazpacho is a cold one
@@ -30,12 +30,12 @@ CEVICHE|2|Peruvian fish cured in lime|It leaves tiger's milk behind
 GUACAMOLE|2|Mexican avocado dip|It is mashed in a molcajete
 FONDUE|2|Swiss melted cheese|It is shared with long forks
 CROISSANT|2|Crescent-shaped French pastry|It takes many layers of dough and butter
-LASAGNA|2|Layered pasta dish|Garfield's favourite
+LASAGNE|2|Layered pasta dish|Garfield's favourite
 RISOTTO|2|Creamy Italian rice|Saffron colours the Milanese one
 TIRAMISU|2|Italian coffee dessert|Pick me up, in Italian
 PESTO|2|Green basil sauce|Genoese mix with pine nuts
 CURRY|2|Spicy Indian dish|Thai ones are red, green or yellow
-HUMMUS|2|Chickpea dip|It is made with tahini
+HUMMUS|2|Chickpea dip|Its name is simply the Arabic for chickpeas
 FALAFEL|2|Fried chickpea ball|Pita filler from the Middle East
 KEBAB|2|Meat on a skewer|Doner or shish
 CINNAMON|2|Spice in apple pie|Bark from Sri Lanka
@@ -47,9 +47,9 @@ LEMON|2|Sour yellow fruit|What life gives you to make a drink
 AVOCADO|2|Fruit in guacamole|Hass, for example
 CHEF|2|Head of the kitchen|Wearer of a toque
 TAPAS|2|Small Spanish dishes|Bar bites in Seville
-BAGEL|2|Ring-shaped bread from New York|Lox lies on it
-BACON|2|Breakfast strips|Francis, or a pork product
-WAFFLE|2|Breakfast food with a grid pattern|To be indecisive
+BAGEL|2|Ring-shaped bread popular in New York|Lox lies on it
+BACON|2|Breakfast rashers|Francis, or a pork product
+WAFFLE|2|Breakfast food with a grid pattern|To talk on and on without saying much
 VANILLA|2|Common ice cream flavour|Orchid that came to mean plain
 PICKLE|2|Cucumber in vinegar|Difficult situation
 MUSTARD|2|Yellow hot dog sauce|Dijon's pride
@@ -58,11 +58,11 @@ KIMCHI|3|Korean fermented cabbage|Side dish at nearly every meal in Seoul
 RAMEN|3|Japanese noodle soup|Tonkotsu, shoyu or miso
 WASABI|3|Hot green paste|It is usually dyed horseradish
 UMAMI|3|Fifth taste|Ikeda identified it in 1908
-SOY|3|Bean used for tofu|Dark sauce or bean
+SOY|3|Dark, salty sauce served with sushi|Bean behind tofu and miso
 TOFU|3|Bean curd|Block that absorbs any flavour
 SAFFRON|3|World's most expensive spice|Threads from a crocus
 TURMERIC|3|Yellow root used in Indian cooking|Rhizome that stains your fingers
-CUMIN|3|Seed used in chili and falafel|Comino, in Spanish
+CUMIN|3|Seed used in chilli con carne and falafel|Spice named with mint and dill in Matthew's Gospel
 ROQUEFORT|3|French blue cheese|Sheep's milk aged in caves
 PARMESAN|3|Hard Italian cheese for grating|Reggiano, for one
 BRIE|3|Soft French cheese|Camembert's cousin
