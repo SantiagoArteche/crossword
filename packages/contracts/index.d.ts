@@ -47,6 +47,8 @@ export type ErrorCode =
   | 'INVALID_CREDENTIALS'
   | 'EMAIL_TAKEN'
   | 'NOT_FOUND'
+  | 'NO_HINTS_LEFT'
+  | 'NO_CHECKS_LEFT'
   | 'TOO_MANY_REQUESTS'
   | 'INTERNAL';
 
@@ -75,4 +77,96 @@ export interface RegisterRequest extends LoginRequest {
 
 export interface UpdateUserRequest {
   timezone: string;
+}
+
+export interface GameWord {
+  /** Classic crossword number, shared by the across and down words that start on a cell. */
+  number: number;
+  direction: Direction;
+  row: number;
+  col: number;
+  length: number;
+  clue: string;
+  /** `null` while the level keeps it hidden. */
+  theme: ThemeId | null;
+  /** Confirmed as right, as far as the level lets the player know. */
+  solved: boolean;
+}
+
+export interface Game {
+  id: string;
+  locale: Locale;
+  level: LevelRules;
+  themes: ThemeId[];
+  /** Local date (`YYYY-MM-DD`) when this is a crossword of the day. */
+  dailyDate: string | null;
+  rows: number;
+  cols: number;
+  words: GameWord[];
+  /** One character per cell, row by row. Empty cells and cells outside any word are `.`. */
+  letters: string;
+  /** Indexes in `letters` that cannot change: given, revealed or part of a solved word. */
+  locked: number[];
+  /** `null` means unlimited. */
+  hintsLeft: number | null;
+  /** `null` means unlimited. */
+  checksLeft: number | null;
+  elapsedSeconds: number;
+  completedAt: string | null;
+}
+
+export interface GameSummary {
+  id: string;
+  locale: Locale;
+  level: LevelId;
+  themes: ThemeId[];
+  dailyDate: string | null;
+  /** Share of cells with a letter, from 0 to 1. */
+  progress: number;
+  elapsedSeconds: number;
+  completedAt: string | null;
+}
+
+export interface DailyGameRequest {
+  locale: Locale;
+  level: LevelId;
+}
+
+export interface CreateGameRequest extends DailyGameRequest {
+  /** One or more themes, without repeats. */
+  themes: ThemeId[];
+}
+
+/** What the player has on the grid. Every action sends it, so nothing typed is ever lost. */
+export interface SaveGameRequest {
+  letters: string;
+  elapsedSeconds: number;
+}
+
+export interface HintRequest extends SaveGameRequest {
+  /** Index in `letters` of the cell to reveal. */
+  cell: number;
+}
+
+export interface CheckResponse {
+  game: Game;
+  /** Cells whose letter is wrong. */
+  wrong: number[];
+}
+
+export interface Stats {
+  /** Today in the player's timezone (`YYYY-MM-DD`). */
+  today: string;
+  /** Days in a row, counting today or up to yesterday if today has no moves yet. */
+  currentStreak: number;
+  bestStreak: number;
+  /** Every day of the last 12 weeks with at least one move, oldest first. */
+  recentDays: string[];
+  solved: number;
+  solvedWithoutHelp: number;
+  dailiesSolved: number;
+  totalSeconds: number;
+  levels: { level: LevelId; solved: number; bestSeconds: number | null }[];
+  /** Words solved per theme. */
+  themes: { theme: ThemeId; words: number }[];
 }
