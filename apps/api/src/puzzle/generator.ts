@@ -197,18 +197,24 @@ class LayoutBuilder {
     );
   }
 
-  private *placementsFor(answer: string): Generator<Placement> {
+  /** Every way to cross a placed word without leaving the grid. */
+  private placementsFor(answer: string): Placement[] {
+    const placements: Placement[] = [];
     for (let i = 0; i < answer.length; i++) {
       for (const cell of this.cellsByLetter.get(answer[i]!) ?? []) {
         const existing = this.directions[cell];
         if (existing === 'both') continue;
         const row = Math.floor(cell / this.cols);
         const col = cell % this.cols;
-        yield existing === 'across'
-          ? { row: row - i, col, direction: 'down' }
-          : { row, col: col - i, direction: 'across' };
+        const down = existing === 'across';
+        const start = (down ? row : col) - i;
+        if (start < 0 || start + answer.length > (down ? this.rows : this.cols)) continue;
+        placements.push(
+          down ? { row: start, col, direction: 'down' } : { row, col: start, direction: 'across' },
+        );
       }
     }
+    return placements;
   }
 
   /** Number of crossings of a placement, or 0 when it is not valid. */
@@ -216,7 +222,6 @@ class LayoutBuilder {
     const [dr, dc] = step(direction);
     const endRow = row + dr * (answer.length - 1);
     const endCol = col + dc * (answer.length - 1);
-    if (row < 0 || col < 0 || endRow >= this.rows || endCol >= this.cols) return 0;
     if (this.letterAt(row - dr, col - dc) || this.letterAt(endRow + dr, endCol + dc)) return 0;
 
     let crossings = 0;
