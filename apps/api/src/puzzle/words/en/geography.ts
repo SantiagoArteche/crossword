@@ -11,12 +11,12 @@ CUBA|1|Island with Havana as its capital|Largest of the Antilles
 PARIS|1|City of the Eiffel Tower|The Seine runs through it
 LONDON|1|City of Big Ben|Greenwich is one of its boroughs
 SPAIN|1|Country of Madrid and Seville|It shares a peninsula with Portugal
-ANDES|1|South America's mountain range|Aconcagua is its top
+ANDES|1|South America's mountain range|Aconcagua is their highest peak
 NILE|1|River of Egypt|A Blue one and a White one form it
 AMAZON|1|Largest river by volume|Orellana sailed down it in 1542
-ISLAND|1|Land surrounded by water|Greenland is the largest
+ISLAND|1|It has water on all sides|Greenland is the largest
 CHINA|1|Country of the Great Wall|It borders fourteen nations
-JAPAN|1|Country of Mount Fuji|Honshu is its main part
+JAPAN|1|Country of Mount Fuji|Honshu is its main island
 INDIA|1|Country of the Taj Mahal|World's most populous since 2023
 RUSSIA|1|Largest country in the world|It spans eleven time zones
 CANADA|1|Country with a maple leaf flag|It has the longest coastline
@@ -35,7 +35,7 @@ CAIRO|2|Capital of Egypt|The Victorious, in Arabic
 TOKYO|2|Capital of Japan|Formerly Edo
 SEOUL|2|Capital of South Korea|It stands on the Han River
 DELTA|2|Fan-shaped river mouth|The Okavango has an inland one
-GULF|2|Large inlet of the sea|Mexico has one
+GULF|2|Large inlet of the sea|The Persian one lies between Iran and Arabia
 LAKE|2|Superior or Titicaca|Baikal is the deepest
 CAPE|2|Land that juts into the sea|Horn or Good Hope
 DANUBE|2|River through Vienna and Budapest|It empties into the Black Sea
@@ -46,12 +46,12 @@ KENYA|2|Country with Nairobi as its capital|Home of the Masai Mara
 NEPAL|2|Country of Kathmandu|Its flag is not a rectangle
 GREECE|2|Country of Crete and Santorini|Officially the Hellenic Republic
 ICELAND|2|Country of Reykjavik|It straddles the Mid-Atlantic Ridge
-SYDNEY|2|Australian city with a sail-like opera house|Largest city down under
+SYDNEY|2|Australian city with a sail-like opera house|Its Harbour Bridge is nicknamed the Coathanger
 MALTA|2|Island nation south of Sicily|Valletta is its capital
 TEXAS|2|The Lone Star State|Its capital is Austin
 VENICE|2|Italian city of canals|La Serenissima
 HAWAII|2|State of Honolulu|Mauna Kea rises there
-SCOTLAND|2|Land of Loch Ness|Ben Nevis is its highest point
+SCOTLAND|2|Country of Loch Ness|Ben Nevis is its highest point
 ISTHMUS|3|Narrow strip joining two lands|Panama is on one
 FJORD|3|Glacial valley flooded by the sea|Geiranger, for one
 ATOLL|3|Ring-shaped coral island|Bikini, for example
@@ -65,8 +65,8 @@ LAOS|3|Asian country of Vientiane|Southeast Asia's only landlocked nation
 TOGO|3|African country of Lome|Sliver between Ghana and Benin
 CHAD|3|African country named after a lake|N'Djamena is its capital
 GABON|3|African country of Libreville|Oil-rich nation on the equator
-ACCRA|3|Capital of Ghana|City on the Gulf of Guinea
-RABAT|3|Capital of Morocco|Not Casablanca, nor Marrakesh
+ACCRA|3|Capital of Ghana|African capital west of Lome, on the Gulf of Guinea
+RABAT|3|Capital of Morocco|City of the Hassan Tower, not Casablanca or Marrakesh
 CANBERRA|3|Capital of Australia|Compromise between Sydney and Melbourne
 OTTAWA|3|Capital of Canada|It is in Ontario, but it is not Toronto
 HANOI|3|Capital of Vietnam|City on the Red River
