@@ -40,3 +40,39 @@ export interface LevelRules {
   /** Whether each clue shows the theme it belongs to. */
   showsThemes: boolean;
 }
+
+export type ErrorCode =
+  | 'INVALID_INPUT'
+  | 'UNAUTHENTICATED'
+  | 'INVALID_CREDENTIALS'
+  | 'EMAIL_TAKEN'
+  | 'NOT_FOUND'
+  | 'TOO_MANY_REQUESTS'
+  | 'INTERNAL';
+
+/** Body of every non-2xx response. The client turns the code into a message. */
+export interface ApiError {
+  code: ErrorCode;
+}
+
+export interface User {
+  id: string;
+  email: string;
+  username: string;
+  timezone: string;
+}
+
+export interface LoginRequest {
+  email: string;
+  password: string;
+  /** IANA name. It decides when a new day starts for the player's streak. */
+  timezone: string;
+}
+
+export interface RegisterRequest extends LoginRequest {
+  username: string;
+}
+
+export interface UpdateUserRequest {
+  timezone: string;
+}
