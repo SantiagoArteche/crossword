@@ -1,0 +1,52 @@
+import type { ThemeId } from '@tintas/contracts';
+
+export const INKS: Record<ThemeId, string> = {
+  music: '#ff6fae',
+  history: '#e5a93c',
+  geography: '#45bdf5',
+  sports: '#ff7a45',
+  science: '#3fd0a0',
+  art: '#ffdd33',
+  film: '#b08cff',
+  literature: '#cdb79b',
+  food: '#b5db3c',
+  technology: '#a3b4cc',
+};
+
+export const THEME_IDS = Object.keys(INKS) as ThemeId[];
+
+export const KEY = '#14143a';
+export const PAPER = '#ffffff';
+
+type Rgb = [number, number, number];
+
+const toRgb = (hex: string): Rgb => {
+  const value = parseInt(hex.slice(1), 16);
+  return [value >> 16, (value >> 8) & 255, value & 255];
+};
+
+/** What one ink looks like printed over another (`mix-blend-mode: multiply`). */
+export function overprint(a: string, b: string): string {
+  const other = toRgb(b);
+  const mixed = toRgb(a).map((channel, i) => Math.round((channel * other[i]!) / 255));
+  return `#${mixed.map((channel) => channel.toString(16).padStart(2, '0')).join('')}`;
+}
+
+function luminance(hex: string): number {
+  const [r, g, b] = toRgb(hex).map((channel) => {
+    const value = channel / 255;
+    return value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4;
+  }) as Rgb;
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+
+export function contrast(a: string, b: string): number {
+  const [light, dark] = [luminance(a), luminance(b)].sort((x, y) => y - x) as [number, number];
+  return (light + 0.05) / (dark + 0.05);
+}
+
+/** The most readable letter colour over the inks printed on a cell. */
+export function letterColor(inks: readonly string[]): string {
+  const background = inks.reduce(overprint, PAPER);
+  return contrast(background, KEY) >= contrast(background, PAPER) ? KEY : PAPER;
+}
