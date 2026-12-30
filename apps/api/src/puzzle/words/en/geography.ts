@@ -5,7 +5,7 @@ AFRICA|1|Continent of the Sahara|It has 54 UN member states
 EUROPE|1|Continent of France and Italy|By convention it ends at the Urals
 PERU|1|Country of Machu Picchu|Lima is its capital
 CHILE|1|Long, thin country by the Andes|Easter Island belongs to it
-BRAZIL|1|Largest country in South America|It borders all its neighbours but two
+BRAZIL|1|Largest country in South America|It borders all but two countries of its continent
 MEXICO|1|Country of Cancun|It has 32 federal entities
 CUBA|1|Island with Havana as its capital|Largest of the Antilles
 PARIS|1|City of the Eiffel Tower|The Seine runs through it
@@ -79,13 +79,13 @@ EQUATOR|3|Imaginary line around Earth's middle|Zero degrees latitude
 MERIDIAN|3|Imaginary line from pole to pole|The prime one crosses Greenwich
 ITALY|1|Boot-shaped country|It completely surrounds San Marino
 FRANCE|1|Country of Nice and Marseille|Nicknamed the Hexagon
-GERMANY|1|Country of Munich and Hamburg|It has sixteen federal states and nine neighbours
+GERMANY|1|Country of Munich and Hamburg|It has sixteen federal states and nine neighbors
 PORTUGAL|1|Country of Lisbon and the Algarve|The Azores and Madeira belong to it
-ENGLAND|1|Country of Manchester and Leeds|St George’s Cross is its flag
-WALES|1|Country of Swansea and Snowdonia|A red dragon adorns its flag
+ENGLAND|1|Country of London and Manchester|St. George’s Cross is its flag
+WALES|1|Country of Cardiff|A red dragon adorns its flag
 IRELAND|1|Country of Dublin and Cork|The Emerald Isle
 EGYPT|1|Country of the pyramids at Giza|The Suez Canal runs through it
-TURKEY|1|Country of Istanbul|It shares its name with a Christmas bird
+TURKEY|1|Country of Istanbul|It shares its name with a Thanksgiving bird
 ARGENTINA|1|Country of Buenos Aires|Named after silver and famous for the tango
 AUSTRALIA|1|Country of kangaroos and koalas|Its states include Victoria and Queensland
 SWEDEN|1|Country of Stockholm|Its flag is a yellow cross on blue
@@ -129,21 +129,21 @@ EAST|1|Where the sun rises|The Orient
 WEST|1|Where the sun sets|It was wild in the days of cowboys
 MAP|1|Drawing of a country or city|X marks the spot on one
 COMPASS|1|Instrument that shows where north is|It can also draw circles
-GLOBE|1|Round model of the Earth|Shakespeare’s theatre
+GLOBE|1|Round model of the Earth|Shakespeare’s theater
 FLAG|1|National symbol on a pole|To grow tired
 CAPITAL|1|City where a government usually sits|It can be money or a big letter
 BORDER|1|Line between two countries|Flower bed along the edge of a garden
 RAIN|1|Water falling from the clouds|In a musical, it stays mainly in the plain
 SNOW|1|White flakes that fall in winter|Jon’s surname in Game of Thrones
 WIND|1|Moving air|Beaufort gave it a scale
-STORM|1|Bad weather with thunder and lightning|One in a teacup is a fuss over nothing
+STORM|1|Bad weather with thunder and lightning|X-Men hero who controls the weather
 THUNDER|1|Loud noise after lightning|Thor was its god
-CLOUD|1|White or grey shape in the sky|Cumulus or cirrus
+CLOUD|1|White or gray shape in the sky|Cumulus or cirrus
 ICEBERG|1|It sank the Titanic|Crisp kind of lettuce
-HARBOUR|1|Sheltered place for ships|Sydney has a bridge over one
+HARBOR|1|Sheltered place for ships|Sydney has a bridge over one
 WAVE|1|Surfers ride it|Greeting made with the hand
 LAVA|1|Molten rock from a volcano|While underground, it was magma
-BAY|1|Curved inlet, smaller than a gulf|Leaf that flavours a stew
+BAY|1|Curved inlet, smaller than a gulf|Leaf that flavors a stew
 MIAMI|2|Florida city with a famous South Beach|Little Havana is one of its districts
 ATLAS|2|Book of maps|Moroccan mountains, or a Titan
 NIAGARA|2|Falls between the US and Canada|Blondin crossed its gorge on a tightrope
@@ -154,7 +154,7 @@ BOLIVIA|2|South American country of La Paz|It has a navy but no coast
 COLOMBIA|2|Country of Bogota and Medellin|Only South American nation on both the Pacific and the Caribbean
 URUGUAY|2|Country of Montevideo|It hosted and won the first World Cup
 ECUADOR|2|Country of the Galapagos|Named after an imaginary line
-CROATIA|2|Country of Dubrovnik and Split|Red and white chequers mark its coat of arms
+CROATIA|2|Country of Dubrovnik and Split|Red and white checks mark its coat of arms
 FINLAND|2|Country of Helsinki|Home of saunas and a thousand lakes
 HUNGARY|2|Country of Budapest|It sounds in need of a meal
 UKRAINE|2|Country of Kyiv and Odesa|Its flag suggests blue sky over wheat
@@ -165,7 +165,7 @@ IRAQ|2|Country of Baghdad|Ancient Babylon lay here
 THAILAND|2|Country of Bangkok|Once called Siam
 INDONESIA|2|Country of Bali and Sumatra|Nation of more than ten thousand islands
 MOROCCO|2|Country of Casablanca|Fez is a hat and a city here
-NIGERIA|2|Country of Lagos|Nollywood makes its films
+NIGERIA|2|Country of Lagos|Nollywood makes its movies
 ETHIOPIA|2|Country of Addis Ababa|Its calendar has thirteen months
 CYPRUS|2|Mediterranean island of Nicosia|Aphrodite’s mythical birthplace
 SICILY|2|Island at the toe of Italy|Mount Etna towers over it
@@ -178,12 +178,12 @@ GANGES|2|Sacred river of India|Pilgrims bathe in it at Varanasi
 HIMALAYAS|2|Range that includes Everest|Abode of snow, in Sanskrit
 PYRENEES|2|Mountains between France and Spain|Andorra nestles among them
 ROCKIES|2|Great range of western North America|Banff and Aspen lie in them
-SNOWDON|2|Highest mountain in Wales|A railway climbs to its summit
-BENNEVIS|2|Highest mountain in the UK|Scottish giant near Fort William
+RAINIER|2|Highest mountain in Washington State|Snowy volcano seen from Seattle
+RUSHMORE|2|South Dakota mountain with four presidents|Washington, Jefferson, Roosevelt and Lincoln share it
 VESUVIUS|2|Volcano that buried Pompeii|It looms over Naples
-KRAKATOA|2|Indonesian volcano that exploded in 1883|A film title wrongly placed it east of Java
+KRAKATOA|2|Indonesian volcano that exploded in 1883|A movie title wrongly placed it east of Java
 ATHENS|2|Capital of Greece|City of the Parthenon
-BRUSSELS|2|Capital of Belgium|City whose sprouts are served at Christmas
+BRUSSELS|2|Capital of Belgium|City whose sprouts many kids refuse to eat
 WARSAW|2|Capital of Poland|It gave its name to a Cold War pact
 BUDAPEST|2|Capital of Hungary|Two cities joined across the Danube
 BEIJING|2|Capital of China|Home of the Forbidden City
@@ -193,14 +193,14 @@ FLORENCE|2|Home of Michelangelo’s David|City on the Arno, or nurse Nightingale
 NAPLES|2|Birthplace of pizza|See it and die, they say
 AMSTERDAM|2|Dutch city of canals|Rembrandt’s Night Watch hangs here
 BELFAST|2|Capital of Northern Ireland|The Titanic was built here
-CARDIFF|2|Capital of Wales|The Taff flows through it
-OXFORD|2|City of dreaming spires|Here the Thames is also called the Isis
-BATH|2|English city with a Roman spa|You could wash in this Somerset city
-DOVER|2|Port with white cliffs|Ferries to Calais leave from here
-CORNWALL|2|County at England’s south-western tip|Land’s End is in it, and so are proper pasties
-KENT|2|The Garden of England|Canterbury’s county and Superman’s surname
-DEVON|2|County of Exeter and Plymouth|Dartmoor lies here
-YORKSHIRE|2|Region of Leeds and Sheffield|Its pudding goes with roast beef
+CARDIFF|2|Capital of Wales|Seat of the Welsh parliament
+OXFORD|2|English city with a famous old university|Lace-up shoe, or Cambridge’s rival
+BATH|2|English city with a Roman spa|Jane Austen lived in this city, whose name suggests a good wash
+DOVER|2|Port with white cliffs|Capital of Delaware
+CORNWALL|2|County at England’s southwestern tip|Poldark’s county, where Land’s End is
+KENT|2|English county of Canterbury and Dover|Canterbury’s county and Superman’s surname
+MAINE|2|State at the northeastern tip of the US|Lobster state where Stephen King sets many of his tales
+YORKSHIRE|2|English region that gave its name to a small terrier|Its pudding goes with roast beef
 NEVADA|2|State of Las Vegas|Its name is Spanish for snow-covered
 UTAH|2|State of Salt Lake City|One of the D-Day beaches
 OHIO|2|State of Cleveland|High in the middle and round at both ends
@@ -210,15 +210,15 @@ CANYON|2|Deep, steep-sided valley|The Grand one was carved by the Colorado
 PENINSULA|2|Land almost surrounded by water|Iberia or Korea, say
 STRAIT|2|Narrow channel between two seas|Magellan found one
 GLACIER|2|Slow-moving river of ice|Perito Moreno, in Patagonia
-HURRICANE|2|Violent tropical storm|Fighter plane that flew alongside the Spitfire
+HURRICANE|2|Violent tropical storm|Katrina or Andrew
 TORNADO|2|Spinning funnel of air|It took Dorothy to Oz
-OASIS|2|Place with water and palms in the desert|Britpop band
+OASIS|2|Place with water and palms in the desert|Band that sang Wonderwall
 DUNE|2|Hill of sand|Frank Herbert’s science fiction classic
 MOOR|2|Open upland covered in heather|To tie up a boat
 TROPICS|2|Hot regions on either side of the equator|Cancer and Capricorn mark their limits
 POLE|2|Each end of the Earth’s axis|Citizen of Warsaw
 REEF|2|Coral ridge under the sea|Australia has a Great Barrier one
-ESTUARY|3|Tidal mouth of a river|Accent of south-east England
+ESTUARY|3|Tidal mouth of a river|Chesapeake Bay is the largest one in the US
 TRIBUTARY|3|River that flows into a larger one|The Missouri, to the Mississippi
 MEANDER|3|Bend in a river|To wander without hurry
 OXBOW|3|U-shaped lake left behind by a river|Wooden collar for a yoked beast
@@ -229,23 +229,23 @@ ARCHIPELAGO|3|Group of islands|The Philippines, for example
 SAVANNA|3|African grassland with scattered trees|Where lions stalk zebras
 PLATEAU|3|High flat land|To stop making progress
 GORGE|3|Narrow valley with steep sides|To eat greedily
-FEN|3|Marshland of eastern England|Boggy ground around Ely
-TARN|3|Small mountain lake|Lake District pool
+FEN|3|Low, marshy land|Add way to it and you reach a Boston ballpark
+TARN|3|Small mountain lake|Poe’s House of Usher sinks into one
 LATITUDE|3|Distance from the equator in degrees|Freedom to act as you like
 LONGITUDE|3|Distance east or west of Greenwich|John Harrison’s clocks helped sailors find it
 SOLSTICE|3|Longest or shortest day of the year|Crowds gather at Stonehenge for it
 EQUINOX|3|When day and night last the same|It happens in March and September
-ISOBAR|3|Weather-map line joining points of the same pressure|Packed close to its neighbours, it warns of wind
+ISOBAR|3|Weather-map line joining points of the same pressure|Packed close to its neighbors, it warns of wind
 CONTOUR|3|Map line joining points of the same height|Outline of a shape
 MISTRAL|3|Cold wind of southern France|It blows down the Rhone valley
 SIROCCO|3|Hot wind from the Sahara|It carries African dust to Italy
 ZAMBEZI|3|River of the Victoria Falls|It crosses Mozambique to reach the Indian Ocean
 CONGO|3|River of Kinshasa|Conrad sailed up it before writing Heart of Darkness
 NIGER|3|West African river that passes near Timbuktu|Country of Niamey
-ORINOCO|3|Great river of Venezuela|Enya’s hit, or a Womble
+ORINOCO|3|Great river of Venezuela|Enya sang of its flow
 LOIRE|3|French river famous for its chateaux|Longest river in France
 TIBER|3|River of Rome|Romulus and Remus were set adrift on it
-SEVERN|3|Longest river in Great Britain|The original Iron Bridge spans it
+PLATTE|3|Main river of Nebraska|The Oregon Trail followed it
 MERSEY|3|River of Liverpool|Gerry and the Pacemakers took a ferry across it
 BOSPHORUS|3|Strait that splits Istanbul|It links the Black Sea and the Sea of Marmara
 GIBRALTAR|3|British territory with a famous Rock|Home of Europe’s only wild monkeys
@@ -260,7 +260,7 @@ KALAHARI|3|Desert of Botswana|Home of the San people and of meerkats
 ATACAMA|3|Chile’s extremely dry desert|Astronomers love its clear skies
 PATAGONIA|3|Southern region of Argentina and Chile|Welsh settlers sailed there in 1865
 TASMANIA|3|Australian island state|It has its own devil
-BORNEO|3|Island shared by Malaysia, Indonesia and Brunei|Sumatra’s bigger neighbour, also home to orangutans
+BORNEO|3|Island shared by Malaysia, Indonesia and Brunei|Sumatra’s bigger neighbor, also home to orangutans
 MADAGASCAR|3|Large island off East Africa|Home of the lemurs
 ZANZIBAR|3|Spice island of Tanzania|Freddie Mercury was born here
 ESTONIA|3|Baltic country of Tallinn|Its language is related to Finnish
@@ -276,5 +276,5 @@ BELIZE|3|Central American country where English is official|Formerly British Hon
 MONGOLIA|3|Country of Ulaanbaatar|Genghis Khan’s homeland
 ANDORRA|3|Tiny state between France and Spain|One of its heads of state is a bishop
 MONACO|3|Principality on the Riviera|Its Grand Prix runs through the streets
-FIJI|3|Pacific nation of Suva|Islands mad about rugby sevens
+FIJI|3|Pacific nation of Suva|Cast Away was filmed on one of its islands
 `;
