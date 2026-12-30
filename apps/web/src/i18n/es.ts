@@ -36,6 +36,7 @@ export const es = {
     food: 'Cocina',
     technology: 'Tecnología',
     'martin-cirio': 'Martín Cirio',
+    'vampire-diaries': 'Vampire Diaries y Originals',
   } satisfies Record<ThemeId, string>,
   levels: {
     easy: { name: 'Fácil', rules: 'Trae letras de regalo y las ayudas no tienen límite.' },
