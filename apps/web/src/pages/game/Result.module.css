@@ -1,0 +1,35 @@
+.result {
+  display: grid;
+  grid-template: 'title actions' 'text actions' / 1fr auto;
+  align-items: center;
+  gap: 0.25rem 1rem;
+  padding: 0.875rem 1rem;
+  border: 2px solid var(--key);
+  background: var(--paper);
+}
+
+.result h2 {
+  font-size: 1.5rem;
+  outline: 0;
+}
+
+.actions {
+  grid-area: actions;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+@media (max-width: 40rem) {
+  .result {
+    grid-template: 'title' 'text' 'actions' / 1fr;
+  }
+
+  .actions {
+    margin-top: 0.5rem;
+  }
+
+  .actions a {
+    flex: 1;
+  }
+}
