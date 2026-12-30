@@ -60,18 +60,20 @@ export const THEME_CROSSWORD: Record<Locale, ThemeCrossword> = {
 export const SPECIAL_CROSSWORD: Record<Locale, ThemeCrossword> = {
   es: {
     rows: 5,
-    cols: 8,
+    cols: 9,
     words: [
       word('martin-cirio', 'CIRIO', 0, 4, 'down'),
       word('vampire-diaries', 'VAMPIROS', 1, 0, 'across'),
+      word('harry-potter', 'POTTER', 4, 3, 'across'),
     ],
   },
   en: {
     rows: 5,
-    cols: 8,
+    cols: 9,
     words: [
       word('martin-cirio', 'CIRIO', 0, 4, 'down'),
       word('vampire-diaries', 'VAMPIRES', 1, 0, 'across'),
+      word('harry-potter', 'POTTER', 4, 3, 'across'),
     ],
   },
 };

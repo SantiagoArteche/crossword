@@ -31,6 +31,7 @@ export const en: Messages = {
     technology: 'Technology',
     'martin-cirio': 'Martín Cirio',
     'vampire-diaries': 'Vampire Diaries & Originals',
+    'harry-potter': 'Harry Potter',
   },
   levels: {
     easy: { name: 'Easy', rules: 'Some letters are given and hints are unlimited.' },

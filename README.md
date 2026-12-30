@@ -3,7 +3,7 @@
 Themed crosswords in Spanish and English. Every theme is an ink: solve a word and it gets printed, and where two words cross, their colours mix.
 
 - **Ten themes** (music, history, geography, sports, science, art, film, literature, food and technology) that can be mixed in any of their 1023 combinations. The main mode mixes them all.
-- **Special themes** for fans (Martín Cirio, and The Vampire Diaries with The Originals), to play on their own or on top of any mix.
+- **Special themes** for fans (Martín Cirio, The Vampire Diaries with The Originals, and Harry Potter), to play on their own or on top of any mix.
 - **Four levels**: easy, normal, hard and hardcore. They change the size of the grid, the difficulty of the words and clues, and how much help there is.
 - **A crossword of the day** per level and language, the same for everyone.
 - **Accounts** that keep track of days played in a row, best streak, solved crosswords, best times and words per theme.
