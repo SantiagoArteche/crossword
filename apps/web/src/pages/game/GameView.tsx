@@ -39,13 +39,22 @@ export function GameView({ initialGame }: { initialGame: Game }) {
     };
   }, [session, client]);
 
+  const notice = (
+    <p className={styles.notice} role="status">
+      {state.notice && <NoticeText notice={state.notice} />}
+    </p>
+  );
+
   return (
     <div className={styles.game}>
       <Toolbar session={session} state={state} />
 
       <div className={styles.play}>
         {isOver ? (
-          <Result game={game} />
+          <>
+            <Result game={game} />
+            {notice}
+          </>
         ) : (
           <div className={styles.clue} data-testid="active-clue">
             <button type="button" aria-label={t.game.previous} onClick={() => session.stepWord(-1)}>
@@ -61,11 +70,9 @@ export function GameView({ initialGame }: { initialGame: Game }) {
             <button type="button" aria-label={t.game.next} onClick={() => session.stepWord(1)}>
               <Chevron next />
             </button>
+            {notice}
           </div>
         )}
-        <p className={styles.notice} role="status">
-          {state.notice && <NoticeText notice={state.notice} />}
-        </p>
         <div className={styles.board} style={{ '--ratio': game.cols / game.rows } as CSSProperties}>
           <Board session={session} state={state} />
         </div>
