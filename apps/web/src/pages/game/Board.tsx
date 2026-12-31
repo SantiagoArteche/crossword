@@ -46,6 +46,11 @@ export function Board({ session, state }: BoardProps) {
   );
   const locked = new Set(game.locked);
 
+  // Shows the whole board from the start, if it fits.
+  useEffect(() => {
+    boardRef.current?.scrollIntoView({ block: 'nearest' });
+  }, []);
+
   // Follows the cursor: scrolls to it, and moves the focus if the board already has it.
   useEffect(() => {
     const board = boardRef.current;
@@ -56,7 +61,7 @@ export function Board({ session, state }: BoardProps) {
   }, [activeCell]);
 
   return (
-    <div ref={boardRef} role="group" aria-label={t.game.board}>
+    <div ref={boardRef} className={styles.board} role="group" aria-label={t.game.board}>
       <Sheet blocked rows={game.rows} cols={game.cols} words={game.words} printed={printed}>
         {[...cells]
           .sort(([a], [b]) => a - b)

@@ -4,7 +4,7 @@ Themed crosswords in Argentine Spanish and American English. Every theme is an i
 
 - **Ten themes** (music, history, geography, sports, science, art, film, literature, food and technology) that can be mixed in any of their 1023 combinations. The main mode mixes them all.
 - **Special themes** for fans (Martín Cirio, The Vampire Diaries with The Originals, Harry Potter, and football), to play on their own or on top of any mix.
-- **Four levels**: easy, normal, hard and hardcore. They change the size of the grid, the difficulty of the words and clues, and how much help there is.
+- **Four levels**: easy, normal, hard and hardcore. They change the difficulty of the words and clues, and how much help there is.
 - **A crossword of the day** per level and language, the same for everyone.
 - **Accounts** that keep track of days played in a row, best streak, solved crosswords, best times and words per theme.
 - Spanish by default, with an English version of both the interface and the crosswords.
@@ -46,8 +46,8 @@ packages/contracts/  HTTP types shared by both
 Some decisions worth knowing:
 
 - **Answers never reach the browser.** The API checks the letters and says only what the level allows: word by word on easy and normal, by spending a check on hard, and nothing until the end on hardcore.
-- **Grids are dense**, like the ones in a newspaper: square, about three quarters letters, and with blocks that look the same upside down. The generator draws the blocks first, then places as many theme words as it can, and fills the gaps with everyday ones. Of several attempts, the one with the most theme words wins.
-- **The generator is deterministic.** The same seed gives the same crossword, which is how everyone gets the same daily one. Tests lay out all 1023 combinations of the main themes, plus the special ones, in both languages: every one on the smallest grid and a sample on the others (`npm run test:full -w @tintas/api` lays out all of them).
+- **Grids are dense**, like the ones in a newspaper: 9×9, with 27 to 30 words, more than three quarters letters, and blocks that look the same upside down. The generator draws the blocks first, then places as many theme words as it can, and fills the gaps with everyday ones. Of several attempts, the one with the most theme words wins.
+- **The generator is deterministic.** The same seed gives the same crossword, which is how everyone gets the same daily one. Tests lay out all 1023 combinations of the main themes, plus the special ones, in both languages: every one on the easy level and a sample on the others (`npm run test:full -w @tintas/api` lays out all of them).
 - **Sessions are random tokens** in an HttpOnly cookie, stored hashed. Logging out really ends them, and there is no signing secret to manage.
 - **A day counts as played with the first move**, in the player's own timezone.
 
