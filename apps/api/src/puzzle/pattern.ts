@@ -10,7 +10,7 @@ export interface Slot {
 }
 
 /** Share of the grid taken by blocks, as in a newspaper. */
-const BLOCKS = 0.247;
+const BLOCKS = 0.22;
 const LONGEST_WORD = { base: 5, perRow: 1 / 3 };
 const STEPS = 3000;
 const COOLING = 0.9985;

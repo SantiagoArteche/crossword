@@ -10,7 +10,7 @@ describe('generatePuzzle', () => {
     expect(generatePuzzle(options)).not.toEqual(generatePuzzle({ ...options, seed: 'b' }));
   });
 
-  it('always fits every theme at once in the smallest grid', () => {
+  it('always fits every theme at once in the grid', () => {
     for (let i = 0; i < 20; i++) {
       const puzzle = generatePuzzle({
         locale: 'es',
@@ -27,7 +27,7 @@ describe('generatePuzzle', () => {
     for (const level of LEVEL_IDS) {
       const puzzle = generatePuzzle({ locale: 'es', themes: ['food'], level, seed: 'a' });
       const cells = new Set(puzzle.words.flatMap((word) => wordCells(word, puzzle.cols)));
-      expect(cells.size / (puzzle.rows * puzzle.cols)).toBeGreaterThan(0.72);
+      expect(cells.size / (puzzle.rows * puzzle.cols)).toBeGreaterThan(0.75);
     }
   });
 

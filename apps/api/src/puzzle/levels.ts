@@ -2,8 +2,6 @@ import type { LevelId, LevelRules } from '@tintas/contracts';
 import type { Tier } from './word-bank.js';
 
 export interface LevelConfig extends LevelRules {
-  /** Rows and columns of the grid, which is square. */
-  size: number;
   /** Word difficulties that may show up. */
   tiers: readonly Tier[];
   clue: 'easy' | 'hard';
@@ -21,7 +19,6 @@ export const LEVEL_IDS = [
 export const LEVELS: Record<LevelId, LevelConfig> = {
   easy: {
     id: 'easy',
-    size: 9,
     tiers: [1, 2],
     clue: 'easy',
     prefilled: 0.15,
@@ -32,7 +29,6 @@ export const LEVELS: Record<LevelId, LevelConfig> = {
   },
   normal: {
     id: 'normal',
-    size: 11,
     tiers: [1, 2, 3],
     clue: 'easy',
     prefilled: 0,
@@ -43,7 +39,6 @@ export const LEVELS: Record<LevelId, LevelConfig> = {
   },
   hard: {
     id: 'hard',
-    size: 13,
     tiers: [1, 2, 3],
     clue: 'hard',
     prefilled: 0,
@@ -54,7 +49,6 @@ export const LEVELS: Record<LevelId, LevelConfig> = {
   },
   hardcore: {
     id: 'hardcore',
-    size: 15,
     tiers: [2, 3],
     clue: 'hard',
     prefilled: 0,
