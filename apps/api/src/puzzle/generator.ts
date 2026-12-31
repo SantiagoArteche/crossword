@@ -36,23 +36,29 @@ export interface GenerateOptions {
   attempts?: number;
 }
 
-const ATTEMPTS = 16;
+/** Rows and columns: enough for a good while, and with cells that are easy to see. */
+const SIZE = 9;
+const FEWEST_WORDS = 27;
+const MOST_WORDS = 30;
+
+const ATTEMPTS = 24;
 /** Share of theme words that is good enough to stop trying. */
 const ENOUGH = 0.5;
 const LAST_ATTEMPT = 1000;
 
 export function generatePuzzle(options: GenerateOptions): Puzzle {
   const { locale, themes, level, seed, avoid, attempts = ATTEMPTS } = options;
-  const { size, prefilled } = LEVELS[level];
+  const { prefilled } = LEVELS[level];
   const rng = createRng(seed);
   const lexicon = new Lexicon(candidatesFor(locale, themes, LEVELS[level], rng, avoid));
 
   // The one with the most theme words wins.
   let best: { slots: Slot[]; words: Candidate[]; themed: number } | undefined;
   for (let i = 0; i < attempts || (!best && i < LAST_ATTEMPT); i++) {
-    const blocks = drawBlocks(size, rng);
+    const blocks = drawBlocks(SIZE, rng);
     if (!blocks) continue;
-    const slots = runsOf(blocks, size).filter(({ cells }) => cells.length > 1);
+    const slots = runsOf(blocks, SIZE).filter(({ cells }) => cells.length > 1);
+    if (slots.length < FEWEST_WORDS || slots.length > MOST_WORDS) continue;
     if (!slots.every(({ cells }) => lexicon.shelf(cells.length))) continue;
     const words = new Filler(slots, lexicon, rng).fill(themes);
     if (!words) continue;
@@ -62,7 +68,7 @@ export function generatePuzzle(options: GenerateOptions): Puzzle {
   }
   if (!best) throw new Error(`Could not lay out a ${level} crossword with ${themes.join(', ')}`);
 
-  return toPuzzle(best.slots, best.words, size, prefilled, rng);
+  return toPuzzle(best.slots, best.words, prefilled, rng);
 }
 
 /** One word per answer: of a theme if there is one, or else an everyday one. */
@@ -98,7 +104,6 @@ export function wordCells(
 function toPuzzle(
   slots: readonly Slot[],
   candidates: readonly Candidate[],
-  size: number,
   prefilled: number,
   rng: Rng,
 ): Puzzle {
@@ -112,8 +117,8 @@ function toPuzzle(
 
   const cells = [...new Set(slots.flatMap((slot) => slot.cells))];
   return {
-    rows: size,
-    cols: size,
+    rows: SIZE,
+    cols: SIZE,
     words,
     prefilled: shuffle(cells, rng)
       .slice(0, Math.round(cells.length * prefilled))

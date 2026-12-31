@@ -1,12 +1,9 @@
 import type { LevelId, Locale, ThemeId } from '@tintas/contracts';
 import { describe, expect, it } from 'vitest';
 import { generatePuzzle, wordCells, type Puzzle } from '../src/puzzle/generator.js';
-import { LEVEL_IDS, LEVELS } from '../src/puzzle/levels.js';
+import { LEVEL_IDS } from '../src/puzzle/levels.js';
 import { MAIN_THEME_IDS, SPECIAL_THEME_IDS } from '../src/puzzle/themes.js';
 import { normalizedWords } from '../src/puzzle/word-bank.js';
-
-/** Fewest words that make a decent crossword. */
-const MIN_WORDS: Record<LevelId, number> = { easy: 22, normal: 30, hard: 44, hardcore: 60 };
 
 /** Every non-empty subset of the themes. */
 const combinationsOf = (themes: readonly ThemeId[]): ThemeId[][] =>
@@ -32,11 +29,11 @@ function failuresIn(combinations: ThemeId[][], locale: Locale, level: LevelId): 
       seed: themes.join(),
       attempts: 1, // Fewer than in a real game, to be strict and quick.
     });
-    return problemsOf(puzzle, themes, level).map((p) => `${themes.join('+')}: ${p}`);
+    return problemsOf(puzzle, themes).map((p) => `${themes.join('+')}: ${p}`);
   });
 }
 
-function problemsOf(puzzle: Puzzle, themes: readonly ThemeId[], level: LevelId): string[] {
+function problemsOf(puzzle: Puzzle, themes: readonly ThemeId[]): string[] {
   const problems: string[] = [];
   const letters = new Map<number, string>();
   const uses = new Map<number, number>();
@@ -71,17 +68,16 @@ function problemsOf(puzzle: Puzzle, themes: readonly ThemeId[], level: LevelId):
   if (puzzle.words.some((word) => normalizedWords(word.clue).some((w) => answers.includes(w)))) {
     problems.push('a clue gives away another answer');
   }
-  if (puzzle.words.length < MIN_WORDS[level]) {
-    problems.push(`only ${puzzle.words.length} words`);
+  if (puzzle.words.length < 27 || puzzle.words.length > 30) {
+    problems.push(`${puzzle.words.length} words`);
   }
-  if (puzzle.rows !== puzzle.cols) problems.push('the grid is not square');
-  if (puzzle.rows > LEVELS[level].size) problems.push('the grid is too big');
+  if (puzzle.rows !== 9 || puzzle.cols !== 9) problems.push('the grid is not 9×9');
   return problems;
 }
 
 /**
- * The smallest grid is the hardest to fit the themes in, so it gets every combination. The bigger
- * ones take longer and get one in seven, unless `npm run test:full` asks for them all.
+ * The levels share the grid and only change the words, so the easy one gets every combination and
+ * the others one in seven, unless `npm run test:full` asks for them all.
  */
 const SHARE = process.env.TEST_FULL ? 1 : 7;
 const sampleFor = (level: LevelId, combinations: ThemeId[][]) =>
