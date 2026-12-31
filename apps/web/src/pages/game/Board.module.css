@@ -1,3 +1,7 @@
+.board {
+  scroll-margin: 0.75rem;
+}
+
 .cell {
   position: relative;
   z-index: 1; /* Above the inks, which make a stacking context of their own. */
@@ -69,7 +73,8 @@
 
 /* Clear of the clue and the keyboard fixed at the bottom. */
 @media (pointer: coarse) {
+  .board,
   .cell {
-    scroll-margin-bottom: 17rem;
+    scroll-margin-bottom: 15.5rem;
   }
 }
